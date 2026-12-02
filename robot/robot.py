@@ -85,6 +85,11 @@ def capitulos(desc):
         m = re.match(r'^\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2})\s+[-–—|]?\s*(.{3,120})$', l)
         if m: caps.append({'seg': int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3)), 't': m.group(4).strip()})
     return caps if len(caps) >= 3 else []
+def resumen_emision(desc):
+    """El texto de la descripción del video (lo que el equipo escribe sobre la emisión), sin capítulos, enlaces ni hashtags."""
+    lineas = [l.strip() for l in (desc or '').splitlines()]
+    utiles = [l for l in lineas if len(l) > 60 and not re.match(r'^\s*(\d{1,2}:)?\d{1,2}:\d{2}\s', l) and 'http' not in l and not l.startswith('#')]
+    return ' '.join(utiles)[:2800]
 def videos_programa(cfg):
     vistos, out = set(), []
     feeds = ['https://www.youtube.com/feeds/videos.xml?playlist_id=' + p for p in cfg['playlists_programa']]
@@ -97,7 +102,7 @@ def videos_programa(cfg):
             if not vid or vid in vistos: continue
             vistos.add(vid)
             desc = e.findtext('m:group/m:description', '', NS)
-            out.append({'id': vid, 't': e.findtext('a:title', '', NS), 'f': e.findtext('a:published', '', NS), 'caps': capitulos(desc)})
+            out.append({'id': vid, 't': e.findtext('a:title', '', NS), 'f': e.findtext('a:published', '', NS), 'caps': capitulos(desc), 'd': resumen_emision(desc)})
     return out
 
 # ───────── Gemini ─────────
@@ -105,7 +110,7 @@ PROMPT = """Eres el redactor de B12 Radio, el portal de noticias del programa co
 Convierte UNA publicación del Instagram del programa en una nota informativa para la web.
 
 REGLAS QUE NO SE ROMPEN
-1. Usa SOLO hechos que estén en el texto de la publicación, en el texto visible de la imagen o en los títulos de los capítulos del programa que te doy. No agregues cifras, nombres, cargos, fechas, citas ni contexto que no estén ahí. Si no lo sabes, no lo escribas.
+1. Usa SOLO hechos que estén en el texto de la publicación o en el texto visible de la imagen. Los resúmenes y capítulos de las emisiones sirven únicamente para ubicar el minuto del video, no para sacar datos. No agregues cifras, nombres, cargos, fechas, citas ni contexto que no estén ahí. Si no lo sabes, no lo escribas.
 2. No atribuyas frases ni análisis a quien no los dijo. Si la publicación nombra a quien habla (por ejemplo una sección o un analista), respétalo; si no lo nombra, atribuye a «Vélez por la Mañana» o «el programa».
 3. Las citas textuales solo si aparecen entre comillas en la fuente, palabra por palabra.
 4. Si es opinión, comentario o análisis, dilo en el texto y marca el tipo; no lo presentes como hecho.
@@ -178,14 +183,15 @@ def imagen_de(p):
         return h[0].get('thumbnail_url') or h[0].get('media_url') or p.get('media_url')
     return p.get('media_url')
 
-REGLA_VIDEO = 2   # versión de la regla para elegir el minuto; al subirla, las notas viejas se vuelven a emparejar
+REGLA_VIDEO = 3   # versión de la regla para elegir el minuto; al subirla, las notas viejas se vuelven a emparejar
 def candidatos(videos, fecha):
     """Emisiones con capítulos publicadas entre 3 días antes y día y medio después de la publicación
     (lo que sale en Instagram por la tarde suele tratarse en el noticiero de la mañana siguiente)."""
     return [v for v in videos if v.get('f') and v.get('caps')
             and -1.5 <= (fecha - datetime.fromisoformat(v['f'])).total_seconds() / 86400 <= 3]
 def lista_capitulos(cand):
-    return '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
+    return '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + (f"\n  Resumen de la emisión: {v['d']}" if v.get('d') else '')
+                     + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
 def valida_video(cand, vid, seg):
     """Solo se acepta un video y un segundo que existan en la lista que recibió el modelo."""
     v = next((x for x in cand if x['id'] == str(vid or '')), None)
@@ -196,8 +202,10 @@ def valida_video(cand, vid, seg):
     if not c: return '', 0, '', ''          # sin capítulo exacto no hay video: nada de arrancar desde el principio
     return v['id'], c['seg'], c['t'], v['t']
 
-PROMPT_VIDEO = """Eres editor de B12 Radio. Te doy una nota ya publicada y los capítulos (segundo · tema) de las emisiones de «Vélez por la Mañana».
-Decide si en alguna emisión se habló de la noticia de la nota. Solo vale si el capítulo trata el mismo hecho o la misma persona o entidad principal de la nota. Un tema parecido no basta. Ante la duda, responde vacío.
+PROMPT_VIDEO = """Eres editor de B12 Radio. Te doy una nota ya publicada y, de cada emisión de «Vélez por la Mañana», su resumen y sus capítulos (segundo · tema).
+Decide si en alguna emisión se habló de la noticia de la nota. Apóyate en el resumen de la emisión para saber qué se trató y elige el capítulo donde cae ese tema.
+Solo vale si el resumen o el capítulo mencionan el mismo hecho o la misma persona o entidad principal de la nota. Un tema parecido no basta. Ante la duda, responde vacío.
+Si varias emisiones lo trataron, elige la más cercana después de la publicación.
 Si la publicación nombra una sección o un analista del programa, prefiere el capítulo de esa sección o analista.
 Responde solo JSON: {"video_id": "", "video_seg": 0}
 """
@@ -308,7 +316,7 @@ def corre(args):
     if respuestas is None and not fallo:
         ahora, pasadas = datetime.now(timezone.utc), 0
         for n in sorted(notas.values(), key=lambda n: n.get('fecha', ''), reverse=True):
-            if pasadas >= cfg.get('max_emparejes_por_corrida', 8): break
+            if pasadas >= cfg.get('max_emparejes_por_corrida', 14): break
             if n.get('estado') != 'publicada': continue
             f = datetime.fromisoformat(n['fecha'])
             if (ahora - f).total_seconds() > 4 * 86400: continue
