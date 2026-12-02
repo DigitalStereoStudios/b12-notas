@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""Robot de notas de B12 Radio.
+Lee las publicaciones del Instagram propio, pide a Gemini la nota (solo con lo que dice la
+publicación y el programa), busca el momento en el programa por los capítulos del video,
+enlaza notas relacionadas y genera las páginas en docs/.
+Solo usa la biblioteca estándar de Python. Llaves por variables de entorno:
+GEMINI_API_KEY, IG_TOKEN, IG_USER_ID (solo si el token es de Facebook), GH_PAT (opcional)."""
+import os, sys, json, re, time, base64, hashlib, subprocess, unicodedata, argparse
+import urllib.request, urllib.parse, urllib.error
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sitio
+
+def ruta(*p): return os.path.join(RAIZ, *p)
+def lee(p, d):
+    try:
+        with open(p, encoding='utf-8') as f: return json.load(f)
+    except Exception: return d
+def guarda(p, o):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as f: json.dump(o, f, ensure_ascii=False, indent=1)
+def aviso(*a): print('[robot]', *a, flush=True)
+
+def http(url, datos=None, cabeceras=None, binario=False, intentos=3):
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, data=datos, headers=cabeceras or {'User-Agent': 'b12-robot/1.0'})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                b = r.read()
+                return b if binario else b.decode('utf-8', 'replace')
+        except urllib.error.HTTPError as e:
+            cuerpo = e.read().decode('utf-8', 'replace')[:400]
+            if e.code in (429, 500, 502, 503) and i < intentos - 1:
+                time.sleep(20 * (i + 1)); continue
+            raise RuntimeError(f'HTTP {e.code} en {url.split("?")[0]}: {cuerpo}')
+        except Exception as e:
+            if i < intentos - 1: time.sleep(5); continue
+            raise RuntimeError(f'Sin respuesta de {url.split("?")[0]}: {e}')
+
+# ───────── Instagram (API oficial, cuenta propia) ─────────
+CAMPOS = 'id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,children{media_type,media_url,thumbnail_url}'
+def instagram(cfg):
+    tok = os.environ.get('IG_TOKEN', '').strip()
+    if not tok: raise RuntimeError('Falta la llave IG_TOKEN')
+    n = cfg['publicaciones_a_revisar']
+    if tok.startswith('IG'):   # token de "Instagram API con inicio de sesión de Instagram"
+        url = f'https://graph.instagram.com/me/media?fields={CAMPOS}&limit={n}&access_token={tok}'
+    else:                      # token de página de Facebook (no vence)
+        uid = os.environ.get('IG_USER_ID', '').strip()
+        if not uid: raise RuntimeError('Con token de Facebook también hace falta IG_USER_ID')
+        url = f'https://graph.facebook.com/v25.0/{uid}/media?fields={CAMPOS}&limit={n}&access_token={tok}'
+    return json.loads(http(url)).get('data', [])
+
+def renueva_token(estado):
+    """Los tokens IG duran 60 días; se renuevan cada semana. Si cambia, se guarda en los secretos."""
+    tok = os.environ.get('IG_TOKEN', '').strip()
+    if not tok.startswith('IG'): return
+    hoy = datetime.now(timezone.utc)
+    ult = estado.get('token_renovado')
+    if ult and (hoy - datetime.fromisoformat(ult)).days < 7: return
+    try:
+        r = json.loads(http('https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=' + tok))
+        estado['token_renovado'] = hoy.isoformat()
+        estado['token_vence'] = (hoy + timedelta(seconds=int(r.get('expires_in', 0)))).isoformat()
+        nuevo = r.get('access_token', tok)
+        if nuevo != tok:
+            if os.environ.get('GH_PAT'):
+                subprocess.run(['gh', 'secret', 'set', 'IG_TOKEN', '--body', nuevo], check=True,
+                               env=dict(os.environ, GH_TOKEN=os.environ['GH_PAT']))
+                aviso('token de Instagram renovado y guardado')
+            else:
+                estado['alerta'] = 'El token de Instagram cambió al renovarse y no hay GH_PAT para guardarlo: hay que pegar uno nuevo antes de ' + estado['token_vence'][:10]
+        else: aviso('token de Instagram renovado; vence', estado['token_vence'][:10])
+    except Exception as e:
+        aviso('no se pudo renovar el token:', e)
+
+# ───────── Programa en YouTube (feeds públicos, sin llave) ─────────
+NS = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015', 'm': 'http://search.yahoo.com/mrss/'}
+def capitulos(desc):
+    caps = []
+    for l in (desc or '').splitlines():
+        m = re.match(r'^\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2})\s+[-–—|]?\s*(.{3,120})$', l)
+        if m: caps.append({'seg': int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3)), 't': m.group(4).strip()})
+    return caps if len(caps) >= 3 else []
+def videos_programa(cfg):
+    vistos, out = set(), []
+    feeds = ['https://www.youtube.com/feeds/videos.xml?playlist_id=' + p for p in cfg['playlists_programa']]
+    feeds.append('https://www.youtube.com/feeds/videos.xml?channel_id=' + cfg['canal_youtube'])
+    for u in feeds:
+        try: raiz = ET.fromstring(http(u))
+        except Exception as e: aviso('feed de YouTube sin leer:', e); continue
+        for e in raiz.findall('a:entry', NS):
+            vid = e.findtext('yt:videoId', '', NS)
+            if not vid or vid in vistos: continue
+            vistos.add(vid)
+            desc = e.findtext('m:group/m:description', '', NS)
+            out.append({'id': vid, 't': e.findtext('a:title', '', NS), 'f': e.findtext('a:published', '', NS), 'caps': capitulos(desc)})
+    return out
+
+# ───────── Gemini ─────────
+PROMPT = """Eres el redactor de B12 Radio, el portal de noticias del programa colombiano «Vélez por la Mañana».
+Convierte UNA publicación del Instagram del programa en una nota informativa para la web.
+
+REGLAS QUE NO SE ROMPEN
+1. Usa SOLO hechos que estén en el texto de la publicación, en el texto visible de la imagen o en los títulos de los capítulos del programa que te doy. No agregues cifras, nombres, cargos, fechas, citas ni contexto que no estén ahí. Si no lo sabes, no lo escribas.
+2. No atribuyas frases ni análisis a quien no los dijo. Si la publicación nombra a quien habla (por ejemplo una sección o un analista), respétalo; si no lo nombra, atribuye a «Vélez por la Mañana» o «el programa».
+3. Las citas textuales solo si aparecen entre comillas en la fuente, palabra por palabra.
+4. Si es opinión, comentario o análisis, dilo en el texto y marca el tipo; no lo presentes como hecho.
+5. Si la fuente da poco material, escribe una nota breve (2 párrafos). No rellenes.
+6. Español de Colombia, tono sobrio de periódico, sin adjetivos de relleno, sin emojis, sin hashtags, sin signos de admiración. Los hashtags de la publicación son solo pistas (sección, analista, tema): úsalos para atribuir bien, no los copies.
+7. Si la publicación es publicidad, un saludo, un meme, una promoción del programa o no contiene una noticia, responde publicar=false y explica el motivo.
+8. Si trata de acusaciones penales, muertes, menores de edad o salud de una persona, marca sensible=true y usa lenguaje prudente («según», «presunto»).
+
+QUÉ ENTREGAR (JSON, sin texto adicional)
+{"publicar": true/false, "motivo": "", "tipo": "noticia|analisis|opinion", "seccion": "colombia|mundo|economia|deportes|tecnologia|entretenimiento",
+ "titular": "máx. 95 caracteres, informativo, sin punto final",
+ "lead": "una o dos frases, máx. 260 caracteres, con lo esencial",
+ "cuerpo": ["párrafo 1", "párrafo 2", "..."],
+ "etiquetas": ["2 a 5 temas en minúscula, p. ej. reforma tributaria"],
+ "video_id": "id del video del programa donde se trató, o cadena vacía",
+ "video_seg": segundo exacto de inicio tomado de los capítulos que te doy, o 0,
+ "relacionadas": ["slug de notas ya publicadas sobre el mismo tema, máx. 3"],
+ "sensible": true/false}
+Para video_id y video_seg elige únicamente entre los videos y capítulos listados; si ninguno corresponde con claridad, deja video_id vacío.
+"""
+def gemini(cfg, partes):
+    llave = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not llave: raise RuntimeError('Falta la llave GEMINI_API_KEY')
+    cuerpo = json.dumps({'contents': [{'parts': partes}],
+                         'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.2}}).encode()
+    cab = {'Content-Type': 'application/json', 'x-goog-api-key': llave}
+    base = 'https://generativelanguage.googleapis.com/v1beta/'
+    modelo = os.environ.get('GEMINI_MODEL') or cfg['modelo_gemini']
+    try:
+        r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab)
+    except RuntimeError as e:
+        if 'HTTP 404' not in str(e): raise
+        lista = json.loads(http(base + 'models?pageSize=200', None, cab)).get('models', [])
+        ok = [m['name'].split('/')[-1] for m in lista if 'generateContent' in m.get('supportedGenerationMethods', []) and 'flash' in m['name'] and not re.search(r'lite|image|tts|audio|live|thinking', m['name'])]
+        if not ok: raise
+        modelo = sorted(ok)[-1]; aviso('modelo de Gemini en uso:', modelo)
+        r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab)
+    txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
+    return json.loads(re.sub(r'^```(?:json)?|```$', '', txt.strip(), flags=re.M))
+
+# ───────── Armado de una nota ─────────
+def slug(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    return s if len(s) <= 70 else s[:70].rsplit('-', 1)[0]
+def imagen_de(p):
+    if p.get('media_type') == 'VIDEO': return p.get('thumbnail_url')
+    if p.get('media_type') == 'CAROUSEL_ALBUM':
+        h = (p.get('children') or {}).get('data') or [{}]
+        return h[0].get('thumbnail_url') or h[0].get('media_url') or p.get('media_url')
+    return p.get('media_url')
+
+def redacta(cfg, p, videos, notas, respuestas=None):
+    tz = timezone(timedelta(hours=cfg['zona_horaria_utc']))
+    fecha = datetime.fromisoformat(p['timestamp'].replace('+0000', '+00:00').replace('Z', '+00:00'))
+    # videos candidatos: los publicados entre 3 días antes y 1 después de la publicación
+    cand = [v for v in videos if v.get('f') and -1 <= (fecha - datetime.fromisoformat(v['f'])).total_seconds() / 86400 <= 3]
+    lv = '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
+    recientes = sorted([n for n in notas.values() if n.get('estado') == 'publicada'], key=lambda n: n['fecha'], reverse=True)[:40]
+    ln = '\n'.join(f"- {n['slug']} · {n['titular']} · {', '.join(n['etiquetas'])}" for n in recientes) or '(ninguna)'
+    texto = (PROMPT + f"\nFECHA DE LA PUBLICACIÓN: {fecha.astimezone(tz):%Y-%m-%d %H:%M} (hora de Colombia)\n"
+             f"\nTEXTO DE LA PUBLICACIÓN DE INSTAGRAM:\n\"\"\"\n{p.get('caption') or '(sin texto)'}\n\"\"\"\n"
+             f"\nVIDEOS DEL PROGRAMA Y SUS CAPÍTULOS (segundo · tema):\n{lv}\n\nNOTAS YA PUBLICADAS:\n{ln}\n")
+    partes = [{'text': texto}]
+    img_bytes = None
+    u = imagen_de(p)
+    if u:
+        try:
+            img_bytes = http(u, binario=True)
+            partes.append({'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(img_bytes).decode()}})
+        except Exception as e: aviso('imagen sin descargar:', e)
+    r = (respuestas or {}).get(p['id']) if respuestas is not None else gemini(cfg, partes)
+    if r is None: raise RuntimeError('sin respuesta de prueba para ' + p['id'])
+    base = {'ig_id': p['id'], 'ig_url': p.get('permalink', ''), 'ig_tipo': p.get('media_type', ''), 'fecha': fecha.isoformat(),
+            'huella': hashlib.sha1((p.get('caption') or '').encode()).hexdigest()[:12], 'creada': datetime.now(timezone.utc).isoformat()}
+    if not r.get('publicar'):
+        return dict(base, estado='omitida', motivo=str(r.get('motivo', ''))[:200]), None
+    # ── validación: nada que el modelo no pueda respaldar con la lista que recibió ──
+    titular = re.sub(r'\s+', ' ', str(r.get('titular', ''))).strip().rstrip('.')
+    cuerpo = [re.sub(r'\s+', ' ', x).strip() for x in r.get('cuerpo', []) if isinstance(x, str) and x.strip()]
+    if len(titular) < 15 or not cuerpo: return dict(base, estado='omitida', motivo='respuesta incompleta del modelo'), None
+    vid, seg = str(r.get('video_id') or ''), int(r.get('video_seg') or 0)
+    v = next((x for x in cand if x['id'] == vid), None)
+    if not v: vid, seg, cap = '', 0, ''
+    else:
+        c = next((c for c in v['caps'] if c['seg'] == seg), None)
+        seg, cap = (c['seg'], c['t']) if c else (0, '')
+    validas = {n['slug'] for n in recientes}
+    s = slug(titular) + '-' + hashlib.sha1(p['id'].encode()).hexdigest()[:5]
+    seccion = r.get('seccion') if r.get('seccion') in sitio.SECCIONES else 'colombia'
+    nota = dict(base, estado='retenida' if (r.get('sensible') and cfg.get('retener_sensibles')) else 'publicada',
+                slug=s, tipo=r.get('tipo') if r.get('tipo') in ('noticia', 'analisis', 'opinion') else 'noticia', seccion=seccion,
+                titular=titular[:120], lead=re.sub(r'\s+', ' ', str(r.get('lead', ''))).strip()[:320], cuerpo=cuerpo[:8],
+                etiquetas=[str(e).lower().strip()[:40] for e in r.get('etiquetas', [])][:5],
+                video_id=vid, video_seg=seg, video_cap=cap, video_titulo=v['t'] if v else '',
+                relacionadas=[x for x in r.get('relacionadas', []) if x in validas][:3], sensible=bool(r.get('sensible')), imagen='')
+    return nota, img_bytes
+
+def corre(args):
+    cfg = lee(ruta('config.json'), {})
+    notas = lee(ruta('datos', 'notas.json'), {})
+    estado = lee(ruta('datos', 'estado.json'), {})
+    respuestas = lee(args.respuestas, None) if args.respuestas else None
+    if args.muestra: pubs = lee(args.muestra, [])
+    else:
+        faltan = [k for k in ('GEMINI_API_KEY', 'IG_TOKEN') if not os.environ.get(k, '').strip()]
+        if faltan:   # todavía sin llaves: no es un error, solo se arma el sitio con lo que haya
+            aviso('faltan llaves:', ', '.join(faltan), '→ no se leen publicaciones todavía')
+            estado['esperando_llaves'] = faltan; guarda(ruta('datos', 'estado.json'), estado)
+            guarda(ruta('datos', 'notas.json'), notas); sitio.construye(cfg, notas, ruta('docs')); return
+        estado.pop('esperando_llaves', None)
+        renueva_token(estado); pubs = instagram(cfg)
+    aviso(len(pubs), 'publicaciones leídas de Instagram')
+    videos = lee(args.videos, []) if args.videos else videos_programa(cfg)
+    aviso(len(videos), 'videos del programa;', sum(1 for v in videos if v['caps']), 'con capítulos')
+    ids = {p['id'] for p in pubs}
+    # 1) lo que se borró en Instagram se retira del sitio
+    if pubs and not args.muestra:
+        mas_vieja = min(p['timestamp'] for p in pubs)[:19]
+        for n in notas.values():
+            if n['ig_id'] not in ids and n['fecha'][:19] > mas_vieja and n.get('estado') == 'publicada':
+                n['estado'] = 'retirada'; aviso('retirada (ya no está en Instagram):', n.get('titular'))
+    # 2) notas nuevas, o texto corregido en Instagram
+    hechas = 0
+    for p in sorted(pubs, key=lambda p: p['timestamp']):
+        if hechas >= cfg['max_notas_por_corrida']: break
+        pie = p.get('caption') or ''
+        if cfg['etiqueta_para_no_publicar'].lower() in pie.lower():
+            if p['id'] in notas and notas[p['id']].get('estado') == 'publicada': notas[p['id']]['estado'] = 'retirada'
+            continue
+        vieja = notas.get(p['id'])
+        huella = hashlib.sha1(pie.encode()).hexdigest()[:12]
+        if vieja and vieja.get('huella') == huella: continue
+        try:
+            nota, img = redacta(cfg, p, videos, notas, respuestas)
+        except Exception as e:
+            aviso('no se pudo redactar', p['id'], '→', e); estado['ultimo_error'] = f'{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}'[:300]
+            break
+        nota['huella'] = huella
+        if vieja and vieja.get('slug') and nota.get('estado') == 'publicada': nota['slug'] = vieja['slug']; nota['creada'] = vieja.get('creada', nota['creada'])
+        if img and nota.get('estado') != 'omitida':
+            os.makedirs(ruta('docs', 'img'), exist_ok=True)
+            with open(ruta('docs', 'img', p['id'] + '.jpg'), 'wb') as f: f.write(img)
+            nota['imagen'] = 'img/' + p['id'] + '.jpg'
+        notas[p['id']] = nota; hechas += 1
+        aviso(nota['estado'], '·', nota.get('titular') or nota.get('motivo'))
+        if respuestas is None: time.sleep(cfg['pausa_entre_notas_seg'])
+    estado['ultima_corrida'] = datetime.now(timezone.utc).isoformat()
+    guarda(ruta('datos', 'notas.json'), notas); guarda(ruta('datos', 'estado.json'), estado)
+    n = sitio.construye(cfg, notas, ruta('docs'))
+    aviso('sitio armado:', n, 'notas publicadas;', hechas, 'procesadas en esta corrida')
+
+if __name__ == '__main__':
+    a = argparse.ArgumentParser()
+    a.add_argument('--muestra', help='archivo JSON con publicaciones (prueba sin Instagram)')
+    a.add_argument('--respuestas', help='archivo JSON con respuestas ya escritas (prueba sin Gemini)')
+    a.add_argument('--videos', help='archivo JSON con videos y capítulos (prueba sin YouTube)')
+    try:
+        corre(a.parse_args())
+    except Exception as err:
+        # Se anota el error y solo se marca la corrida como fallida una vez cada 12 horas,
+        # para que GitHub avise por correo sin llenar el buzón cada media hora.
+        est = lee(ruta('datos', 'estado.json'), {})
+        ahora = datetime.now(timezone.utc)
+        est['ultimo_error'] = f'{ahora:%Y-%m-%d %H:%M} UTC · {err}'[:400]
+        ult = est.get('alerta_enviada')
+        avisar = not ult or (ahora - datetime.fromisoformat(ult)).total_seconds() > 12 * 3600
+        if avisar: est['alerta_enviada'] = ahora.isoformat()
+        guarda(ruta('datos', 'estado.json'), est)
+        aviso('ERROR:', err)
+        try: sitio.construye(lee(ruta('config.json'), {}), lee(ruta('datos', 'notas.json'), {}), ruta('docs'))
+        except Exception as e2: aviso('sitio sin rearmar:', e2)
+        sys.exit(1 if avisar else 0)
