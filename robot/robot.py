@@ -144,7 +144,8 @@ def gemini(cfg, partes):
                 ok = [m['name'].split('/')[-1] for m in lista if 'generateContent' in m.get('supportedGenerationMethods', [])
                       and 'flash' in m['name'] and not re.search(r'image|tts|audio|live|embedding|robotics|computer', m['name'])]
                 ok.sort(reverse=True); ok.sort(key=lambda n: ('lite' in n, 'preview' in n or 'exp' in n))   # primero los estables y más nuevos
-                cola = [m for m in ok if m not in probados][:4]
+                resto = [m for m in ok if m not in probados]
+                cola = [m for m in resto if 'lite' not in m][:2] + [m for m in resto if 'lite' in m][:2]   # 2 normales + 2 livianos
             except Exception as e: aviso('no se pudo listar modelos:', str(e)[:120])
             continue
         modelo = cola.pop(0)
