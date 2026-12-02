@@ -178,12 +178,40 @@ def imagen_de(p):
         return h[0].get('thumbnail_url') or h[0].get('media_url') or p.get('media_url')
     return p.get('media_url')
 
+REGLA_VIDEO = 2   # versión de la regla para elegir el minuto; al subirla, las notas viejas se vuelven a emparejar
+def candidatos(videos, fecha):
+    """Emisiones con capítulos publicadas entre 3 días antes y día y medio después de la publicación
+    (lo que sale en Instagram por la tarde suele tratarse en el noticiero de la mañana siguiente)."""
+    return [v for v in videos if v.get('f') and v.get('caps')
+            and -1.5 <= (fecha - datetime.fromisoformat(v['f'])).total_seconds() / 86400 <= 3]
+def lista_capitulos(cand):
+    return '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
+def valida_video(cand, vid, seg):
+    """Solo se acepta un video y un segundo que existan en la lista que recibió el modelo."""
+    v = next((x for x in cand if x['id'] == str(vid or '')), None)
+    if not v: return '', 0, '', ''
+    try: seg = int(seg or 0)
+    except Exception: seg = 0
+    c = next((c for c in v['caps'] if c['seg'] == seg), None)
+    if not c: return '', 0, '', ''          # sin capítulo exacto no hay video: nada de arrancar desde el principio
+    return v['id'], c['seg'], c['t'], v['t']
+
+PROMPT_VIDEO = """Eres editor de B12 Radio. Te doy una nota ya publicada y los capítulos (segundo · tema) de las emisiones de «Vélez por la Mañana».
+Decide si en alguna emisión se habló de la noticia de la nota. Solo vale si el capítulo trata el mismo hecho o la misma persona o entidad principal de la nota. Un tema parecido no basta. Ante la duda, responde vacío.
+Si la publicación nombra una sección o un analista del programa, prefiere el capítulo de esa sección o analista.
+Responde solo JSON: {"video_id": "", "video_seg": 0}
+"""
+def empareja(cfg, nota, cand):
+    texto = (PROMPT_VIDEO + f"\nNOTA\nTitular: {nota['titular']}\nLead: {nota['lead']}\nTexto original de Instagram:\n\"\"\"\n{nota.get('pie') or ' '.join(nota['cuerpo'])}\n\"\"\"\n"
+             f"\nEMISIONES Y CAPÍTULOS:\n{lista_capitulos(cand)}\n")
+    r = gemini(cfg, [{'text': texto}])
+    return valida_video(cand, r.get('video_id'), r.get('video_seg'))
+
 def redacta(cfg, p, videos, notas, respuestas=None):
     tz = timezone(timedelta(hours=cfg['zona_horaria_utc']))
     fecha = datetime.fromisoformat(p['timestamp'].replace('+0000', '+00:00').replace('Z', '+00:00'))
-    # videos candidatos: los publicados entre 3 días antes y 1 después de la publicación
-    cand = [v for v in videos if v.get('f') and -1 <= (fecha - datetime.fromisoformat(v['f'])).total_seconds() / 86400 <= 3]
-    lv = '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
+    cand = candidatos(videos, fecha)
+    lv = lista_capitulos(cand)
     recientes = sorted([n for n in notas.values() if n.get('estado') == 'publicada'], key=lambda n: n['fecha'], reverse=True)[:40]
     ln = '\n'.join(f"- {n['slug']} · {n['titular']} · {', '.join(n['etiquetas'])}" for n in recientes) or '(ninguna)'
     texto = (PROMPT + f"\nFECHA DE LA PUBLICACIÓN: {fecha.astimezone(tz):%Y-%m-%d %H:%M} (hora de Colombia)\n"
@@ -207,12 +235,7 @@ def redacta(cfg, p, videos, notas, respuestas=None):
     titular = re.sub(r'\s+', ' ', str(r.get('titular', ''))).strip().rstrip('.')
     cuerpo = [re.sub(r'\s+', ' ', x).strip() for x in r.get('cuerpo', []) if isinstance(x, str) and x.strip()]
     if len(titular) < 15 or not cuerpo: return dict(base, estado='omitida', motivo='respuesta incompleta del modelo'), None
-    vid, seg = str(r.get('video_id') or ''), int(r.get('video_seg') or 0)
-    v = next((x for x in cand if x['id'] == vid), None)
-    if not v: vid, seg, cap = '', 0, ''
-    else:
-        c = next((c for c in v['caps'] if c['seg'] == seg), None)
-        seg, cap = (c['seg'], c['t']) if c else (0, '')
+    vid, seg, cap, vtit = valida_video(cand, r.get('video_id'), r.get('video_seg'))
     validas = {n['slug'] for n in recientes}
     s = slug(titular) + '-' + hashlib.sha1(p['id'].encode()).hexdigest()[:5]
     seccion = r.get('seccion') if r.get('seccion') in sitio.SECCIONES else 'colombia'
@@ -220,7 +243,7 @@ def redacta(cfg, p, videos, notas, respuestas=None):
                 slug=s, tipo=r.get('tipo') if r.get('tipo') in ('noticia', 'analisis', 'opinion') else 'noticia', seccion=seccion,
                 titular=titular[:120], lead=re.sub(r'\s+', ' ', str(r.get('lead', ''))).strip()[:320], cuerpo=cuerpo[:8],
                 etiquetas=[str(e).lower().strip()[:40] for e in r.get('etiquetas', [])][:5],
-                video_id=vid, video_seg=seg, video_cap=cap, video_titulo=v['t'] if v else '',
+                video_id=vid, video_seg=seg, video_cap=cap, video_titulo=vtit, video_regla=REGLA_VIDEO, videos_vistos=sorted(x['id'] for x in cand),
                 relacionadas=[x for x in r.get('relacionadas', []) if x in validas][:3], sensible=bool(r.get('sensible')), imagen='')
     return nota, img_bytes
 
@@ -281,6 +304,25 @@ def corre(args):
         notas[p['id']] = nota; hechas += 1
         aviso(nota['estado'], '·', nota.get('titular') or nota.get('motivo'))
         if respuestas is None: time.sleep(cfg['pausa_entre_notas_seg'])
+    # 3) segunda pasada: notas recientes sin video cuando ya salió una emisión nueva (o escritas con una regla anterior)
+    if respuestas is None and not fallo:
+        ahora, pasadas = datetime.now(timezone.utc), 0
+        for n in sorted(notas.values(), key=lambda n: n.get('fecha', ''), reverse=True):
+            if pasadas >= cfg.get('max_emparejes_por_corrida', 8): break
+            if n.get('estado') != 'publicada': continue
+            f = datetime.fromisoformat(n['fecha'])
+            if (ahora - f).total_seconds() > 4 * 86400: continue
+            cand = candidatos(videos, f); ids = sorted(x['id'] for x in cand)
+            vieja_regla = n.get('video_regla', 0) < REGLA_VIDEO
+            if not cand or (not vieja_regla and (n.get('video_id') or n.get('videos_vistos') == ids)): continue
+            try:
+                vid, seg, cap, vtit = empareja(cfg, n, cand)
+            except Exception as e:
+                aviso('no se pudo emparejar con el programa:', re.sub(r'\s+', ' ', str(e))[:160]); break
+            n.update(video_id=vid, video_seg=seg, video_cap=cap, video_titulo=vtit, video_regla=REGLA_VIDEO, videos_vistos=ids)
+            pasadas += 1
+            aviso('minuto del programa ·', (f'{seg} s «{cap}»' if vid else 'no se trató'), '·', n['titular'][:70])
+            time.sleep(4)
     estado['ultima_corrida'] = datetime.now(timezone.utc).isoformat()
     estado['fallos_seguidos'] = estado.get('fallos_seguidos', 0) + 1 if (fallo and not hechas) else 0
     if fallo: estado['ultimo_fallo_gemini'] = f"{estado['ultima_corrida'][:16]} · {fallo}"
