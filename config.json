@@ -13,7 +13,10 @@
     "PLqvPj4z4Iari-CwQJKT6nmDTdW7lDU-2P"
   ],
   "canal_youtube": "UCXGFrn_FCPAY8qUIJeGEf1g",
-  "modelo_gemini": "gemini-flash-latest",
+  "modelo_gemini": "gemini-flash-lite-latest",
+  "modelos_respaldo": [
+    "gemini-flash-latest"
+  ],
   "max_notas_por_corrida": 6,
   "pausa_entre_notas_seg": 8,
   "publicaciones_a_revisar": 30,
