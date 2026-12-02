@@ -127,24 +127,39 @@ QUÉ ENTREGAR (JSON, sin texto adicional)
 Para video_id y video_seg elige únicamente entre los videos y capítulos listados; si ninguno corresponde con claridad, deja video_id vacío.
 """
 def gemini(cfg, partes):
+    """Pide la nota a Gemini. Si el modelo está saturado (503/429) o no existe (404), prueba con otros modelos flash."""
     llave = os.environ.get('GEMINI_API_KEY', '').strip()
     if not llave: raise RuntimeError('Falta la llave GEMINI_API_KEY')
     cuerpo = json.dumps({'contents': [{'parts': partes}],
                          'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.2}}).encode()
     cab = {'Content-Type': 'application/json', 'x-goog-api-key': llave}
     base = 'https://generativelanguage.googleapis.com/v1beta/'
-    modelo = os.environ.get('GEMINI_MODEL') or cfg['modelo_gemini']
-    try:
-        r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab)
-    except RuntimeError as e:
-        if 'HTTP 404' not in str(e): raise
-        lista = json.loads(http(base + 'models?pageSize=200', None, cab)).get('models', [])
-        ok = [m['name'].split('/')[-1] for m in lista if 'generateContent' in m.get('supportedGenerationMethods', []) and 'flash' in m['name'] and not re.search(r'lite|image|tts|audio|live|thinking', m['name'])]
-        if not ok: raise
-        modelo = sorted(ok)[-1]; aviso('modelo de Gemini en uso:', modelo)
-        r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab)
-    txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
-    return json.loads(re.sub(r'^```(?:json)?|```$', '', txt.strip(), flags=re.M))
+    cola = [os.environ.get('GEMINI_MODEL') or cfg['modelo_gemini']] + list(cfg.get('modelos_respaldo', []))
+    probados, listado, ultimo = [], False, None
+    while cola or not listado:
+        if not cola:   # se acabaron los configurados: se pregunta a Google qué modelos flash hay
+            listado = True
+            try:
+                lista = json.loads(http(base + 'models?pageSize=200', None, cab)).get('models', [])
+                ok = [m['name'].split('/')[-1] for m in lista if 'generateContent' in m.get('supportedGenerationMethods', [])
+                      and 'flash' in m['name'] and not re.search(r'image|tts|audio|live|embedding|robotics|computer', m['name'])]
+                ok.sort(reverse=True); ok.sort(key=lambda n: ('lite' in n, 'preview' in n or 'exp' in n))   # primero los estables y más nuevos
+                cola = [m for m in ok if m not in probados][:4]
+            except Exception as e: aviso('no se pudo listar modelos:', str(e)[:120])
+            continue
+        modelo = cola.pop(0)
+        if modelo in probados: continue
+        probados.append(modelo)
+        try:
+            r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab, intentos=2)
+            txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
+            if len(probados) > 1: aviso('respondió el modelo de respaldo', modelo)
+            return json.loads(re.sub(r'^```(?:json)?|```$', '', txt.strip(), flags=re.M))
+        except RuntimeError as e:
+            ultimo = e
+            if not re.search(r'HTTP (404|429|500|503)', str(e)): raise
+            aviso('modelo', modelo, 'no disponible ahora:', re.sub(r'\s+', ' ', str(e))[:110])
+    raise ultimo or RuntimeError('Gemini sin modelos disponibles')
 
 # ───────── Armado de una nota ─────────
 def slug(s):
@@ -215,7 +230,7 @@ def corre(args):
         if faltan == ['IG_TOKEN']:
             # Ensayo: ya hay llave de Gemini pero aún no de Instagram → Gemini redacta las publicaciones de muestra.
             aviso('ENSAYO: sin IG_TOKEN todavía; Gemini redacta las publicaciones de prueba/publicaciones.json')
-            args.muestra = ruta('prueba', 'publicaciones.json'); estado['ensayo'] = True
+            args.muestra = ruta('prueba', 'publicaciones.json'); estado['ensayo'] = True; estado.pop('esperando_llaves', None)
             pubs = lee(args.muestra, [])
         elif faltan:   # todavía sin llaves: no es un error, solo se arma el sitio con lo que haya
             aviso('faltan llaves:', ', '.join(faltan), '→ no se leen publicaciones todavía')
@@ -262,10 +277,12 @@ def corre(args):
         aviso(nota['estado'], '·', nota.get('titular') or nota.get('motivo'))
         if respuestas is None: time.sleep(cfg['pausa_entre_notas_seg'])
     estado['ultima_corrida'] = datetime.now(timezone.utc).isoformat()
+    estado['fallos_seguidos'] = estado.get('fallos_seguidos', 0) + 1 if (fallo and not hechas) else 0
+    if fallo: estado['ultimo_fallo_gemini'] = f"{estado['ultima_corrida'][:16]} · {fallo}"
     guarda(ruta('datos', 'notas.json'), notas); guarda(ruta('datos', 'estado.json'), estado)
     n = sitio.construye(cfg, notas, ruta('docs'))
     aviso('sitio armado:', n, 'notas publicadas;', hechas, 'procesadas en esta corrida')
-    if fallo and not hechas: raise RuntimeError('Gemini no respondió: ' + fallo)
+    if estado['fallos_seguidos'] >= 6: raise RuntimeError(f"Gemini lleva {estado['fallos_seguidos']} corridas sin responder: " + fallo)
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser()
