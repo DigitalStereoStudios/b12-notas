@@ -23,14 +23,14 @@
    "universidad nacional",
    "congreso"
   ],
-  "video_id": "UAKoCzo4S9w",
-  "video_seg": 1571,
-  "video_cap": "Polémica por títulos de Aída Avella",
-  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18112648064302742.jpg",
-  "video_regla": 3,
+  "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
    "99SDegzkIkc",
@@ -63,14 +63,14 @@
    "justicia transicional",
    "colombia"
   ],
-  "video_id": "UAKoCzo4S9w",
-  "video_seg": 2823,
-  "video_cap": "El Tiempo: Sandra Ramírez y FARC",
-  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17918692800493229.jpg",
-  "video_regla": 3,
+  "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
    "99SDegzkIkc",
@@ -104,14 +104,14 @@
    "seguridad nacional",
    "colombia"
   ],
-  "video_id": "UAKoCzo4S9w",
+  "video_id": "",
   "video_seg": 0,
-  "video_cap": "Reforma tributaria y ley de rescate",
-  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "video_cap": "",
+  "video_titulo": "",
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17958446937335611.jpg",
-  "video_regla": 3,
+  "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
    "99SDegzkIkc",
@@ -152,7 +152,7 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18164656621490655.jpg",
-  "video_regla": 3,
+  "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
    "99SDegzkIkc",
@@ -1019,5 +1019,224 @@
   ],
   "sensible": false,
   "imagen": "img/18125734195906357.jpg"
+ },
+ "18138649240765866": {
+  "ig_id": "18138649240765866",
+  "ig_url": "https://www.instagram.com/p/Dgdb38hBnko/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T20:40:53+00:00",
+  "pie": "#Justicia | Condenan a Carlos Caicedo a nueve años y siete meses de prisión por corrupción en Santa Marta\n\nLa Sala Penal del Tribunal Superior de Bogotá condenó, en segunda instancia, al exalcalde de Santa Marta Carlos Caicedo a nueve años y siete meses de prisión por los delitos de contrato sin cumplimiento de requisitos legales y peculado por apropiación agravado. El caso gira en torno al contrato PS-04, firmado el 20 de agosto de 2014 para modernizar la red sanitaria de la ciudad, con un valor de 6.532 millones de pesos. El Tribunal concluyó que Caicedo presidía la junta directiva de la ESE y tuvo conocimiento y participación directa en el contrato, que se adjudicó sin estudios previos y sin estar en el plan anual de adquisiciones.\n\nLas fallas provocaron la suspensión de servicios en varios centros de salud y las obras quedaron inconclusas; la de Mamatoco sigue sin terminarse. Como contexto, Caicedo está privado de la libertad en España, donde fue detenido en Lanzarote por una investigación distinta, por presuntos delitos de explotación sexual comercial de menor de 18 años, acceso carnal violento y acto sexual violento. Ese proceso está en curso y no se ha probado. Hay una discrepancia en el texto sobre la fecha de la captura: el 27 de noviembre en el cuerpo, el 28 en el pie de foto. El texto no recoge la posición de la defensa tras el fallo.\n\n#VélezPorLaMañana – Los hechos primero\n\n#CarlosCaicedo #SantaMarta #Corrupción #Colombia",
+  "huella": "5303f3bcbe8b",
+  "creada": "2026-12-02T23:55:23.832385+00:00",
+  "estado": "publicada",
+  "slug": "condenan-a-carlos-caicedo-a-nueve-anos-y-siete-meses-de-prision-196cc",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Condenan a Carlos Caicedo a nueve años y siete meses de prisión",
+  "lead": "La Sala Penal del Tribunal Superior de Bogotá condenó en segunda instancia al exalcalde de Santa Marta Carlos Caicedo por irregularidades en un contrato de salud.",
+  "cuerpo": [
+   "La Sala Penal del Tribunal Superior de Bogotá condenó, en segunda instancia, al exalcalde de Santa Marta Carlos Caicedo a nueve años y siete meses de prisión por los delitos de contrato sin cumplimiento de requisitos legales y peculado por apropiación agravado.",
+   "El fallo está relacionado con el contrato PS-04, firmado el 20 de agosto de 2014 por un valor de 6.532 millones de pesos para modernizar la red sanitaria de la ciudad. El Tribunal determinó que Caicedo presidía la junta directiva de la ESE y tuvo participación directa en la adjudicación del contrato sin estudios previos ni inclusión en el plan anual de adquisiciones.",
+   "Como consecuencia de las fallas, se suspendieron servicios en varios centros de salud y las obras quedaron inconclusas, incluido el centro de Mamatoco. Actualmente, Caicedo se encuentra privado de la libertad en España tras ser detenido en Lanzarote por una investigación distinta relacionada con presuntos delitos de explotación sexual comercial de menor de 18 años, acceso carnal violento y acto sexual violento."
+  ],
+  "etiquetas": [
+   "carlos caicedo",
+   "santa marta",
+   "corrupción",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18138649240765866.jpg"
+ },
+ "18122228873068226": {
+  "ig_id": "18122228873068226",
+  "ig_url": "https://www.instagram.com/reel/DgdeLRQinDq/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-02T21:02:13+00:00",
+  "pie": "#NoMeSorprende I La votación del proyecto que busca permitir que los colegios en concesión se extiendan a todo el país fue aplazada luego de que varios congresistas abandonaran el recinto y se rompiera el cuórum. La iniciativa plantea que los alcaldes puedan implementar este modelo de educación pública y gratuita, sin que sea obligatorio.\n\nSegún las cifras expuestas, los colegios en concesión cuestan un 28 % menos por estudiante, obtienen más de 10 puntos adicionales en las pruebas Saber 11 y aumentan las posibilidades de acceso a la educación superior. El debate vuelve a poner sobre la mesa el papel de FECODE y los intereses alrededor del sistema educativo.\n\n#NoMeSorprende #Educación #FECODE #ColegiosEnConcesión #Colombia #VelezPorLaMañana",
+  "huella": "02a4224ca505",
+  "creada": "2026-12-02T23:55:33.830524+00:00",
+  "estado": "publicada",
+  "slug": "aplazan-votacion-sobre-colegios-en-concesion-tras-ruptura-de-cuorum-244b5",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Aplazan votación sobre colegios en concesión tras ruptura de cuórum en el Congreso",
+  "lead": "La votación del proyecto que busca extender los colegios en concesión a todo el país fue aplazada tras la salida de congresistas del recinto.",
+  "cuerpo": [
+   "La iniciativa, que plantea que los alcaldes puedan implementar este modelo de educación pública y gratuita sin que sea obligatorio, quedó detenida luego de que varios legisladores abandonaran el recinto y se rompiera el cuórum.",
+   "Según las cifras expuestas, este esquema de educación cuesta un 28 % menos por estudiante, obtiene más de 10 puntos adicionales en las pruebas Saber 11 y aumenta las posibilidades de acceso a la educación superior. El debate vuelve a poner sobre la mesa el papel de Fecode y los intereses alrededor del sistema educativo."
+  ],
+  "etiquetas": [
+   "colegios en concesión",
+   "educación",
+   "fecode",
+   "congreso",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18122228873068226.jpg"
+ },
+ "18065982452568582": {
+  "ig_id": "18065982452568582",
+  "ig_url": "https://www.instagram.com/p/Dgdhgb4Bcbm/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T21:30:06+00:00",
+  "pie": "#Economía | Radican ponencia mayoritaria de la Ley de Rescate Económico con sobretasa al 40 % y ajuste al consumo\n\nSegún informó la revista Semana, tras negociaciones entre el Gobierno del presidente Abelardo De La Espriella y los congresistas ponentes, fue radicada la ponencia positiva mayoritaria para el primer debate de la Ley de Rescate Económico. Entre los cambios tributarios centrales, el documento mantiene la tarifa general de renta corporativa en 35 % pero fija una sobretasa de cinco puntos porcentuales entre 2027 y 2030 para contribuyentes con renta líquida gravable desde 38.000 UVT y conserva hasta 2030 la sobretasa de cinco puntos para entidades financieras, aseguradoras y comisionistas de bolsa —llevando la carga al 40 % de forma excluyente entre sí—, mientras deroga el impuesto al patrimonio desde 2027.\n\nDe acuerdo con el reporte periodístico, la ponencia establece un descuento del 50 % para el ICA y el 4 × 1.000, ajusta dividendos y deroga el descuento del 19 % sobre rentas cedulares superiores a 1.090 UVT, e introduce cambios en impuestos al consumo (10 % y 18 %), remesas (3 %), bebidas ultraprocesadas y licores/cervezas con destino hacia la ADRES. Asimismo, incluye un plan piloto de “IVA Cero” durante doce meses dentro de los primeros 18 meses de vigencia de la ley y el pago diferido del IVA para micro y pequeñas empresas mediante facturación electrónica y el RADIAN.\n\n#VélezPorLaMañana – Los hechos primero\n\n#LeyDeRescateEconómico #AbelardoDeLaEspriella #EconomíaColombiana #Colombia",
+  "huella": "d4580fd6bd6b",
+  "creada": "2026-12-02T23:55:45.033516+00:00",
+  "estado": "publicada",
+  "slug": "radican-ponencia-de-ley-de-rescate-economico-con-sobretasa-y-cambios-76e9a",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Radican ponencia de Ley de Rescate Económico con sobretasa y cambios tributarios",
+  "lead": "Tras negociaciones entre el Gobierno y congresistas, fue radicada la ponencia positiva mayoritaria de la Ley de Rescate Económico, que incluye sobretasas a la renta corporativa y ajustes al consumo.",
+  "cuerpo": [
+   "La ponencia positiva mayoritaria para el primer debate de la Ley de Rescate Económico fue radicada tras un proceso de negociaciones entre el Gobierno del presidente Abelardo De La Espriella y los congresistas ponentes.",
+   "El documento mantiene la tarifa general de renta corporativa en el 35 %, pero fija una sobretasa de cinco puntos porcentuales entre 2027 y 2030 para contribuyentes con renta líquida gravable desde 38.000 UVT. Asimismo, conserva hasta 2030 la sobretasa de cinco puntos para entidades financieras, aseguradoras y comisionistas de bolsa, elevando la carga al 40 % de forma excluyente entre sí, y deroga el impuesto al patrimonio a partir de 2027.",
+   "La iniciativa establece un descuento del 50 % para el ICA y el 4 por 1.000, ajusta los dividendos y deroga el descuento del 19 % sobre rentas cedulares superiores a 1.090 UVT. También introduce modificaciones en los impuestos al consumo, de remesas, a las bebidas ultraprocesadas y a los licores y cervezas con destino hacia la ADRES.",
+   "Adicionalmente, la propuesta incorpora un plan piloto de IVA Cero durante doce meses dentro de los primeros 18 meses de vigencia de la ley, así como el pago diferido del IVA para micro y pequeñas empresas mediante la facturación electrónica y el RADIAN."
+  ],
+  "etiquetas": [
+   "ley de rescate económico",
+   "impuestos",
+   "congreso",
+   "economía colombiana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [
+   "ley-de-rescate-fiscal-sigue-sin-ponencia-definitiva-en-el-congreso-575d8",
+   "faltan-15-billones-por-concertar-para-la-ponencia-de-la-ley-de-96cba"
+  ],
+  "sensible": false,
+  "imagen": "img/18065982452568582.jpg"
+ },
+ "18123094577056788": {
+  "ig_id": "18123094577056788",
+  "ig_url": "https://www.instagram.com/p/DgdoX58hpaH/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T22:30:06+00:00",
+  "pie": "#Política | Director del DAPRE expone en el Senado viaje de Petro a Venezuela con “invitada especial”\n\nSegún informó la revista Semana, el director del Departamento Administrativo de la Presidencia (DAPRE), Carlos Ríos, presentó ante la Comisión Primera del Senado un video sobre el viaje del expresidente Gustavo Petro a Venezuela el 24 de abril de 2026 para reunirse con Delcy Rodríguez, en el que habría participado Lilo Chafardet, señalada según sus publicaciones en redes sociales de vender estupefacientes y contenido para adultos, además de difundir prácticas de presunto satanismo y suspensiones corporales. El reporte indica que Chafardet mostró una credencial de “invitada especial” expedida por la Casa Militar sin vinculación contractual con el Estado y publicó imágenes del avión de la Fuerza Aérea, la sala presidencial de Catam y escoltas cargando equipaje.\n\nDe acuerdo con el reporte periodístico, Ríos vinculó este material con las denuncias sobre una presunta red de 48 mujeres —entre ellas modelos webcam y presuntas trabajadoras sexuales— que habrían acompañado al exmandatario y recibido recursos públicos en el marco del escándalo de los llamados “sexocontratos”. La información fue remitida por el DAPRE a la Fiscalía General de la Nación para su investigación.\n\n#VélezPorLaMañana – Los hechos primero\n\n#GustavoPetro #DAPRE #CarlosRíos #Colombia",
+  "huella": "5c0f529c2743",
+  "creada": "2026-12-02T23:55:55.561409+00:00",
+  "estado": "publicada",
+  "slug": "director-del-dapre-expone-en-el-senado-detalles-sobre-viaje-de-petro-70f4d",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Director del Dapre expone en el Senado detalles sobre viaje de Petro a Venezuela",
+  "lead": "El director del Dapre, Carlos Ríos, presentó un video ante el Senado sobre el viaje de Gustavo Petro a Venezuela y señaló la presencia de Lilo Chafardet con credencial de invitada especial.",
+  "cuerpo": [
+   "Durante su intervención ante la Comisión Primera del Senado, el director del Departamento Administrativo de la Presidencia (Dapre), Carlos Ríos, expuso un video sobre el viaje realizado por el entonces presidente Gustavo Petro a Venezuela el 24 de abril de 2026 para reunirse con Delcy Rodríguez. Según la información divulgada, en la comitiva habría participado Lilo Chafardet, a quien se señala en redes sociales de vender estupefacientes y contenido para adultos, además de difundir prácticas de presunto satanismo y suspensiones corporales.",
+   "El reporte detalla que Chafardet portaba una credencial de invitada especial expedida por la Casa Militar, pese a no contar con vinculación contractual con el Estado, y difundió imágenes del avión de la Fuerza Aérea, la sala presidencial de Catam y personal de escoltas cargando equipaje. De acuerdo con el informe periodístico citado, Ríos relacionó este material con las denuncias sobre una presunta red de 48 mujeres que habrían acompañado al exmandatario en el marco del escándalo de los llamados sexocontratos, por lo que la información fue remitida a la Fiscalía General de la Nación."
+  ],
+  "etiquetas": [
+   "dapre",
+   "senado de colombia",
+   "sexocontratos",
+   "carlos ríos",
+   "gustavo petro"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18123094577056788.jpg"
+ },
+ "18042271532891424": {
+  "ig_id": "18042271532891424",
+  "ig_url": "https://www.instagram.com/reel/DgdpacukVeE/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-02T22:39:46+00:00",
+  "pie": "#Tecnología I Claude, la inteligencia artificial de Anthropic, ya cuenta con una aplicación para el Apple Watch. Esta herramienta permite interactuar directamente desde el reloj, hacer preguntas y mantener conversaciones sin necesidad de acudir al teléfono.\n\nLa aplicación está disponible tanto para usuarios con cuentas gratuitas como de pago. Con esta integración, la inteligencia artificial amplía sus posibilidades de uso y lleva nuevas funciones directamente a la muñeca de los usuarios.\n\n#Innovación #Tecnología #InteligenciaArtificial #AppleWatch #ClaudeAI #VelezPorLaMañana",
+  "huella": "3dc344fad928",
+  "creada": "2026-12-02T23:56:05.856899+00:00",
+  "estado": "publicada",
+  "slug": "claude-la-inteligencia-artificial-de-anthropic-llega-al-apple-watch-6bfea",
+  "tipo": "noticia",
+  "seccion": "tecnologia",
+  "titular": "Claude, la inteligencia artificial de Anthropic, llega al Apple Watch",
+  "lead": "La inteligencia artificial Claude, desarrollada por Anthropic, cuenta con una nueva aplicación para el Apple Watch que permite interactuar directamente desde el reloj.",
+  "cuerpo": [
+   "La herramienta posibilita hacer preguntas y mantener conversaciones de manera directa desde el dispositivo, sin la necesidad de acudir al teléfono celular.",
+   "La aplicación se encuentra disponible para los usuarios con cuentas tanto gratuitas como de pago, ampliando las posibilidades de uso de la inteligencia artificial en la muñeca."
+  ],
+  "etiquetas": [
+   "tecnología",
+   "inteligencia artificial",
+   "apple watch",
+   "claude"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18042271532891424.jpg"
+ },
+ "17958519492286107": {
+  "ig_id": "17958519492286107",
+  "ig_url": "https://www.instagram.com/p/DgdtQLpJr97/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T23:12:45+00:00",
+  "pie": "",
+  "huella": "da39a3ee5e6b",
+  "creada": "2026-12-02T23:56:15.309554+00:00",
+  "estado": "omitida",
+  "motivo": "La publicacion es una promocion del programa y no contiene una noticia informativa."
  }
 }
