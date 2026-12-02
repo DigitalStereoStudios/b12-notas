@@ -133,6 +133,15 @@ Para video_id y video_seg elige únicamente entre los videos y capítulos listad
 Si los hashtags o el texto nombran una sección o un analista del programa (por ejemplo #DeBuenaFuente, #DatoMataRelato o un nombre propio), elige el capítulo de esa sección o de ese analista antes que uno general sobre el mismo tema.
 """
 MODELO_OK = []
+def a_json(txt):
+    """Lee el JSON que devuelve el modelo; si viene con adornos o comas sobrantes, intenta repararlo."""
+    txt = re.sub(r'^```(?:json)?|```$', '', (txt or '').strip(), flags=re.M).strip()
+    try: return json.loads(txt)
+    except Exception: pass
+    i, j = txt.find('{'), txt.rfind('}')
+    if i < 0 or j <= i: raise ValueError('respuesta ilegible')
+    try: return json.loads(re.sub(r',\s*([}\]])', r'\1', txt[i:j + 1]))
+    except Exception: raise ValueError('respuesta ilegible')
 def gemini(cfg, partes):
     """Pide la nota a Gemini. Si el modelo está saturado (503/429) o no existe (404), prueba con otros modelos flash."""
     llave = os.environ.get('GEMINI_API_KEY', '').strip()
@@ -160,11 +169,19 @@ def gemini(cfg, partes):
         if modelo in probados: continue
         probados.append(modelo)
         try:
-            r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab, intentos=2, sin_espera=(429,))   # 429 = sin cupo: se pasa al siguiente
-            txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
+            for vuelta in (1, 2):   # si la respuesta llega mal formada se pide una vez más
+                r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab, intentos=2, sin_espera=(429,))   # 429 = sin cupo: se pasa al siguiente
+                try:
+                    txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
+                    res = a_json(txt)
+                    if not isinstance(res, dict): raise ValueError('respuesta ilegible')
+                    break
+                except (ValueError, KeyError, IndexError, TypeError):
+                    if vuelta == 2: raise RuntimeError('respuesta ilegible del modelo ' + modelo)
+                    time.sleep(3)
             if len(probados) > 1: aviso('respondió el modelo de respaldo', modelo)
             MODELO_OK[:] = [modelo]
-            return json.loads(re.sub(r'^```(?:json)?|```$', '', txt.strip(), flags=re.M))
+            return res
         except RuntimeError as e:
             ultimo = e
             if not re.search(r'HTTP (404|429|500|503)', str(e)): raise
@@ -301,7 +318,14 @@ def corre(args):
         try:
             nota, img = redacta(cfg, p, videos, notas, respuestas)
         except Exception as e:
-            fallo = re.sub(r'\s+', ' ', str(e))[:300]; aviso('no se pudo redactar', p['id'], '→', fallo)
+            msg = re.sub(r'\s+', ' ', str(e))[:300]; aviso('no se pudo redactar', p['id'], '→', msg)
+            if 'ilegible' in msg:   # esta publicación se salta; a la tercera vez se descarta para no trancar la fila
+                il = estado.setdefault('ilegibles', {}); il[p['id']] = il.get(p['id'], 0) + 1
+                if il[p['id']] >= 3:
+                    notas[p['id']] = {'ig_id': p['id'], 'ig_url': p.get('permalink', ''), 'ig_tipo': p.get('media_type', ''), 'fecha': p['timestamp'].replace('+0000', '+00:00'),
+                                      'huella': huella, 'estado': 'omitida', 'motivo': 'El modelo no devolvió una nota legible en tres intentos.', 'pie': pie[:3000]}
+                continue
+            fallo = msg
             break
         nota['huella'] = huella
         if vieja and vieja.get('slug') and nota.get('estado') == 'publicada': nota['slug'] = vieja['slug']; nota['creada'] = vieja.get('creada', nota['creada'])
