@@ -127,6 +127,7 @@ QUÉ ENTREGAR (JSON, sin texto adicional)
  "etiquetas": ["2 a 5 temas en minúscula, p. ej. reforma tributaria"],
  "video_id": "id del video del programa donde se trató, o cadena vacía",
  "video_seg": segundo exacto de inicio tomado de los capítulos que te doy, o 0,
+ "video_evidencia": "frase copiada tal cual del resumen o del título del capítulo de esa emisión donde se menciona el mismo hecho, o cadena vacía",
  "relacionadas": ["slug de notas ya publicadas sobre el mismo tema, máx. 3"],
  "sensible": true/false}
 Para video_id y video_seg elige únicamente entre los videos y capítulos listados, y solo si el capítulo trata el mismo hecho o la misma persona o entidad principal de la publicación. Un tema parecido no basta: ante la duda, deja video_id vacío y video_seg en 0.
@@ -200,7 +201,7 @@ def imagen_de(p):
         return h[0].get('thumbnail_url') or h[0].get('media_url') or p.get('media_url')
     return p.get('media_url')
 
-REGLA_VIDEO = 3   # versión de la regla para elegir el minuto; al subirla, las notas viejas se vuelven a emparejar
+REGLA_VIDEO = 5   # versión de la regla para elegir el minuto; al subirla, las notas viejas se vuelven a emparejar
 def candidatos(videos, fecha):
     """Emisiones con capítulos publicadas entre 3 días antes y día y medio después de la publicación
     (lo que sale en Instagram por la tarde suele tratarse en el noticiero de la mañana siguiente)."""
@@ -209,14 +210,35 @@ def candidatos(videos, fecha):
 def lista_capitulos(cand):
     return '\n'.join(f"- video_id {v['id']} · {v['t']} · publicado {v['f'][:10]}" + (f"\n  Resumen de la emisión: {v['d']}" if v.get('d') else '')
                      + ''.join(f"\n    {c['seg']} s · {c['t']}" for c in v['caps']) for v in cand) or '(ninguno)'
-def valida_video(cand, vid, seg):
-    """Solo se acepta un video y un segundo que existan en la lista que recibió el modelo."""
+STOP = set('colombia colombiano colombianos velez manana politica gobierno presidente nacional pais programa segun para este esta como tras desde sobre entre ante video noticia noticias economia mundo deportes hoy ayer tambien'.split())
+def norm(t):
+    t = unicodedata.normalize('NFKD', t or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
+def entidades(texto):
+    """Nombres propios y siglas del texto de la nota (sin hashtags): la base para comprobar que el capítulo habla de lo mismo."""
+    texto = re.sub(r'#\S+', ' ', texto or '')
+    pal = re.findall(r'\b[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑáéíóúñü]{3,}\b|\b[A-ZÁÉÍÓÚÑ]{3,}\b', texto)
+    return {norm(w) for w in pal} - STOP
+def valida_video(cand, vid, seg, texto_nota='', evidencia=''):
+    """Se acepta el video solo si: 1) el video y el segundo existen en la lista que recibió el modelo;
+    2) la frase de evidencia está copiada tal cual del resumen o de los capítulos de esa emisión;
+    3) esa frase y el título del capítulo comparten al menos dos nombres propios con la nota."""
     v = next((x for x in cand if x['id'] == str(vid or '')), None)
     if not v: return '', 0, '', ''
     try: seg = int(seg or 0)
     except Exception: seg = 0
     c = next((c for c in v['caps'] if c['seg'] == seg), None)
     if not c: return '', 0, '', ''          # sin capítulo exacto no hay video: nada de arrancar desde el principio
+    fuente = norm(v.get('d', '') + ' ' + ' '.join(x['t'] for x in v['caps']))
+    ev = norm(evidencia)
+    if len(ev) < 12 or ev not in fuente: return '', 0, '', ''
+    donde = set((ev + ' ' + norm(c['t'])).split())
+    propios = entidades(texto_nota) & donde                                   # nombres propios en común
+    largas = {w for w in norm(re.sub(r'#\S+', ' ', texto_nota)).split() if len(w) >= 5} - STOP
+    palabras = largas & donde                                                 # palabras de peso en común
+    etiquetas = {norm(h).replace(' ', '') for h in re.findall(r'#(\w+)', texto_nota)}
+    seccion = norm(c['t'].split(':')[0]).replace(' ', '') in etiquetas        # la publicación nombra la sección o el analista del capítulo
+    if not (seccion or len(propios) >= 2 or len(palabras) >= 3): return '', 0, '', ''
     return v['id'], c['seg'], c['t'], v['t']
 
 PROMPT_VIDEO = """Eres editor de B12 Radio. Te doy una nota ya publicada y, de cada emisión de «Vélez por la Mañana», su resumen y sus capítulos (segundo · tema).
@@ -224,13 +246,14 @@ Decide si en alguna emisión se habló de la noticia de la nota. Apóyate en el 
 Solo vale si el resumen o el capítulo mencionan el mismo hecho o la misma persona o entidad principal de la nota. Un tema parecido no basta. Ante la duda, responde vacío.
 Si varias emisiones lo trataron, elige la más cercana después de la publicación.
 Si la publicación nombra una sección o un analista del programa, prefiere el capítulo de esa sección o analista.
-Responde solo JSON: {"video_id": "", "video_seg": 0}
+En "evidencia" copia tal cual, palabra por palabra, la frase del resumen donde se menciona ese hecho (si el resumen no lo menciona, el título del capítulo).
+Responde solo JSON: {"video_id": "", "video_seg": 0, "evidencia": ""}
 """
 def empareja(cfg, nota, cand):
     texto = (PROMPT_VIDEO + f"\nNOTA\nTitular: {nota['titular']}\nLead: {nota['lead']}\nTexto original de Instagram:\n\"\"\"\n{nota.get('pie') or ' '.join(nota['cuerpo'])}\n\"\"\"\n"
              f"\nEMISIONES Y CAPÍTULOS:\n{lista_capitulos(cand)}\n")
     r = gemini(cfg, [{'text': texto}])
-    return valida_video(cand, r.get('video_id'), r.get('video_seg'))
+    return valida_video(cand, r.get('video_id'), r.get('video_seg'), nota['titular'] + ' ' + (nota.get('pie') or ''), r.get('evidencia') or '')
 
 def redacta(cfg, p, videos, notas, respuestas=None):
     tz = timezone(timedelta(hours=cfg['zona_horaria_utc']))
@@ -260,7 +283,7 @@ def redacta(cfg, p, videos, notas, respuestas=None):
     titular = re.sub(r'\s+', ' ', str(r.get('titular', ''))).strip().rstrip('.')
     cuerpo = [re.sub(r'\s+', ' ', x).strip() for x in r.get('cuerpo', []) if isinstance(x, str) and x.strip()]
     if len(titular) < 15 or not cuerpo: return dict(base, estado='omitida', motivo='respuesta incompleta del modelo'), None
-    vid, seg, cap, vtit = valida_video(cand, r.get('video_id'), r.get('video_seg'))
+    vid, seg, cap, vtit = valida_video(cand, r.get('video_id'), r.get('video_seg'), titular + ' ' + (p.get('caption') or ''), r.get('video_evidencia') or '')
     validas = {n['slug'] for n in recientes}
     s = slug(titular) + '-' + hashlib.sha1(p['id'].encode()).hexdigest()[:5]
     seccion = r.get('seccion') if r.get('seccion') in sitio.SECCIONES else 'colombia'
