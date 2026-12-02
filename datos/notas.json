@@ -1,1 +1,77 @@
-{}
+{
+ "DgdJkDfk1LR": {
+  "ig_id": "DgdJkDfk1LR",
+  "ig_url": "https://www.instagram.com/velezporlamanana/reel/DgdJkDfk1LR/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-02T14:40:00+00:00",
+  "huella": "e41b9be453a8",
+  "creada": "2026-12-02T20:42:10.668160+00:00",
+  "estado": "publicada",
+  "slug": "sin-ponencia-definitiva-la-ley-de-rescate-fiscal-en-el-congreso-be345",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Sin ponencia definitiva la Ley de Rescate Fiscal en el Congreso",
+  "lead": "La Ley de Rescate Fiscal continúa sin ponencia definitiva en el Congreso debido a la falta de acuerdos entre el Gobierno y los congresistas sobre varios puntos de la propuesta.",
+  "cuerpo": [
+   "El trámite legislativo de la iniciativa enfrenta demoras y diferencias clave, entre las que figuran los impuestos a la medicina prepagada, la cerveza y las bebidas azucaradas, así como la posible venta de activos del Estado.",
+   "Según lo expuesto en el programa, todavía persiste un faltante de 15 billones de pesos para completar la meta de recaudo establecida."
+  ],
+  "etiquetas": [
+   "ley de rescate fiscal",
+   "reforma fiscal",
+   "congreso",
+   "economia"
+  ],
+  "video_id": "UAKoCzo4S9w",
+  "video_seg": 196,
+  "video_cap": "Se enreda la ley de rescate",
+  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": ""
+ },
+ "DgdM9Bkh4Tj": {
+  "ig_id": "DgdM9Bkh4Tj",
+  "ig_url": "https://www.instagram.com/velezporlamanana/p/DgdM9Bkh4Tj/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T15:10:00+00:00",
+  "huella": "da39a3ee5e6b",
+  "creada": "2026-12-02T20:43:25.363043+00:00",
+  "estado": "omitida",
+  "motivo": "La publicación de Instagram no contiene texto ni información noticiosa."
+ },
+ "DgdQYdBkSir": {
+  "ig_id": "DgdQYdBkSir",
+  "ig_url": "https://www.instagram.com/velezporlamanana/reel/DgdQYdBkSir/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-02T15:30:00+00:00",
+  "huella": "c58e83155a03",
+  "creada": "2026-12-02T20:44:08.728191+00:00",
+  "estado": "publicada",
+  "slug": "colombia-tiene-la-segunda-tarifa-de-impuesto-de-renta-mas-alta-segun-0a3cc",
+  "tipo": "analisis",
+  "seccion": "economia",
+  "titular": "Colombia tiene la segunda tarifa de impuesto de renta más alta, según Dato Mata Relato",
+  "lead": "Con una tarifa del 35 %, Colombia se ubica solo detrás de Francia en impuesto de renta, en medio de discusiones sobre un incremento al 40 % que aumentaría la presión sobre las empresas, según se expuso en Vélez por la Mañana.",
+  "cuerpo": [
+   "En la sección Dato Mata Relato de Vélez por la Mañana se expuso que Colombia registra una tarifa de impuesto de renta del 35 %, cifra con la que ocupa el segundo lugar entre los países con mayor tasa, situándose únicamente por detrás de Francia. Dentro del espacio se analizó que un eventual incremento al 40 % ejercería mayor presión sobre las empresas y su capacidad de inversión.",
+   "A este panorama se suma el impuesto al patrimonio, sobre el cual se explicó que solo cuatro países de la OCDE lo aplican y que en Colombia alcanza hasta el 1,5 % para patrimonios que superan los 12.000 millones de pesos. Finalmente, se indicó cómo la acumulación de tributos tanto nacionales como locales eleva la carga fiscal general que asumen las compañías."
+  ],
+  "etiquetas": [
+   "impuesto de renta",
+   "impuestos",
+   "reforma tributaria",
+   "empresas",
+   "ocde"
+  ],
+  "video_id": "UAKoCzo4S9w",
+  "video_seg": 3831,
+  "video_cap": "Dato Mata Relato: infierno fiscal colombiano",
+  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "relacionadas": [
+   "sin-ponencia-definitiva-la-ley-de-rescate-fiscal-en-el-congreso-be345"
+  ],
+  "sensible": false,
+  "imagen": ""
+ }
+}
