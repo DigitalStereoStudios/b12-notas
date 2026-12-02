@@ -125,6 +125,7 @@ QUÉ ENTREGAR (JSON, sin texto adicional)
  "relacionadas": ["slug de notas ya publicadas sobre el mismo tema, máx. 3"],
  "sensible": true/false}
 Para video_id y video_seg elige únicamente entre los videos y capítulos listados; si ninguno corresponde con claridad, deja video_id vacío.
+Si los hashtags o el texto nombran una sección o un analista del programa (por ejemplo #DeBuenaFuente, #DatoMataRelato o un nombre propio), elige el capítulo de esa sección o de ese analista antes que uno general sobre el mismo tema.
 """
 def gemini(cfg, partes):
     """Pide la nota a Gemini. Si el modelo está saturado (503/429) o no existe (404), prueba con otros modelos flash."""
