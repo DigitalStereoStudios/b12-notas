@@ -212,12 +212,20 @@ def corre(args):
     if args.muestra: pubs = lee(args.muestra, [])
     else:
         faltan = [k for k in ('GEMINI_API_KEY', 'IG_TOKEN') if not os.environ.get(k, '').strip()]
-        if faltan:   # todavía sin llaves: no es un error, solo se arma el sitio con lo que haya
+        if faltan == ['IG_TOKEN']:
+            # Ensayo: ya hay llave de Gemini pero aún no de Instagram → Gemini redacta las publicaciones de muestra.
+            aviso('ENSAYO: sin IG_TOKEN todavía; Gemini redacta las publicaciones de prueba/publicaciones.json')
+            args.muestra = ruta('prueba', 'publicaciones.json'); estado['ensayo'] = True
+            pubs = lee(args.muestra, [])
+        elif faltan:   # todavía sin llaves: no es un error, solo se arma el sitio con lo que haya
             aviso('faltan llaves:', ', '.join(faltan), '→ no se leen publicaciones todavía')
             estado['esperando_llaves'] = faltan; guarda(ruta('datos', 'estado.json'), estado)
             guarda(ruta('datos', 'notas.json'), notas); sitio.construye(cfg, notas, ruta('docs')); return
-        estado.pop('esperando_llaves', None)
-        renueva_token(estado); pubs = instagram(cfg)
+        else:
+            estado.pop('esperando_llaves', None)
+            if estado.pop('ensayo', None):   # al conectar Instagram se borran las notas del ensayo
+                notas.clear(); aviso('Instagram conectado: se descartan las notas del ensayo')
+            renueva_token(estado); pubs = instagram(cfg)
     aviso(len(pubs), 'publicaciones leídas de Instagram')
     videos = lee(args.videos, []) if args.videos else videos_programa(cfg)
     aviso(len(videos), 'videos del programa;', sum(1 for v in videos if v['caps']), 'con capítulos')
@@ -229,7 +237,7 @@ def corre(args):
             if n['ig_id'] not in ids and n['fecha'][:19] > mas_vieja and n.get('estado') == 'publicada':
                 n['estado'] = 'retirada'; aviso('retirada (ya no está en Instagram):', n.get('titular'))
     # 2) notas nuevas, o texto corregido en Instagram
-    hechas = 0
+    hechas, fallo = 0, ''
     for p in sorted(pubs, key=lambda p: p['timestamp']):
         if hechas >= cfg['max_notas_por_corrida']: break
         pie = p.get('caption') or ''
@@ -242,7 +250,7 @@ def corre(args):
         try:
             nota, img = redacta(cfg, p, videos, notas, respuestas)
         except Exception as e:
-            aviso('no se pudo redactar', p['id'], '→', e); estado['ultimo_error'] = f'{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}'[:300]
+            fallo = re.sub(r'\s+', ' ', str(e))[:300]; aviso('no se pudo redactar', p['id'], '→', fallo)
             break
         nota['huella'] = huella
         if vieja and vieja.get('slug') and nota.get('estado') == 'publicada': nota['slug'] = vieja['slug']; nota['creada'] = vieja.get('creada', nota['creada'])
@@ -257,6 +265,7 @@ def corre(args):
     guarda(ruta('datos', 'notas.json'), notas); guarda(ruta('datos', 'estado.json'), estado)
     n = sitio.construye(cfg, notas, ruta('docs'))
     aviso('sitio armado:', n, 'notas publicadas;', hechas, 'procesadas en esta corrida')
+    if fallo and not hechas: raise RuntimeError('Gemini no respondió: ' + fallo)
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser()
