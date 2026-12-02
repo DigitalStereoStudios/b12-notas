@@ -467,5 +467,46 @@
   "creada": "2026-12-02T23:25:31.559339+00:00",
   "estado": "omitida",
   "motivo": "Ya existe una nota publicada previamente en la web sobre este mismo tema (slug: fuerza-publica-puede-ingresar-a-universidades-bajo-excepciones-73e8c), por lo que no constituye una novedad informativa "
+ },
+ "17893012284688293": {
+  "ig_id": "17893012284688293",
+  "ig_url": "https://www.instagram.com/p/DgcpRUclUbO/",
+  "ig_tipo": "CAROUSEL_ALBUM",
+  "fecha": "2026-12-02T13:18:40+00:00",
+  "pie": "El periodismo en Colombia atraviesa un momento crítico.\nUn atentado con explosivos contra Caracol Radio en Cali, en la madrugada del 2 de diciembre de 2026, confirma una persecución sistemática que hoy apunta directamente contra los medios del Grupo Prisa y el Grupo RCN.\n\nAunque el artefacto lanzado contra el edificio -que también alberga una librería- no dejó víctimas, sí evidenció la vulnerabilidad de las redacciones tras un año de alertas y atentados previos .\n\nEl historial de agresiones contra la infraestructura de medios en el último año es extenso y preocupante. Según documentó Reporteros Sin Fronteras (RSF), la sede de RCN en Cali ya había sido blanco de al menos cuatro ataques con explosivos desde noviembre de 2025, incluyendo una granada que no detonó y un paquete explosivo activado con mecha que dañó oficinas y vidrios sin dejar heridos.\n\nEl punto más álgido de tensión se registró el pasado noviembre, cuando las autoridades alertaron sobre un plan del Eln para atentar contra las instalaciones de Caracol Televisión y RCN en Bogotá.\nImágenes: Juan Pablo Rueda / El tiempo",
+  "huella": "e4ec3c4e73dd",
+  "creada": "2026-12-02T23:28:52.709167+00:00",
+  "estado": "publicada",
+  "slug": "atentado-con-explosivos-contra-caracol-radio-en-cali-addac",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Atentado con explosivos contra Caracol Radio en Cali",
+  "lead": "Un atentado con explosivos sacudió la madrugada del 2 de diciembre de 2026 las instalaciones de Caracol Radio en Cali, en un hecho que confirma una persecución sistemática contra los medios de comunicación.",
+  "cuerpo": [
+   "Un atentado con explosivos fue perpetrado en la madrugada del 2 de diciembre de 2026 contra el edificio que alberga a Caracol Radio en Cali, el cual también incluye una librería. El hecho no dejó víctimas, pero evidenció la vulnerabilidad de las redacciones tras un año de alertas y ataques previos.",
+   "El historial de agresiones contra la infraestructura de medios documentado por Reporteros Sin Fronteras señala que la sede de RCN en Cali había sido blanco de al menos cuatro ataques con explosivos desde noviembre de 2025. El punto más álgido de tensión se registró el pasado noviembre, cuando las autoridades alertaron sobre un plan del Eln para atentar contra las instalaciones de Caracol Televisión y RCN en Bogotá."
+  ],
+  "etiquetas": [
+   "atentado",
+   "caracol radio",
+   "cali",
+   "medios de comunicacion",
+   "seguridad"
+  ],
+  "video_id": "UAKoCzo4S9w",
+  "video_seg": 109,
+  "video_cap": "Atentado con granada contra Caracol Radio",
+  "video_titulo": "EN VIVO | Lanzan granada a Caracol Radio y se enreda reforma | Vélez por la Mañana hoy 2 dic",
+  "video_regla": 3,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/17893012284688293.jpg"
  }
 }
