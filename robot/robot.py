@@ -49,9 +49,9 @@ def instagram(cfg):
     if tok.startswith('IG'):   # token de "Instagram API con inicio de sesión de Instagram"
         url = f'https://graph.instagram.com/me/media?fields={CAMPOS}&limit={n}&access_token={tok}'
     else:                      # token de página de Facebook (no vence)
-        uid = os.environ.get('IG_USER_ID', '').strip()
-        if not uid: raise RuntimeError('Con token de Facebook también hace falta IG_USER_ID')
-        url = f'https://graph.facebook.com/v25.0/{uid}/media?fields={CAMPOS}&limit={n}&access_token={tok}'
+        uid = os.environ.get('IG_USER_ID', '').strip() or str(cfg.get('instagram_user_id', '')).strip()
+        if not uid: raise RuntimeError('Con token de Facebook hace falta el número de la cuenta de Instagram (instagram_user_id en config.json)')
+        url = f'https://graph.facebook.com/{cfg.get("graph_version", "v27.0")}/{uid}/media?fields={CAMPOS}&limit={n}&access_token={tok}'
     return json.loads(http(url)).get('data', [])
 
 def renueva_token(estado):
