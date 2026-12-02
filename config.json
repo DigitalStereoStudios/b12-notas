@@ -1,7 +1,7 @@
 {
   "sitio_nombre": "B12 Radio",
   "sitio_lema": "Noticias de Vélez por la Mañana",
-  "url_base": "",
+  "url_base": "https://digitalstereostudios.github.io/b12-notas",
   "url_portal": "https://www.b12radio.com",
   "instagram_usuario": "velezporlamanana",
   "zona_horaria_utc": -5,
