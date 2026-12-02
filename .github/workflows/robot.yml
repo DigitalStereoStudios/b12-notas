@@ -34,12 +34,16 @@ jobs:
           git add -A datos docs
           git diff --cached --quiet || git commit -m "Notas: $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push
+      # Si la publicación del sitio falla por un tropiezo de GitHub, no se marca la corrida como fallida: la siguiente lo publica.
       - uses: actions/configure-pages@v5
         if: always()
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
         if: always()
+        continue-on-error: true
         with:
           path: docs
       - id: deployment
         if: always()
+        continue-on-error: true
         uses: actions/deploy-pages@v4
