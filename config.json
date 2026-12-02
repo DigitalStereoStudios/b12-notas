@@ -27,5 +27,6 @@
   "spotify_show": "2sCKid5LqMOahYrcpAgFdk",
   "youtube_suscribir": "https://www.youtube.com/@LuisCVelez?sub_confirmation=1",
   "adsense_cliente": "",
-  "modo_prueba": true
+  "modo_prueba": false,
+  "indexar": false
 }
