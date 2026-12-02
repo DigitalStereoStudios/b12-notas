@@ -1,10 +1,8 @@
 {
- "esperando_llaves": [
-  "GEMINI_API_KEY",
-  "IG_TOKEN"
- ],
  "ensayo": true,
- "ultima_corrida": "2026-12-02T20:33:22.745630+00:00",
+ "ultima_corrida": "2026-12-02T20:37:26.395761+00:00",
  "ultimo_error": "2026-12-02 20:33 UTC · Gemini no respondió: HTTP 503 en https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
- "alerta_enviada": "2026-12-02T20:33:22.747396+00:00"
+ "alerta_enviada": "2026-12-02T20:33:22.747396+00:00",
+ "fallos_seguidos": 1,
+ "ultimo_fallo_gemini": "2026-12-02T20:37 · HTTP 503 en https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } "
 }
