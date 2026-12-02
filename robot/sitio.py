@@ -81,7 +81,7 @@ def pagina(cfg, r, titulo, desc, cuerpo, extra_head='', color='#1A8FE3'):
     ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(cfg["adsense_cliente"])}" crossorigin="anonymous"></script>'
            if cfg.get('adsense_cliente') else '')
     prueba = '<div class="prueba">Sitio de prueba · todavía no está enlazado desde b12radio.com</div>' if cfg.get('modo_prueba') else ''
-    noindex = '<meta name="robots" content="noindex">' if cfg.get('modo_prueba') else ''
+    noindex = '' if cfg.get('indexar') else '<meta name="robots" content="noindex">'   # hasta decidir la dirección definitiva
     nav = ''.join(f'<a href="{r}seccion/{k}/">{v[0]}</a>' for k, v in SECCIONES.items() if k in cfg.get('_secciones_vivas', ()))
     return f"""<!doctype html><html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titulo)}</title><meta name="description" content="{e(desc)}">{noindex}
@@ -183,7 +183,7 @@ def construye(cfg, notas, salida):
     if base:
         urls = [base + '/'] + [f'{base}/nota/{n["slug"]}/' for n in pubs]
         escribe('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{e(u)}</loc></url>' for u in urls) + '</urlset>')
-        escribe('robots.txt', ('User-agent: *\nDisallow: /\n' if cfg.get('modo_prueba') else f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n'))
+        escribe('robots.txt', (f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n' if cfg.get('indexar') else 'User-agent: *\nDisallow: /\n'))
         items = ''.join(f'<item><title>{e(n["titular"])}</title><link>{base}/nota/{n["slug"]}/</link><guid>{base}/nota/{n["slug"]}/</guid><description>{e(n["lead"])}</description>'
                         f'<pubDate>{datetime.fromisoformat(n["fecha"]).strftime("%a, %d %b %Y %H:%M:%S +0000")}</pubDate></item>' for n in pubs[:40])
         escribe('rss.xml', f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(cfg["sitio_nombre"])}</title><link>{base}/</link><description>{e(cfg["sitio_lema"])}</description>{items}</channel></rss>')
