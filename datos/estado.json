@@ -1,0 +1,6 @@
+{
+ "esperando_llaves": [
+  "GEMINI_API_KEY",
+  "IG_TOKEN"
+ ]
+}
