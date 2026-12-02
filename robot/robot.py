@@ -24,7 +24,7 @@ def guarda(p, o):
     with open(p, 'w', encoding='utf-8') as f: json.dump(o, f, ensure_ascii=False, indent=1)
 def aviso(*a): print('[robot]', *a, flush=True)
 
-def http(url, datos=None, cabeceras=None, binario=False, intentos=3):
+def http(url, datos=None, cabeceras=None, binario=False, intentos=3, sin_espera=()):
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, data=datos, headers=cabeceras or {'User-Agent': 'b12-robot/1.0'})
@@ -33,7 +33,7 @@ def http(url, datos=None, cabeceras=None, binario=False, intentos=3):
                 return b if binario else b.decode('utf-8', 'replace')
         except urllib.error.HTTPError as e:
             cuerpo = e.read().decode('utf-8', 'replace')[:400]
-            if e.code in (429, 500, 502, 503) and i < intentos - 1:
+            if e.code in (429, 500, 502, 503) and e.code not in sin_espera and i < intentos - 1:
                 time.sleep(20 * (i + 1)); continue
             raise RuntimeError(f'HTTP {e.code} en {url.split("?")[0]}: {cuerpo}')
         except Exception as e:
@@ -124,9 +124,10 @@ QUÉ ENTREGAR (JSON, sin texto adicional)
  "video_seg": segundo exacto de inicio tomado de los capítulos que te doy, o 0,
  "relacionadas": ["slug de notas ya publicadas sobre el mismo tema, máx. 3"],
  "sensible": true/false}
-Para video_id y video_seg elige únicamente entre los videos y capítulos listados; si ninguno corresponde con claridad, deja video_id vacío.
+Para video_id y video_seg elige únicamente entre los videos y capítulos listados, y solo si el capítulo trata el mismo hecho o la misma persona o entidad principal de la publicación. Un tema parecido no basta: ante la duda, deja video_id vacío y video_seg en 0.
 Si los hashtags o el texto nombran una sección o un analista del programa (por ejemplo #DeBuenaFuente, #DatoMataRelato o un nombre propio), elige el capítulo de esa sección o de ese analista antes que uno general sobre el mismo tema.
 """
+MODELO_OK = []
 def gemini(cfg, partes):
     """Pide la nota a Gemini. Si el modelo está saturado (503/429) o no existe (404), prueba con otros modelos flash."""
     llave = os.environ.get('GEMINI_API_KEY', '').strip()
@@ -135,7 +136,8 @@ def gemini(cfg, partes):
                          'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.2}}).encode()
     cab = {'Content-Type': 'application/json', 'x-goog-api-key': llave}
     base = 'https://generativelanguage.googleapis.com/v1beta/'
-    cola = [os.environ.get('GEMINI_MODEL') or cfg['modelo_gemini']] + list(cfg.get('modelos_respaldo', []))
+    # primero el modelo que ya respondió en esta corrida; así no se pierde tiempo con los que están sin cupo
+    cola = ([MODELO_OK[0]] if MODELO_OK else []) + [os.environ.get('GEMINI_MODEL') or cfg['modelo_gemini']] + list(cfg.get('modelos_respaldo', []))
     probados, listado, ultimo = [], False, None
     while cola or not listado:
         if not cola:   # se acabaron los configurados: se pregunta a Google qué modelos flash hay
@@ -153,9 +155,10 @@ def gemini(cfg, partes):
         if modelo in probados: continue
         probados.append(modelo)
         try:
-            r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab, intentos=2)
+            r = http(f'{base}models/{modelo}:generateContent', cuerpo, cab, intentos=2, sin_espera=(429,))   # 429 = sin cupo: se pasa al siguiente
             txt = json.loads(r)['candidates'][0]['content']['parts'][0]['text']
             if len(probados) > 1: aviso('respondió el modelo de respaldo', modelo)
+            MODELO_OK[:] = [modelo]
             return json.loads(re.sub(r'^```(?:json)?|```$', '', txt.strip(), flags=re.M))
         except RuntimeError as e:
             ultimo = e
@@ -196,7 +199,7 @@ def redacta(cfg, p, videos, notas, respuestas=None):
         except Exception as e: aviso('imagen sin descargar:', e)
     r = (respuestas or {}).get(p['id']) if respuestas is not None else gemini(cfg, partes)
     if r is None: raise RuntimeError('sin respuesta de prueba para ' + p['id'])
-    base = {'ig_id': p['id'], 'ig_url': p.get('permalink', ''), 'ig_tipo': p.get('media_type', ''), 'fecha': fecha.isoformat(),
+    base = {'ig_id': p['id'], 'ig_url': p.get('permalink', ''), 'ig_tipo': p.get('media_type', ''), 'fecha': fecha.isoformat(), 'pie': (p.get('caption') or '')[:3000],
             'huella': hashlib.sha1((p.get('caption') or '').encode()).hexdigest()[:12], 'creada': datetime.now(timezone.utc).isoformat()}
     if not r.get('publicar'):
         return dict(base, estado='omitida', motivo=str(r.get('motivo', ''))[:200]), None
