@@ -1283,5 +1283,46 @@
   ],
   "sensible": false,
   "imagen": "img/18197523079402414.jpg"
+ },
+ "18102097943678188": {
+  "ig_id": "18102097943678188",
+  "ig_url": "https://www.instagram.com/p/Dgd2GsLn5Tq/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-03T00:30:04+00:00",
+  "pie": "#Política | Registrador Hernán Penagos reacciona a informes de la DNI sobre supuesto plan electoral en 2026\n\nSegún informó la revista Semana, el registrador nacional, Hernán Penagos, se pronunció por primera vez sobre los informes en poder de la Dirección Nacional de Inteligencia (DNI) que advierten sobre un presunto plan del anterior gobierno de Gustavo Petro para alterar los resultados de las elecciones presidenciales de junio de 2026 a favor de Iván Cepeda. Durante un encuentro con organizaciones académicas y de la sociedad civil en Medellín, Penagos expresó: “Lo que ustedes han visto de los informes, nunca me imaginé que eso estuviese ocurriendo, de la Dirección Nacional de Inteligencia. Evidencia que, de pronto, la estrategia era mucho más grande de lo que uno pensaba”.\n\nDe acuerdo con el reporte periodístico, el registrador señaló que la entidad se preparó frente a ataques informáticos, desinformación y polarización, pero no contemplaba una acción sistemática para frustrar un proceso electoral, y cuestionó: “Si un proceso electoral sale mal, los que fracasamos somos todos, no es la Registraduría, menos el registrador. Es la sociedad en su conjunto”. La información recabada por la DNI es investigada por la Fiscalía General de la Nación y ya cuenta con una persona capturada dentro de las pesquisas.\n\n#VélezPorLaMañana – Los hechos primero\n\n#HernánPenagos #Registraduría #DNI #Colombia",
+  "huella": "c47f4626ce66",
+  "creada": "2026-12-03T02:27:04.438206+00:00",
+  "estado": "publicada",
+  "slug": "registrador-penagos-reacciona-a-informes-de-la-dni-sobre-plan-bb211",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Registrador Penagos reacciona a informes de la DNI sobre plan electoral",
+  "lead": "El registrador nacional, Hernán Penagos, se pronunció sobre los informes de la DNI que advierten de un presunto plan del anterior gobierno para alterar las elecciones de 2026.",
+  "cuerpo": [
+   "Durante un encuentro con organizaciones académicas y de la sociedad civil en Medellín, el registrador nacional, Hernán Penagos, se pronunció por primera vez sobre los informes en poder de la Dirección Nacional de Inteligencia (DNI) que advierten sobre un presunto plan del anterior gobierno de Gustavo Petro para alterar los resultados de las elecciones presidenciales de junio de 2026 a favor de Iván Cepeda.",
+   "Penagos expresó que nunca se imaginó que los informes de la inteligencia estuviesen ocurriendo y señaló que la entidad se preparó frente a ataques informáticos y desinformación, pero no contemplaba una acción sistemática para frustrar el proceso electoral. La información recabada por la DNI es investigada por la Fiscalía General de la Nación y cuenta con una persona capturada."
+  ],
+  "etiquetas": [
+   "registraduría",
+   "hernán penagos",
+   "dni",
+   "elecciones 2026",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18102097943678188.jpg"
  }
 }
