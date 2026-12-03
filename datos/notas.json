@@ -33,8 +33,10 @@
   "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
    "99SDegzkIkc",
    "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
    "IE1GgLVVAuA",
    "UAKoCzo4S9w",
    "UZFj-KF-e7c"
@@ -73,8 +75,10 @@
   "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
    "99SDegzkIkc",
    "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
    "IE1GgLVVAuA",
    "UAKoCzo4S9w",
    "UZFj-KF-e7c"
@@ -104,18 +108,20 @@
    "seguridad nacional",
    "colombia"
   ],
-  "video_id": "",
-  "video_seg": 0,
-  "video_cap": "",
-  "video_titulo": "",
+  "video_id": "IE1GgLVVAuA",
+  "video_seg": 701,
+  "video_cap": "Abelardo de la Espriella retira cuadro de Petro",
+  "video_titulo": "EN VIVO | Demandan a Petro y retiran su cuadro de Palacio | Vélez por la Mañana hoy 1 dic",
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17958446937335611.jpg",
   "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
    "99SDegzkIkc",
    "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
    "IE1GgLVVAuA",
    "UAKoCzo4S9w",
    "UZFj-KF-e7c"
@@ -155,11 +161,14 @@
   "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
    "99SDegzkIkc",
    "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
    "IE1GgLVVAuA",
    "UAKoCzo4S9w",
-   "UZFj-KF-e7c"
+   "UZFj-KF-e7c",
+   "c3FoWMm5Ml8"
   ]
  },
  "18057459212598503": {
@@ -186,21 +195,24 @@
    "economía colombiana",
    "reforma tributaria"
   ],
-  "video_id": "",
-  "video_seg": 0,
-  "video_cap": "",
-  "video_titulo": "",
+  "video_id": "UAKoCzo4S9w",
+  "video_seg": 134,
+  "video_cap": "Se enreda ley de rescate económico en Congreso",
+  "video_titulo": "Proponen renta del 40 % a empresas y atacan Caracol Radio | Vélez por la Mañana hoy 2 dic",
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18057459212598503.jpg",
   "video_regla": 5,
   "videos_vistos": [
    "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
    "99SDegzkIkc",
    "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
    "IE1GgLVVAuA",
    "UAKoCzo4S9w",
-   "UZFj-KF-e7c"
+   "UZFj-KF-e7c",
+   "c3FoWMm5Ml8"
   ]
  },
  "18071409704789249": {
@@ -2198,5 +2210,196 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18136707106750249.jpg"
+ },
+ "18141377944729564": {
+  "ig_id": "18141377944729564",
+  "ig_url": "https://www.instagram.com/reel/DgfwwAaiUYI/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-03T18:22:12+00:00",
+  "pie": "#ULTIMAHORA| Nuevo ataque contra la Policía en San Vicente del Caguán, Caquetá. Una motocicleta explotó al paso de dos patrullas en el sector El Laguito, sobre la vía principal de la antigua zona rosa. El hecho dejó un uniformado y tres civiles heridos.\n\nVideo suministrado por Policía Nacional.",
+  "huella": "2286d9688c6f",
+  "creada": "2026-12-03T21:58:00.386383+00:00",
+  "estado": "omitida",
+  "motivo": "La publicación corresponde a un hecho de orden público reciente (San Vicente del Caguán) que no ha sido abordado ni tratado en los videos del programa correspondientes a esta fecha, por lo que no cuen"
+ },
+ "18131727125300738": {
+  "ig_id": "18131727125300738",
+  "ig_url": "https://www.instagram.com/reel/Dgf88unDHgU/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-03T20:09:26+00:00",
+  "pie": "#NOMESORPRENDE | Las denuncias sobre la presunta instrumentalización de mujeres en el Gobierno abren nuevos cuestionamientos. Según lo revelado por el director del DAPRE, 39 de las 48 mujeres mencionadas trabajaban en plataformas de contenido para adultos, mientras otras nueve habrían cumplido funciones como intermediarias.\n\nTambién surgen interrogantes sobre la vinculación de algunas de estas mujeres a cargos públicos, los requisitos exigidos y los cambios en los manuales de funciones. Mientras tanto, las reacciones políticas se centran en la defensa del Gobierno y dejan sobre la mesa el debate sobre la protección de las mujeres y la investigación de los hechos.\n\n#NoMeSorprende  #Sexocontratos  #Gobierno #Mujeres  #Política  #VelezPorLaMañana",
+  "huella": "16f82a1ccc5a",
+  "creada": "2026-12-03T21:58:11.119030+00:00",
+  "estado": "publicada",
+  "slug": "nuevos-cuestionamientos-por-presunta-instrumentalizacion-de-mujeres-c405a",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Nuevos cuestionamientos por presunta instrumentalización de mujeres en el Gobierno",
+  "lead": "Las denuncias sobre la presunta instrumentalización de mujeres en el Gobierno abren nuevos cuestionamientos políticos, tras revelarse que 39 de las 48 mencionadas trabajaban en plataformas para adultos.",
+  "cuerpo": [
+   "Las denuncias sobre la presunta instrumentalización de mujeres en el Gobierno abren nuevos cuestionamientos. Según lo revelado por el director del DAPRE, 39 de las 48 mujeres mencionadas trabajaban en plataformas de contenido para adultos, mientras otras nueve habrían cumplido funciones como intermediarias.",
+   "También surgen interrogantes sobre la vinculación de algunas de estas mujeres a cargos públicos, los requisitos exigidos y los cambios en los manuales de funciones. Mientras tanto, las reacciones políticas se centran en la defensa del Gobierno y dejan sobre la mesa el debate sobre la protección de las mujeres y la investigación de los hechos."
+  ],
+  "etiquetas": [
+   "dapre",
+   "carlos ríos",
+   "gustavo petro",
+   "congreso de la república",
+   "sexocontratos"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
+   "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w",
+   "c3FoWMm5Ml8"
+  ],
+  "relacionadas": [
+   "denuncian-red-de-contratos-en-el-gobierno-petro-y-avanza-ley-de-5828a",
+   "director-del-dapre-expone-en-el-senado-detalles-sobre-red-de-de5b5",
+   "reacciones-politicas-tras-video-de-excontratista-en-la-casa-de-narino-3ed08"
+  ],
+  "sensible": false,
+  "imagen": "img/18131727125300738.jpg"
+ },
+ "18182008300447482": {
+  "ig_id": "18182008300447482",
+  "ig_url": "https://www.instagram.com/p/Dgf-7Q-uHmc/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-03T20:25:38+00:00",
+  "pie": "#Justicia | Personería de Bogotá sanciona a tres exfuncionarios de Salud por teléfonos IP que subieron más de 1.300 % en 35 días\n\nLa Personería de Bogotá sancionó a tres exfuncionarios de la Secretaría Distrital de Salud por irregularidades en la compra de teléfonos IP. Mediante el Fallo Sancionatorio No. 119 del 30 de noviembre de 2026, impuso suspensión de nueve meses a Héctor Germán Páramo Urrea, exdirector de TIC; de siete meses a Luis Miguel de San Martín Úsuga Samudio, exsubsecretario corporativo; y sanción a Luz Myriam Ciro Flórez, exsubdirectora de Contratación. Según la entidad, en julio de 2021 los equipos se compraron a $196.663 cada uno y en noviembre a $202.370, pero el 28 de diciembre, 35 días después, se pactaron a $2.923.801 para 2022 y $2.983.694 para 2023, antes de IVA, una diferencia superior a $2,7 millones por equipo.\n\nLa alerta surgió cuando funcionarios que recibían los equipos advirtieron que teléfonos similares se habían comprado antes a precios muy inferiores. Como contexto, la contratación buscaba modernizar la infraestructura de las cuatro Subredes Integradas de Servicios de Salud, con un presupuesto superior a $22.677 millones, y terminó con 360 equipos devueltos y más de $1.785 millones sin ejecutar. Se trata de sanciones disciplinarias, no penales. El texto no precisa la sanción de Ciro Flórez ni recoge la posición de los sancionados.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Bogotá #SecretaríaDeSalud #Personería #Contratación",
+  "huella": "e89d9bdb1f7c",
+  "creada": "2026-12-03T21:58:48.251389+00:00",
+  "estado": "publicada",
+  "slug": "personeria-sanciona-a-tres-exfuncionarios-de-salud-de-bogota-por-60ea9",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Personería sanciona a tres exfuncionarios de Salud de Bogotá por compra de teléfonos IP",
+  "lead": "La Personería de Bogotá impuso sanciones disciplinarias a tres exfuncionarios de la Secretaría Distrital de Salud por irregularidades en la adquisición de teléfonos IP, cuyos precios se incrementaron más de un 1.300 % en cuestión de semanas.",
+  "cuerpo": [
+   "Mediante el Fallo Sancionatorio No. 119 del 30 de noviembre de 2026, la Personería de Bogotá impuso una suspensión de nueve meses a Héctor Germán Páramo Urrea, exdirector de TIC; de siete meses a Luis Miguel de San Martín Úsuga Samudio, exsubsecretario corporativo; y una sanción a Luz Myriam Ciro Flórez, exsubdirectora de Contratación. Según la entidad, en julio de 2021 los equipos se adquirieron a 196.663 pesos cada uno y en noviembre a 202.370 pesos, pero el 28 de diciembre, 35 días después, se pactaron a 2.923.801 pesos para 2022 y a 2.983.694 pesos para 2023, antes de IVA, lo que representa una diferencia superior a 2,7 millones de pesos por equipo.",
+   "La alerta se originó cuando los funcionarios que recibieron los dispositivos advirtieron que aparatos similares se habían comprado previamente a costos muy inferiores. El proceso de contratación tenía como propósito modernizar la infraestructura de las cuatro Subredes Integradas de Servicios de Salud, con un presupuesto superior a 22.677 millones de pesos, y concluyó con 360 equipos devueltos y más de 1.785 millones de pesos sin ejecutar. La entidad precisó que se trata de sanciones disciplinarias y no penales, mientras que el texto no detalla la sanción específica de Ciro Flórez ni incluye la postura de los implicados."
+  ],
+  "etiquetas": [
+   "bogotá",
+   "secretaría de salud",
+   "personería",
+   "contratación",
+   "justicia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
+   "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w",
+   "c3FoWMm5Ml8"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18182008300447482.jpg"
+ },
+ "18020439782985973": {
+  "ig_id": "18020439782985973",
+  "ig_url": "https://www.instagram.com/reel/DggEY_lFE7Z/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-03T21:14:54+00:00",
+  "pie": "#MINICONTROL | Aunque los procesos judiciales contra Laura Sarabia siguen avanzando, la Fiscalía acaba de llamarla a juicio. La exfuncionaria fue imputada por presuntos delitos relacionados con abuso de función pública, constreñimiento ilegal y peculado por uso. Además, la Procuraduría abrió un proceso disciplinario por presuntas irregularidades en su nombramiento como embajadora de Colombia en Reino Unido.\n\nPese a los cuestionamientos por su paso por algunos de los cargos más importantes del Gobierno, Sarabia permanece en la Embajada en Londres y ahora participa en espacios de análisis político. El debate está sobre la mesa: ¿ha logrado pasar la página de los escándalos que marcaron su trayectoria en el Gobierno?\n\n#MiniControl  #LauraSarabia  #Gobierno #Justicia #Política  #VelezPorLaMañana",
+  "huella": "e7a14a9ba659",
+  "creada": "2026-12-03T21:59:01.858273+00:00",
+  "estado": "publicada",
+  "slug": "fiscalia-llama-a-juicio-a-laura-sarabia-y-la-procuraduria-abre-proceso-0a249",
+  "tipo": "analisis",
+  "seccion": "colombia",
+  "titular": "Fiscalía llama a juicio a Laura Sarabia y la Procuraduría abre proceso",
+  "lead": "La Fiscalía llamó a juicio a la exfuncionaria Laura Sarabia por presuntos delitos de abuso de función pública, constreñimiento ilegal y peculado por uso. Adicionalmente, la Procuraduría abrió un proceso disciplinario por su nombramiento como embajadora.",
+  "cuerpo": [
+   "La Fiscalía General de la Nación llamó a juicio a la exfuncionaria Laura Sarabia tras avanzar en los procesos judiciales en su contra. Sarabia fue imputada por presuntos delitos relacionados con abuso de función pública, constreñimiento ilegal y peculado por uso.",
+   "Paralelamente, la Procuraduría General de la Nación abrió un proceso disciplinario por presuntas irregularidades en su nombramiento como embajadora de Colombia en Reino Unido. Pese a los cuestionamientos, Sarabia permanece en la Embajada en Londres y participa en espacios de análisis político."
+  ],
+  "etiquetas": [
+   "laura sarabia",
+   "fiscalía",
+   "procuraduría",
+   "gobierno",
+   "justicia"
+  ],
+  "video_id": "c3FoWMm5Ml8",
+  "video_seg": 5777,
+  "video_cap": "María Andrea Nieto: juicio a Laura Sarabia",
+  "video_titulo": "EN VIVO | Denuncian contratos de Petro y avanza ley de rescate | Vélez por la Mañana hoy 3 dic",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
+   "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w",
+   "c3FoWMm5Ml8"
+  ],
+  "relacionadas": [
+   "fiscalia-acusa-a-laura-sarabia-por-tres-delitos-en-el-caso-de-fb4be"
+  ],
+  "sensible": true,
+  "imagen": "img/18020439782985973.jpg"
+ },
+ "18122759107988923": {
+  "ig_id": "18122759107988923",
+  "ig_url": "https://www.instagram.com/p/DggGTQbHhzo/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-03T21:30:05+00:00",
+  "pie": "#Bogotá | Personería sanciona a exfuncionarios de Salud en Bogotá por sobrecostos en teléfonos IP \n\nSegún informó la revista Semana, la Personería de Bogotá emitió el Fallo Sancionatorio No. 119 del 30 de noviembre de 2026 con el que impuso suspensiones disciplinarias a tres exfuncionarios de la Secretaría Distrital de Salud por irregularidades en la contratación de teléfonos IP para modernizar la infraestructura de las cuatro subredes de salud de la ciudad, en un marco contractual superior a los $22.677 millones. La entidad suspendió por nueve meses a Héctor Germán Páramo Urrea, exdirector de Tecnologías de la Información y las Comunicaciones, y por siete meses a Luis Miguel de San Martín Úsuga Samudio, exsubsecretario corporativo, así como a Luz Myriam Ciro Flórez, exsubdirectora de Contratación.\n\nDe acuerdo con el reporte periodístico, la Personería señaló que en apenas 35 días el valor unitario de los equipos pasó de $202.370 el 23 de noviembre de 2021 a $2.923.801 para 2022 y $2.983.694 para 2023 antes de IVA —tras haberse comprado a $196.663 en julio de 2021—, lo que representó un alza de más de $2,7 millones por unidad y más del 1.300 %. Tras las alertas, se devolvieron 360 teléfonos entregados en 2022, se excluyeron 150 previstos para 2023 y al liquidarse el contrato el 2 de diciembre de 2023 quedaron más de $1.785 millones sin ejecutar.\n\n#VélezPorLaMañana – Los hechos primero\n\n#PersoneríaDeBogotá #SecretaríaDeSalud #Bogotá #Colombia",
+  "huella": "1c2d3262aecf",
+  "creada": "2026-12-03T21:59:14.526370+00:00",
+  "estado": "publicada",
+  "slug": "personeria-sanciona-a-exfuncionarios-de-salud-de-bogota-por-a7374",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Personería sanciona a exfuncionarios de Salud de Bogotá por sobrecostos",
+  "lead": "La Personería de Bogotá impuso suspensiones disciplinarias a tres exfuncionarios de la Secretaría Distrital de Salud por irregularidades en la contratación de teléfonos IP.",
+  "cuerpo": [
+   "Mediante el Fallo Sancionatorio No. 119 del 30 de noviembre de 2026, la Personería de Bogotá sancionó a tres exfuncionarios de la Secretaría Distrital de Salud debido a irregularidades detectadas en la contratación para modernizar la infraestructura tecnológica de las cuatro subredes de salud de la ciudad, un proceso contractual superior a los 22.677 millones de pesos.",
+   "La entidad de control impuso una suspensión de nueve meses a Héctor Germán Páramo Urrea, exdirector de Tecnologías de la Información y las Comunicaciones. Asimismo, sancionó por siete meses a Luis Miguel de San Martín Úsuga Samudio, exsubsecretario corporativo, y a Luz Myriam Ciro Flórez, exsubdirectora de contratación."
+  ],
+  "etiquetas": [
+   "bogotá",
+   "secretaría de salud",
+   "personería",
+   "contratación",
+   "justicia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "8vlzJGMhJGo",
+   "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w",
+   "c3FoWMm5Ml8"
+  ],
+  "relacionadas": [
+   "personeria-sanciona-a-tres-exfuncionarios-de-salud-de-bogota-por-60ea9"
+  ],
+  "sensible": false,
+  "imagen": "img/18122759107988923.jpg"
  }
 }
