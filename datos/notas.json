@@ -1238,5 +1238,50 @@
   "creada": "2026-12-02T23:56:15.309554+00:00",
   "estado": "omitida",
   "motivo": "La publicacion es una promocion del programa y no contiene una noticia informativa."
+ },
+ "18197523079402414": {
+  "ig_id": "18197523079402414",
+  "ig_url": "https://www.instagram.com/p/DgdvPRXPsa6/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-02T23:30:05+00:00",
+  "pie": "#Política | Director del DAPRE expone en el Senado pruebas y cifras sobre presunta red de “sexocontratos”\n\nSegún informó la revista Semana, el director del Departamento Administrativo de la Presidencia (DAPRE), Carlos Ríos, presentó este 2 de diciembre ante la Comisión Primera del Senado un informe y material audiovisual sobre la denunciada red de 48 mujeres vinculadas al anterior gobierno de Gustavo Petro, en el que aseguró que el 100 % de esos contratos fueron directos, el 91 % incumplía requisitos, el costo anual asciende a $8.028 millones sin contar viáticos ni provisionalidades, y se utilizaron inmuebles en Quinta Paredes y El Salitre. Ríos sostuvo: “Aquí hacían las fiestas, casas del Gobierno usadas para las fiestas (...) sacarlas de allá para, supuestamente, según Petro, sacarlas de estas conductas y que pudieran tener la fortuna de trabajar en el Gobierno nacional”.\n\nDe acuerdo con el reporte periodístico, Ríos también difundió un video sobre Jessica Tatiana González para refutar sus denuncias de persecución en la Casa de Nariño, mencionó la participación de nueve intermediarias en entidades como la Aeronáutica Civil, la Superintendencia de Vigilancia, el Ministerio de Salud y el Fondo Único de TIC, y señaló coincidencias en viajes internacionales a destinos como Dubái, Doha, El Cairo, Caracas y Manta. El funcionario afirmó: “A donde iba Petro iban ellas; antes eran webcam y entraron al gobierno”.\n\n#VélezPorLaMañana – Los hechos primero\n\n#CarlosRíos #GustavoPetro #DAPRE #Colombia",
+  "huella": "556808b53f23",
+  "creada": "2026-12-03T00:03:17.264959+00:00",
+  "estado": "publicada",
+  "slug": "director-del-dapre-expone-en-el-senado-detalles-sobre-red-de-de5b5",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Director del Dapre expone en el Senado detalles sobre red de sexocontratos",
+  "lead": "El director del Dapre, Carlos Ríos, presentó ante la Comisión Primera del Senado un informe sobre una red de 48 mujeres vinculadas al anterior gobierno.",
+  "cuerpo": [
+   "El director del Departamento Administrativo de la Presidencia (Dapre), Carlos Ríos, presentó este 2 de diciembre ante la Comisión Primera del Senado un informe y material audiovisual sobre la denunciada red de 48 mujeres vinculadas al anterior gobierno de Gustavo Petro. Según la información difundida, el 100 por ciento de los contratos fueron directos, el 91 por ciento incumplía requisitos y el costo anual asciende a 8.028 millones de pesos sin contar viáticos ni provisionalidades, utilizando inmuebles en Quinta Paredes y El Salitre.",
+   "Ríos sostuvo durante su intervención: “Aquí hacían las fiestas, casas del Gobierno usadas para las fiestas (...) sacarlas de allá para, supuestamente, según Petro, sacarlas de estas conductas y que pudieran tener la fortuna de trabajar en el Gobierno nacional”. Asimismo, el funcionario difundió un video sobre Jessica Tatiana González para refutar denuncias de persecución y señaló la participación de nueve intermediarias en entidades como la Aeronáutica Civil, la Superintendencia de Vigilancia, el Ministerio de Salud y el Fondo Único de TIC."
+  ],
+  "etiquetas": [
+   "carlos ríos",
+   "dapre",
+   "senado de colombia",
+   "sexocontratos",
+   "gustavo petro"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "3DwY1Gy9byA",
+   "99SDegzkIkc",
+   "BvrqfAU7Er8",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w"
+  ],
+  "relacionadas": [
+   "director-del-dapre-expone-en-el-senado-detalles-sobre-viaje-de-petro-70f4d",
+   "director-del-dapre-expone-en-el-senado-nuevos-detalles-de-los-ae858",
+   "cruce-entre-ivan-cepeda-y-enrique-gomez-en-la-comision-primera-por-912e2"
+  ],
+  "sensible": false,
+  "imagen": "img/18197523079402414.jpg"
  }
 }
