@@ -2965,5 +2965,51 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18004969215031919.jpg"
+ },
+ "18078870896742489": {
+  "ig_id": "18078870896742489",
+  "ig_url": "https://www.instagram.com/p/Dghp3h_QGCE/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-04T12:00:06+00:00",
+  "pie": "#Economía | Reforma tributaria propone sobretasa a grandes empresas y abre debate por una tarifa de renta del 40 %\n\nLa ponencia que discutirán las comisiones económicas propone una sobretasa de 5 % al impuesto de renta para empresas con rentas líquidas superiores a $1.990 millones. Según el artículo de El País, unas 6.000 compañías pagarían una tarifa de hasta 40 %, mientras se mantienen descuentos por ICA y cuatro por mil y se elimina el impuesto al patrimonio.\n\nEl columnista Alberto Casas Santamaría advierte que el proyecto aún enfrenta debate y que las diferencias entre las bancadas podrían dificultar su aprobación. También recoge el temor del analista Ricardo Ávila a que el Congreso termine aprobando un texto que mezcle recortes y nuevos impuestos sin coherencia. La afirmación de que sería la tasa más alta del mundo corresponde al artículo citado.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Impuestos #Empresas #Congreso #EconomíaColombiana",
+  "huella": "5e254528e219",
+  "creada": "2026-12-04T12:12:25.764222+00:00",
+  "estado": "publicada",
+  "slug": "reforma-tributaria-plantea-sobretasa-del-5-a-grandes-empresas-7f0ab",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Reforma tributaria plantea sobretasa del 5 % a grandes empresas",
+  "lead": "La ponencia que discutirán las comisiones económicas propone una sobretasa de 5 % al impuesto de renta para empresas con rentas líquidas superiores a $1.990 millones.",
+  "cuerpo": [
+   "La ponencia que discutirán las comisiones económicas propone una sobretasa de 5 % al impuesto de renta para empresas con rentas líquidas superiores a $1.990 millones. Unas 6.000 compañías pagarían una tarifa de hasta 40 %, mientras se mantienen descuentos por ICA y cuatro por mil y se elimina el impuesto al patrimonio.",
+   "El columnista Alberto Casas Santamaría advierte que el proyecto aún enfrenta debate y que las diferencias entre las bancadas podrían dificultar su aprobación. Por su parte, el analista Ricardo Ávila expresa temor a que el Congreso termine aprobando un texto que mezcle recortes y nuevos impuestos sin coherencia."
+  ],
+  "etiquetas": [
+   "impuestos",
+   "empresas",
+   "congreso",
+   "economía colombiana"
+  ],
+  "video_id": "c3FoWMm5Ml8",
+  "video_seg": 1317,
+  "video_cap": "Reforma tributaria avanza en el Congreso",
+  "video_titulo": "EN VIVO | Denuncian contratos de Petro y avanza ley de rescate | Vélez por la Mañana hoy 3 dic",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8vlzJGMhJGo",
+   "BvrqfAU7Er8",
+   "G-Ywa2oITj4",
+   "GnuDRz4QWyg",
+   "IE1GgLVVAuA",
+   "UAKoCzo4S9w",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8"
+  ],
+  "relacionadas": [
+   "proponen-elevar-al-40-la-renta-de-las-empresas-mas-grandes-en-colombia-e9c7e",
+   "radican-ponencia-de-ley-de-rescate-economico-con-sobretasa-y-cambios-76e9a"
+  ],
+  "sensible": false,
+  "imagen": "img/18078870896742489.jpg"
  }
 }
