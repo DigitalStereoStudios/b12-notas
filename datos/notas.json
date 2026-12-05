@@ -4268,5 +4268,54 @@
   ],
   "sensible": false,
   "imagen": "img/17991533319002380.jpg"
+ },
+ "18203029150381420": {
+  "ig_id": "18203029150381420",
+  "ig_url": "https://www.instagram.com/p/DgkA7bxBEBn/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-05T10:00:06+00:00",
+  "pie": "#Política | Petro invita a Uribe a unir fuerzas contra impuestos de la Ley de Rescate\n\nEl expresidente Gustavo Petro pidió a Álvaro Uribe y a la bancada del Centro Democrático respaldar al Pacto Histórico y a otros sectores para impedir impuestos que, según dijo, afectarían a la clase media y a los trabajadores. “Hago una invitación muy cordial, respetuosa”, escribió en X.\n\nPetro propuso como alternativa trasladar a Colpensiones recursos que, según él, adeudan los fondos privados de pensiones. También atribuyó el déficit fiscal al subsidio a la gasolina implementado durante el gobierno de Iván Duque y cuestionó los cambios al impuesto de renta y el aumento de cotizaciones de salud.\n\n#VélezPorLaMañana – Los hechos primero\n\n#GustavoPetro #ÁlvaroUribe #LeyDeRescate #Impuestos",
+  "huella": "4d937647ecf0",
+  "creada": "2026-12-05T10:59:18.902318+00:00",
+  "estado": "publicada",
+  "slug": "gustavo-petro-invita-a-alvaro-uribe-a-frenar-impuestos-de-la-ley-de-10bea",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Gustavo Petro invita a Álvaro Uribe a frenar impuestos de la Ley de Rescate",
+  "lead": "El expresidente Gustavo Petro pidió a Álvaro Uribe y al Centro Democrático respaldar al Pacto Histórico para impedir gravámenes que afectarían a la clase media y a los trabajadores.",
+  "cuerpo": [
+   "El expresidente Gustavo Petro hizo una invitación al exmandatario Álvaro Uribe y a la bancada del Centro Democrático para unirse y frenar los nuevos impuestos contemplados en la Ley de Rescate, los cuales, según indicó, perjudicarían a los trabajadores y a la clase media. \"Hago una invitación muy cordial, respetuosa\", escribió en la red social X.",
+   "Como alternativa a estas medidas, Petro propuso trasladar a Colpensiones los recursos que, de acuerdo con su postura, adeudan los fondos privados de pensiones. Asimismo, atribuyó el actual déficit fiscal al subsidio a la gasolina implementado en la administración de Iván Duque y cuestionó las modificaciones al impuesto de renta y el incremento en las cotizaciones de salud."
+  ],
+  "etiquetas": [
+   "gustavo petro",
+   "álvaro uribe",
+   "ley de rescate",
+   "impuestos",
+   "colpensiones"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8vlzJGMhJGo",
+   "G-Ywa2oITj4",
+   "GnuDRz4QWyg",
+   "UAKoCzo4S9w",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "luis-carlos-velez-responsabiliza-a-gustavo-petro-por-la-crisis-fiscal-8d9c8",
+   "reforma-tributaria-plantea-sobretasa-del-5-a-grandes-empresas-7f0ab",
+   "aprobada-en-primer-debate-ley-de-rescate-fiscal-con-poder-para-4d11d"
+  ],
+  "sensible": false,
+  "imagen": "img/18203029150381420.jpg"
  }
 }
