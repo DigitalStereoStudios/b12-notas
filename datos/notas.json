@@ -4317,5 +4317,52 @@
   ],
   "sensible": false,
   "imagen": "img/18203029150381420.jpg"
+ },
+ "18119610962464075": {
+  "ig_id": "18119610962464075",
+  "ig_url": "https://www.instagram.com/p/DgkHzQsBAun/",
+  "ig_tipo": "CAROUSEL_ALBUM",
+  "fecha": "2026-12-05T11:00:08+00:00",
+  "pie": "#Mundo | Maduro envió un mensaje desde prisión minutos antes del regreso de Edmundo González\n\nNicolás Maduro y su esposa, Cilia Flores, difundieron un escrito desde prisión para agradecer el respaldo de sus seguidores y expresar esperanza de recuperar la libertad. El mensaje, con referencias religiosas, se publicó poco antes de que Edmundo González Urrutia aterrizara en Venezuela tras más de dos años en el exilio.\n\n“Que cada quien lleve su cruz. Nosotros llevamos la nuestra”, escribió Maduro. González salió de Venezuela en 2024, después de las elecciones presidenciales en las que la oposición denunció fraude y lo reconoció como ganador.\n\n#VélezPorLaMañana – Los hechos primero\n\n#NicolásMaduro #EdmundoGonzález #Venezuela #CiliaFlores",
+  "huella": "b362dd66bcc3",
+  "creada": "2026-12-05T11:57:04.898576+00:00",
+  "estado": "publicada",
+  "slug": "maduro-difundio-escrito-desde-prision-antes-del-regreso-de-edmundo-7ade1",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Maduro difundió escrito desde prisión antes del regreso de Edmundo González",
+  "lead": "Nicolás Maduro y su esposa, Cilia Flores, difundieron un escrito desde prisión para agradecer el respaldo de sus seguidores y expresar esperanza de recuperar la libertad.",
+  "cuerpo": [
+   "Nicolás Maduro y su esposa, Cilia Flores, difundieron un escrito desde prisión para agradecer el respaldo de sus seguidores y expresar esperanza de recuperar la libertad. El mensaje contiene referencias religiosas y se conoció minutos antes de que Edmundo González Urrutia aterrizara en Venezuela tras más de dos años en el exilio.",
+   "“Que cada quien lleve su cruz. Nosotros llevamos la nuestra”, escribió Maduro en el texto. Por su parte, González salió de Venezuela en 2024, después de las elecciones presidenciales en las que la oposición denunció fraude y lo reconoció como ganador."
+  ],
+  "etiquetas": [
+   "nicolás maduro",
+   "edmundo gonzález",
+   "venezuela",
+   "cilia flores"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8vlzJGMhJGo",
+   "G-Ywa2oITj4",
+   "GnuDRz4QWyg",
+   "UAKoCzo4S9w",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "edmundo-gonzalez-regresa-a-venezuela-tras-mas-de-dos-anos-de-exilio-5a1d4",
+   "edmundo-gonzalez-regresa-a-venezuela-tras-27-meses-en-el-exilio-f476a"
+  ],
+  "sensible": false,
+  "imagen": "img/18119610962464075.jpg"
  }
 }
