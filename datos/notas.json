@@ -4408,5 +4408,50 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18101034929133752.jpg"
+ },
+ "18652317553002926": {
+  "ig_id": "18652317553002926",
+  "ig_url": "https://www.instagram.com/reel/DgkcbtiiKkn/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-05T14:00:58+00:00",
+  "pie": "Revelan video de Steve Edwin Mylrea, piloto canadiense que habría sobrevolado La Habana, Cuba, en una avioneta desde la que lanzó panfletos, antes de aterrizar en California, Estados Unidos. Fue capturado por las autoridades del condado de Monroe",
+  "huella": "f8a8f61ff159",
+  "creada": "2026-12-05T14:28:00.782325+00:00",
+  "estado": "publicada",
+  "slug": "revelan-video-de-piloto-canadiense-que-habria-sobrevolado-la-habana-80149",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Revelan video de piloto canadiense que habría sobrevolado La Habana",
+  "lead": "Las autoridades del condado de Monroe capturaron al piloto canadiense Steve Edwin Mylrea tras presuntamente sobrevolar La Habana y lanzar panfletos.",
+  "cuerpo": [
+   "Fue revelado un video de Steve Edwin Mylrea, el piloto canadiense que habría sobrevolado La Habana, Cuba, en una avioneta desde la cual lanzó panfletos antes de aterrizar en Estados Unidos.",
+   "Tras su llegada a territorio estadounidense, específicamente en California, el piloto fue capturado por las autoridades del condado de Monroe."
+  ],
+  "etiquetas": [
+   "cuba",
+   "la habana",
+   "estados unidos",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8vlzJGMhJGo",
+   "G-Ywa2oITj4",
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "avioneta-lanza-panfletos-en-la-habana-y-diaz-canel-denuncia-318cb"
+  ],
+  "sensible": false,
+  "imagen": "img/18652317553002926.jpg"
  }
 }
