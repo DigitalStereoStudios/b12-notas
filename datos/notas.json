@@ -4819,5 +4819,51 @@
   "creada": "2026-12-05T20:30:07.312078+00:00",
   "estado": "omitida",
   "motivo": "La imagen publicada en Instagram corresponde a una nota diferente (sobre contratos en el ICBF) al texto de la publicación, que trata sobre un secuestro en Villavicencio. Al haber una contradicción evi"
+ },
+ "18082019243743773": {
+  "ig_id": "18082019243743773",
+  "ig_url": "https://www.instagram.com/p/DglMdrItfCS/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-05T21:00:08+00:00",
+  "pie": "#Política | Ríos: “Eso lo tendrá que identificar la Fiscalía”: menciona presuntos encuentros con menores y una semana de Juliana Guerrero en Palacio\n\nEl director del Dapre, Carlos Ríos, afirmó que remitieron a la Fiscalía información sobre una presunta red de mujeres vinculada al expresidente Gustavo Petro. En entrevista con SEMANA, sostuvo que en reuniones atribuidas a Petro habrían participado menores de edad, pero no entregó fechas, lugares ni identidades. “Eso lo tendrá que identificar la Fiscalía”, dijo.\n\nRíos también aseguró que Juliana Guerrero permaneció en la Casa de Nariño entre el 7 y el 13 de febrero de 2025, según la bitácora de ingreso que citó. Los señalamientos están pendientes de verificación judicial; el texto compartido indica que Petro, su defensa y las demás personas mencionadas no habían respondido.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Dapre #Fiscalía #GustavoPetro #CasaDeNariño",
+  "huella": "bbaa6c03a30a",
+  "creada": "2026-12-05T21:26:54.930186+00:00",
+  "estado": "publicada",
+  "slug": "rios-afirma-que-remitieron-a-la-fiscalia-informacion-sobre-red-3a206",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ríos afirma que remitieron a la Fiscalía información sobre red vinculada a Petro",
+  "lead": "El director del Dapre, Carlos Ríos, sostuvo que entregaron a la Fiscalía datos sobre una presunta red de mujeres vinculada al expresidente Gustavo Petro y señaló que en reuniones habrían participado menores de edad.",
+  "cuerpo": [
+   "El director del Departamento Administrativo de la Presidencia (Dapre), Carlos Ríos, afirmó que remitieron a la Fiscalía información relacionada con una presunta red de mujeres vinculada al expresidente Gustavo Petro. En una entrevista con SEMANA, indicó que en reuniones atribuidas al exmandatario habrían participado menores de edad, aunque precisó que no entregó fechas, lugares ni identidades. «Eso lo tendrá que identificar la Fiscalía», señaló.",
+   "Ríos también aseguró que Juliana Guerrero permaneció en la Casa de Nariño entre el 7 y el 13 de febrero de 2025, de acuerdo con una bitácora de ingreso que citó. Los señalamientos se encuentran pendientes de verificación judicial, y según se indicó, el expresidente Petro, su defensa y las demás personas mencionadas no habían respondido a las acusaciones."
+  ],
+  "etiquetas": [
+   "carlos ríos",
+   "dapre",
+   "gustavo petro",
+   "fiscalía",
+   "casa de nariño"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8vlzJGMhJGo",
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "carlos-rios-pide-investigar-a-madre-de-yannai-kadamani-por-presunta-7d938",
+   "cuestionan-desvio-de-debate-por-denuncias-de-contratacion-en-el-dapre-f0ada"
+  ],
+  "sensible": true,
+  "imagen": "img/18082019243743773.jpg"
  }
 }
