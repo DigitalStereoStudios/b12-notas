@@ -5169,5 +5169,48 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17959590777033295.jpg"
+ },
+ "18346954255260647": {
+  "ig_id": "18346954255260647",
+  "ig_url": "https://www.instagram.com/p/DgmlwARB3fk/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-06T10:00:20+00:00",
+  "pie": "#Política | Bitácoras registran nueve ingresos a Palacio del señalado hacker de la DNI y seis de su hermano\n\nLos registros de la Casa de Nariño citados por SEMANA muestran nueve ingresos de Carlos Andrés Oyola y seis de su hermano gemelo, Cristian Javier, entre 2022 y 2026. Los dos coincidieron en Palacio en dos ocasiones. Las bitácoras no detallan el motivo de las visitas.\n\nOyola está bajo investigación por su presunta participación en un plan para interferir en los sistemas de la Registraduría durante las elecciones de 2026. La anterior administración de la DNI dijo a SEMANA que sus funciones no requerían presencia en los despachos presidenciales y que no realizó misiones de inteligencia ni habló con Gustavo Petro. La finalidad de sus visitas deberá establecerse en la investigación.\n\n#VélezPorLaMañana – Los hechos primero\n\n#CasaDeNariño #DNI #Registraduría #Investigación",
+  "huella": "1e22ac6ea81d",
+  "creada": "2026-12-06T10:57:41.579788+00:00",
+  "estado": "publicada",
+  "slug": "registran-15-ingresos-a-palacio-de-los-hermanos-oyola-32bf9",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Registran 15 ingresos a Palacio de los hermanos Oyola",
+  "lead": "Los registros de la Casa de Nariño revelan nueve ingresos de Carlos Andrés Oyola y seis de su hermano Cristian Javier entre 2022 y 2026.",
+  "cuerpo": [
+   "Los registros de la Casa de Nariño citados por SEMANA muestran nueve ingresos de Carlos Andrés Oyola y seis de su hermano gemelo, Cristian Javier, entre 2022 y 2026. Los dos coincidieron en Palacio en dos ocasiones. Las bitácoras no detallan el motivo de las visitas.",
+   "Oyola está bajo investigación por su presunta participación en un plan para interferir en los sistemas de la Registraduría durante las elecciones de 2026. La anterior administración de la DNI dijo a SEMANA que sus funciones no requerían presencia en los despachos presidenciales y que no realizó misiones de inteligencia ni habló con Gustavo Petro. La finalidad de sus visitas deberá establecerse en la investigación."
+  ],
+  "etiquetas": [
+   "carlos andrés oyola",
+   "casa de nariño",
+   "dni",
+   "registraduría"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "fiscalia-acusa-a-carlos-oyola-por-titulos-irregulares-de-la-unad-d4eba"
+  ],
+  "sensible": true,
+  "imagen": "img/18346954255260647.jpg"
  }
 }
