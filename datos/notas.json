@@ -5044,5 +5044,48 @@
   ],
   "sensible": false,
   "imagen": "img/18446766313198210.jpg"
+ },
+ "18085892384350549": {
+  "ig_id": "18085892384350549",
+  "ig_url": "https://www.instagram.com/p/Dgln79xpzAl/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-06T01:00:12+00:00",
+  "pie": "#Política | Mario Fernández: “La imputación de cargos no es una condena”: Fiscalía lo acusa de presunto fraude procesal por sus títulos académicos\n\nLa Fiscalía imputó al diputado de Sucre Mario Fernández Alcocer por presunto fraude procesal. Documentos conocidos por SEMANA indican que obtuvo el título de abogado en 2008, aunque el colegio reportó que entonces tenía pendientes tres áreas y que se graduó como bachiller en 2014. El Liceo Panamericano, donde afirmó haber terminado el bachillerato en 1997, negó tener registro de su graduación.\n\nFernández se declaró inocente y sostuvo que la imputación no determina su responsabilidad. La investigación deberá establecer si presentó documentos irregulares para ingresar a la universidad y obtener su título profesional.\n\n#VélezPorLaMañana – Los hechos primero\n\n#MarioFernández #Fiscalía #FraudeProcesal #Educación",
+  "huella": "1bf31be8ad81",
+  "creada": "2026-12-06T01:55:11.718241+00:00",
+  "estado": "publicada",
+  "slug": "fiscalia-imputa-al-diputado-mario-fernandez-por-presunto-fraude-b9bc4",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Fiscalía imputa al diputado Mario Fernández por presunto fraude procesal",
+  "lead": "La Fiscalía imputó al diputado de Sucre Mario Fernández Alcocer por presunto fraude procesal debido a irregularidades en sus títulos académicos.",
+  "cuerpo": [
+   "La Fiscalía General de la Nación imputó al diputado de Sucre Mario Fernández Alcocer por el presunto delito de fraude procesal. Documentos conocidos por SEMANA señalan que Fernández obtuvo su título de abogado en 2008, a pesar de que el colegio reportó que en ese año tenía pendientes tres áreas y que se graduó como bachiller en 2014.",
+   "Por su parte, el Liceo Panamericano, institución en la que el diputado afirmó haber terminado el bachillerato en 1997, indicó que no registra su graduación. Tras la imputación, Fernández se declaró inocente y sostuvo que el proceso judicial no determina su responsabilidad, mientras la investigación avanza para establecer si se presentaron documentos irregulares para ingresar a la universidad."
+  ],
+  "etiquetas": [
+   "mario fernández",
+   "fiscalía",
+   "fraude procesal",
+   "sucre"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "senadora-laura-ahumada-se-presento-como-sociologa-sin-tener-el-titulo-23a29"
+  ],
+  "sensible": true,
+  "imagen": "img/18085892384350549.jpg"
  }
 }
