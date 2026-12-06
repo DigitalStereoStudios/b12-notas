@@ -5438,5 +5438,47 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/17963805015269282.jpg"
+ },
+ "18225620980353449": {
+  "ig_id": "18225620980353449",
+  "ig_url": "https://www.instagram.com/p/DgnVyqeSF3_/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-06T17:00:08+00:00",
+  "pie": "#Nación | Fiscalía archiva indagación contra Ana Lucía Pineda por presunta gestión indebida de recursos\n\nLa Fiscalía archivó la investigación contra la primera dama, Ana Lucía Pineda, al concluir que los hechos denunciados no configuraban el delito de gestión indebida de recursos sociales. El caso se relacionaba con una campaña de promoción de servicios jurídicos privados y con donaciones para los damnificados del terremoto.\n\nLa entidad también descartó, en esta indagación, posibles delitos de tráfico de influencias, usurpación de funciones públicas y simulación de investidura. Señaló que el denunciante no pudo ser localizado y precisó que el caso podría reabrirse si aparecen nuevas pruebas.\n\n#VélezPorLaMañana – Los hechos primero\n\n#AnaLucíaPineda #Fiscalía #Justicia #Terremoto",
+  "huella": "0bf8b70f38be",
+  "creada": "2026-12-06T17:26:36.165533+00:00",
+  "estado": "publicada",
+  "slug": "fiscalia-archiva-indagacion-contra-ana-lucia-pineda-por-gestion-d4e9b",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Fiscalía archiva indagación contra Ana Lucía Pineda por gestión indebida",
+  "lead": "La Fiscalía General de la Nación archivó la investigación contra la primera dama, Ana Lucía Pineda, al concluir que los hechos denunciados no constituyen delito.",
+  "cuerpo": [
+   "La entidad determinó que los hechos relacionados con una campaña de promoción de servicios jurídicos privados y con donaciones para los damnificados del terremoto no configuraban el delito de gestión indebida de recursos sociales.",
+   "Asimismo, la institución descartó posibles delitos de tráfico de influencias, usurpación de funciones públicas y simulación de investidura en esta indagación, y señaló que el caso podría reabrirse si aparecen nuevas pruebas."
+  ],
+  "etiquetas": [
+   "fiscalía",
+   "ana lucía pineda",
+   "justicia",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "juez-ordena-a-matador-retirar-publicaciones-sobre-ana-lucia-pineda-4fcdd"
+  ],
+  "sensible": false,
+  "imagen": "img/18225620980353449.jpg"
  }
 }
