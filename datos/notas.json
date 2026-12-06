@@ -5212,5 +5212,46 @@
   ],
   "sensible": true,
   "imagen": "img/18346954255260647.jpg"
+ },
+ "17922265455561697": {
+  "ig_id": "17922265455561697",
+  "ig_url": "https://www.instagram.com/p/DgmsmHQMARQ/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-06T11:00:09+00:00",
+  "pie": "#Nación | Juliana Guerrero reapareció en un evento en Valledupar tras ser condenada por fraude procesal\n\nJuliana Guerrero asistió el viernes 4 de diciembre a los Premios Café y Política en Valledupar. Semanas antes, el 21 de noviembre, había sido vista en un concierto en Riohacha.\n\nUn juez la condenó a tres años de prisión tras avalar el preacuerdo en el que aceptó responsabilidad por fraude procesal, relacionado con títulos falsos que presentó para aspirar al cargo de viceministra de Juventudes. La pena tiene ejecución condicional, por lo que no implica que deba cumplirla en prisión. (Caracol Radio)\n\n#VélezPorLaMañana – Los hechos primero\n\n#JulianaGuerrero #Valledupar #FraudeProcesal #Justicia",
+  "huella": "e7dce065e3cd",
+  "creada": "2026-12-06T11:53:56.713920+00:00",
+  "estado": "publicada",
+  "slug": "juliana-guerrero-reaparece-en-valledupar-tras-condena-por-fraude-7d8eb",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Juliana Guerrero reaparece en Valledupar tras condena por fraude procesal",
+  "lead": "Juliana Guerrero asistió a los Premios Café y Política en Valledupar, tras haber sido condenada a tres años de prisión por fraude procesal.",
+  "cuerpo": [
+   "Juliana Guerrero asistió el viernes 4 de diciembre a los Premios Café y Política en Valledupar. Semanas antes, el 21 de noviembre, había sido vista en un concierto en Riohacha.",
+   "Un juez la condenó a tres años de prisión tras avalar el preacuerdo en el que aceptó responsabilidad por fraude procesal, relacionado con títulos falsos que presentó para aspirar al cargo de viceministra de Juventudes. La pena tiene ejecución condicional, por lo que no implica que deba cumplirla en prisión, según informó Caracol Radio."
+  ],
+  "etiquetas": [
+   "juliana guerrero",
+   "valledupar",
+   "fraude procesal",
+   "justicia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "GnuDRz4QWyg",
+   "_jI3CRQIAjI",
+   "c3FoWMm5Ml8",
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/17922265455561697.jpg"
  }
 }
