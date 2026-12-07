@@ -5938,5 +5938,45 @@
   ],
   "sensible": false,
   "imagen": "img/18171210988484723.jpg"
+ },
+ "18132027682848623": {
+  "ig_id": "18132027682848623",
+  "ig_url": "https://www.instagram.com/p/DgpKhXVpi0G/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-07T10:00:08+00:00",
+  "pie": "#Mundo | Buscan al piloto canadiense que sobrevoló La Habana: su avioneta se estrelló en los Everglades\n\nEl sheriff del condado de Monroe confirmó al Miami Herald que Steven Mylrea, de 37 años, sufrió un accidente aéreo en el Parque Nacional de los Everglades, en Florida. Las autoridades aún no han localizado el punto exacto del siniestro y continúan la búsqueda; según el sheriff, el piloto volaba por debajo del radar.\n\nMylrea había sobrevolado La Habana el 4 de diciembre y lanzado panfletos que pedían elecciones transparentes, además de paquetes de puré de papa instantáneo. En la avioneta viajaba también su perro.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #LaHabana #Florida #Búsqueda",
+  "huella": "4430d462fd4e",
+  "creada": "2026-12-07T10:53:50.878944+00:00",
+  "estado": "publicada",
+  "slug": "buscan-en-los-everglades-al-piloto-que-lanzo-panfletos-sobre-la-habana-fc036",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Buscan en los Everglades al piloto que lanzó panfletos sobre La Habana",
+  "lead": "Las autoridades de Florida buscan al piloto canadiense Steven Mylrea, cuya avioneta se estrelló en el Parque Nacional de los Everglades tras haber sobrevolado La Habana.",
+  "cuerpo": [
+   "El sheriff del condado de Monroe confirmó al diario Miami Herald que Steven Mylrea, de 37 años, sufrió un accidente aéreo en el Parque Nacional de los Everglades, en Florida. Las autoridades indicaron que aún no han localizado el punto exacto del siniestro y continúan con las labores de búsqueda. Según el sheriff, el piloto volaba por debajo del radar.",
+   "Días antes, el 4 de diciembre, Mylrea había sobrevolado La Habana para lanzar panfletos en los que pedía elecciones transparentes, además de paquetes de puré de papa instantáneo. En la aeronave viajaba también su perro."
+  ],
+  "etiquetas": [
+   "cuba",
+   "la habana",
+   "florida",
+   "búsqueda"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "fBim_tDBhgU",
+   "twmUlYYLVqs",
+   "zQaG7gqza5s"
+  ],
+  "relacionadas": [
+   "revelan-video-de-piloto-canadiense-que-habria-sobrevolado-la-habana-80149"
+  ],
+  "sensible": false,
+  "imagen": "img/18132027682848623.jpg"
  }
 }
