@@ -7421,5 +7421,48 @@
   ],
   "sensible": false,
   "imagen": "img/17896170138621626.jpg"
+ },
+ "18258316222308388": {
+  "ig_id": "18258316222308388",
+  "ig_url": "https://www.instagram.com/p/DgsrUfdh9Iz/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-08T18:44:27+00:00",
+  "pie": "#Economía | Gerente del Banco de la República señala que el alza del mínimo debería superar el 6,3 %\n\nLeonardo Villar, gerente del Banco de la República, afirmó que el aumento del salario mínimo debe ser superior a la inflación observada, en cumplimiento de una sentencia constitucional. Como referencia, mencionó que la inflación de este año podría ubicarse algo por encima del 6,3 %, cifra que planteó como un aumento mínimo, no como una propuesta oficial para 2027.\n\nVillar evitó fijar un porcentaje y pidió cautela, al señalar que el incremento debe ser compatible con la reducción de la inflación y considerar la baja productividad. También advirtió que el alza del 23 % aplicada para 2026 tuvo efectos sobre los precios, las cuentas fiscales y las tasas de interés.\n\n#VélezPorLaMañana – Los hechos primero\n\n#SalarioMínimo2027 #Inflación #BancoDeLaRepública #Economía",
+  "huella": "fac3677d9e09",
+  "creada": "2026-12-08T19:05:52.550745+00:00",
+  "estado": "publicada",
+  "slug": "banco-de-la-republica-alza-del-salario-minimo-deberia-superar-el-6-3-4a363",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Banco de la República: alza del salario mínimo debería superar el 6,3 %",
+  "lead": "Leonardo Villar, gerente del Banco de la República, señaló que el incremento del salario mínimo debe superar la inflación observada y mencionó que esta podría ubicarse por encima del 6,3 %.",
+  "cuerpo": [
+   "Leonardo Villar, gerente del Banco de la República, afirmó que el aumento del salario mínimo debe ser superior a la inflación observada, en cumplimiento de una sentencia constitucional. Como referencia, mencionó que la inflación de este año podría ubicarse algo por encima del 6,3 %, cifra que planteó como un aumento mínimo, sin constituir una propuesta oficial para 2027.",
+   "Villar evitó fijar un porcentaje y pidió cautela al señalar que el incremento debe ser compatible con la reducción de la inflación y considerar la baja productividad. Asimismo, advirtió que el alza del 23 % aplicada para 2026 generó efectos sobre los precios, las cuentas fiscales y las tasas de interés."
+  ],
+  "etiquetas": [
+   "salario mínimo",
+   "banco de la república",
+   "inflación",
+   "economía"
+  ],
+  "video_id": "prc5dnQ47Xk",
+  "video_seg": 0,
+  "video_cap": "Inflación de 6,62 % y salario mínimo 2027",
+  "video_titulo": "EN VIVO | Inflación llega a 6,62 % e investigan a García Peña | Vélez por la Mañana hoy 8 dic",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8ZX6J8MT954",
+   "NKiTXraaNsA",
+   "fBim_tDBhgU",
+   "gMlxOnu3xRM",
+   "prc5dnQ47Xk"
+  ],
+  "relacionadas": [
+   "banco-de-la-republica-advierte-impactos-inflacionarios-por-alza-d6ca6",
+   "inflacion-en-colombia-llega-al-6-62-y-arranca-el-debate-del-salario-c47ec"
+  ],
+  "sensible": false,
+  "imagen": "img/18258316222308388.jpg"
  }
 }
