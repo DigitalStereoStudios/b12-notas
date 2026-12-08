@@ -7464,5 +7464,87 @@
   ],
   "sensible": false,
   "imagen": "img/18258316222308388.jpg"
+ },
+ "18113399006264082": {
+  "ig_id": "18113399006264082",
+  "ig_url": "https://www.instagram.com/p/DgsvZbuOaBO/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-08T19:20:05+00:00",
+  "pie": "#Nación | Noche de Velitas dejó 251 personas quemadas con pólvora; 76 son menores de edad\n\nEl Instituto Nacional de Salud reportó 251 personas lesionadas con pólvora durante la Noche de Velitas en Colombia. De ellas, 76 eran menores de 18 años. No se registraron muertes por estas lesiones, y el total de casos bajó 45,2 % frente al año anterior.\n\nSegún el reporte, siete menores estaban acompañados por adultos bajo los efectos del alcohol. Norte de Santander registró la mayor cantidad de casos, con 27, seguido por Tolima, Antioquia, Atlántico y Bogotá.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Pólvora #Salud #MenoresDeEdad #NocheDeVelitas",
+  "huella": "aa9e990c7048",
+  "creada": "2026-12-08T20:16:08.035557+00:00",
+  "estado": "publicada",
+  "slug": "noche-de-velitas-deja-251-personas-quemadas-con-polvora-en-el-pais-304fa",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Noche de Velitas deja 251 personas quemadas con pólvora en el país",
+  "lead": "El Instituto Nacional de Salud reportó 251 personas lesionadas con pólvora durante la Noche de Velitas en Colombia, de las cuales 76 son menores de edad.",
+  "cuerpo": [
+   "El Instituto Nacional de Salud reportó que un total de 251 personas resultaron lesionadas con pólvora durante la Noche de Velitas en el territorio nacional. Del total de afectados, 76 eran menores de 18 años. Según el informe oficial, no se registraron muertes por estas lesiones y el número de casos disminuyó en un 45,2 % en comparación con el año anterior.",
+   "El reporte detalla que siete de los menores afectados se encontraban acompañados por adultos bajo los efectos del alcohol. Por regiones, Norte de Santander concentró la mayor cantidad de casos con 27 registros, seguido por los departamentos de Tolima, Antioquia, Atlántico y Bogotá."
+  ],
+  "etiquetas": [
+   "pólvora",
+   "salud",
+   "menores de edad",
+   "noche de velitas",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8ZX6J8MT954",
+   "NKiTXraaNsA",
+   "fBim_tDBhgU",
+   "gMlxOnu3xRM",
+   "prc5dnQ47Xk"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18113399006264082.jpg"
+ },
+ "18141215653576927": {
+  "ig_id": "18141215653576927",
+  "ig_url": "https://www.instagram.com/p/Dgsxr7chifj/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-08T19:40:05+00:00",
+  "pie": "#ValleDelCauca | Frustran presunto atentado contra la Policía en Jamundí: incautaron 420 kilos de explosivos\n\nLa Policía informó que frustró un ataque que, según las autoridades, estaría dirigido contra la estación policial de Jamundí. En una camioneta hallaron cerca de 420 kilos de explosivos, cuatro cilindros, una granada de fragmentación y un arma de fuego. El vehículo fue detonado de manera controlada por el riesgo que representaba.\n\nEl presidente Abelardo De La Espriella reportó que dos presuntos integrantes de las disidencias de las Farc murieron durante el operativo. Las autoridades atribuyeron el ataque al frente Jaime Martínez; la investigación deberá establecer las responsabilidades y circunstancias del caso.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Jamundí #ValleDelCauca #Policía #Disidencias",
+  "huella": "b406dc72e056",
+  "creada": "2026-12-08T20:16:21.180264+00:00",
+  "estado": "publicada",
+  "slug": "frustran-presunto-atentado-contra-la-policia-en-jamundi-con-420-kilos-6ecbc",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Frustran presunto atentado contra la Policía en Jamundí con 420 kilos de explosivos",
+  "lead": "Las autoridades frustraron un ataque dirigido contra la estación de policía de Jamundí tras hallar una camioneta cargada con 420 kilos de explosivos, que fue detonada de manera controlada.",
+  "cuerpo": [
+   "La Policía informó que frustró un ataque que estaría dirigido contra la estación policial de Jamundí, en el departamento del Valle del Cauca. En el operativo, las autoridades hallaron una camioneta con cerca de 420 kilos de explosivos, cuatro cilindros, una granada de fragmentación y un arma de fuego.",
+   "Debido al riesgo que representaba el vehículo, este fue detonado de manera controlada. Según reportó el programa, el operativo dejó dos presuntos integrantes de las disidencias de las Farc muertos, mientras que las autoridades atribuyeron la acción al frente Jaime Martínez y señalaron que la investigación deberá establecer las responsabilidades y circunstancias del caso."
+  ],
+  "etiquetas": [
+   "jamundí",
+   "valle del cauca",
+   "policía",
+   "disidencias",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "8ZX6J8MT954",
+   "NKiTXraaNsA",
+   "fBim_tDBhgU",
+   "gMlxOnu3xRM",
+   "prc5dnQ47Xk"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18141215653576927.jpg"
  }
 }
