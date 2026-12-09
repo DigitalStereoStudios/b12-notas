@@ -1,9 +1,9 @@
 {
- "ultima_corrida": "2026-12-09T16:56:08.746758+00:00",
+ "ultima_corrida": "2026-12-09T18:30:13.798188+00:00",
  "ultimo_error": "2026-12-02 20:33 UTC · Gemini no respondió: HTTP 503 en https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
  "alerta_enviada": "2026-12-02T20:33:22.747396+00:00",
  "fallos_seguidos": 0,
- "ultimo_fallo_gemini": "2026-12-09T15:03 · Sin respuesta de https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: The read operation timed out",
+ "ultimo_fallo_gemini": "2026-12-09T18:30 · Sin respuesta de https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: The read operation timed out",
  "ilegibles": {
   "18141377944729564": 1,
   "17945007324403371": 1
