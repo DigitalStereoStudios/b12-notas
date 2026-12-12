@@ -12351,5 +12351,89 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/17978964095943032.jpg"
+ },
+ "18098726051665792": {
+  "ig_id": "18098726051665792",
+  "ig_url": "https://www.instagram.com/p/Dg2XGANhpKo/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-12T13:00:07+00:00",
+  "pie": "#Política | El Tiempo revela nuevos nombres del esquema de seguridad privada de Gustavo Petro\n\nUna investigación de El Tiempo menciona presuntos “sexocontratos”, a Farigua y a otras personas vinculadas al esquema de seguridad privada del expresidente Gustavo Petro. Según el medio, pedirán a la Fiscalía que las cite dentro de las actuaciones relacionadas con el caso.\n\nLa solicitud de citación no implica que las personas mencionadas hayan sido declaradas responsables ni que exista una decisión judicial en su contra. Las posibles conductas y responsabilidades deberán ser establecidas por las autoridades competentes.\n\n#VélezPorLaMañana – Los hechos primero\n\n#GustavoPetro #Fiscalía #Investigación #Seguridad privada",
+  "huella": "4a144b844f19",
+  "creada": "2026-12-12T14:00:59.922374+00:00",
+  "estado": "publicada",
+  "slug": "nuevos-nombres-y-presuntos-vinculos-en-seguridad-privada-de-petro-7d165",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Nuevos nombres y presuntos vínculos en seguridad privada de Petro",
+  "lead": "Una investigación periodística revela nombres y presuntos vínculos en el esquema de seguridad privada del expresidente Gustavo Petro, un asunto que será llevado ante la Fiscalía.",
+  "cuerpo": [
+   "Una investigación de El Tiempo dio a conocer nuevos nombres y presuntos vínculos dentro del esquema de seguridad privada del expresidente Gustavo Petro. El informe menciona supuestos “sexocontratos” y a personas como Farigua, vinculadas a dicha seguridad.",
+   "De acuerdo con la información divulgada, se pedirá formalmente a la Fiscalía General de la Nación que cite a los implicados dentro de las actuaciones judiciales del caso. Las autoridades aclararon que la solicitud no constituye una declaratoria de responsabilidad."
+  ],
+  "etiquetas": [
+   "gustavo petro",
+   "fiscalía",
+   "seguridad privada",
+   "investigación"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "7zR47RnA4jU",
+   "Nrw8H2vNsFw",
+   "THupC0kyuOA",
+   "a5llRJwxmqs",
+   "uFEZus36CX4",
+   "x1JSw8G6MH4"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18098726051665792.jpg"
+ },
+ "18117542999604790": {
+  "ig_id": "18117542999604790",
+  "ig_url": "https://www.instagram.com/p/Dg2d-MHstrc/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-12T14:00:13+00:00",
+  "pie": "#Mundo | Colombia y EE. UU. buscan ampliar cooperación militar contra drones y narcotráfico\n\nUna investigación de El Tiempo señala que la cooperación militar entre Colombia y Estados Unidos tendría como prioridades aumentar el pie de fuerza, fortalecer la defensa frente a drones y profundizar la lucha contra el narcotráfico. El medio presenta estos frentes como parte de una nueva etapa en la relación bilateral.\n\nEl alcance de las medidas y los recursos comprometidos no se detallan en el titular disponible. La cooperación también pone el foco en las capacidades de seguridad de Colombia frente a grupos armados y redes criminales.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Colombia #EstadosUnidos #Seguridad #Narcotráfico",
+  "huella": "74bb604e251d",
+  "creada": "2026-12-12T14:01:11.490161+00:00",
+  "estado": "publicada",
+  "slug": "colombia-y-ee-uu-buscan-ampliar-cooperacion-militar-contra-drones-y-7c670",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Colombia y EE. UU. buscan ampliar cooperación militar contra drones y narcotráfico",
+  "lead": "Una investigación periodística señala que la cooperación militar entre Colombia y Estados Unidos tendría como prioridades aumentar el pie de fuerza, fortalecer la defensa contra drones y profundizar la lucha contra el narcotráfico.",
+  "cuerpo": [
+   "Una investigación de El Tiempo señala que la cooperación militar entre Colombia y Estados Unidos contempla como prioridades el aumento del pie de fuerza, el fortalecimiento de la defensa frente a drones y la profundización de la lucha contra el narcotráfico, dentro de lo que se plantea como una nueva etapa en la relación bilateral.",
+   "El medio indica que estos frentes también ponen el foco en las capacidades de seguridad de Colombia frente a grupos armados y redes criminales. Sin embargo, en el titular disponible no se detallan los recursos comprometidos ni el alcance específico de las medidas."
+  ],
+  "etiquetas": [
+   "colombia",
+   "estados unidos",
+   "seguridad",
+   "narcotráfico"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "7zR47RnA4jU",
+   "Nrw8H2vNsFw",
+   "THupC0kyuOA",
+   "uFEZus36CX4",
+   "x1JSw8G6MH4"
+  ],
+  "relacionadas": [
+   "fundacion-ideas-para-la-paz-registra-788-ataques-con-drones-explosivos-ff8cd",
+   "director-de-la-dea-visito-colombia-y-destaco-la-alianza-con-la-c7eab"
+  ],
+  "sensible": false,
+  "imagen": "img/18117542999604790.jpg"
  }
 }
