@@ -12435,5 +12435,46 @@
   ],
   "sensible": false,
   "imagen": "img/18117542999604790.jpg"
+ },
+ "17896109316686615": {
+  "ig_id": "17896109316686615",
+  "ig_url": "https://www.instagram.com/p/Dg2uztwhuHa/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-12T16:27:19+00:00",
+  "pie": "#Bogotá | TransMilenio rechaza agresión a motociclista y acompañará al conductor del SITP en la denuncia\n\nEl gerente de TransMilenio, Pedro Gutiérrez, calificó de “indignante” y “absolutamente repudiable” el video en el que tres presuntos escoltas intimidan y agreden a un motociclista en la avenida Boyacá. La empresa confirmó que el joven es operador del SITP y que se dirigía a su trabajo cuando ocurrió el incidente.\n\nSegún el relato del conductor, el problema comenzó por una presunta imprudencia vial y los ocupantes de una camioneta negra lo alcanzaron, lo hicieron caer y lo golpearon. TransMilenio y el Distrito anunciaron que lo acompañarán a presentar la denuncia. La Policía negó que los involucrados tengan vínculo con la institución, aunque uno de ellos llevaba una escarapela policial.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Bogotá #TransMilenio #SITP #ConvivenciaVial",
+  "huella": "c047eef9641c",
+  "creada": "2026-12-12T16:40:32.162779+00:00",
+  "estado": "publicada",
+  "slug": "transmilenio-rechaza-agresion-a-motociclista-que-labora-en-el-sitp-b0061",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "TransMilenio rechaza agresión a motociclista que labora en el SITP",
+  "lead": "TransMilenio y el Distrito anunciaron que acompañarán a interponer la denuncia a un operador del SITP agredido en la avenida Boyacá por tres presuntos escoltas.",
+  "cuerpo": [
+   "El gerente de TransMilenio, Pedro Gutiérrez, calificó de indignante y absolutamente repudiable el video en el que tres presuntos escoltas intimidan y agreden a un motociclista en la avenida Boyacá. La empresa confirmó que el joven es operador del SITP y que se dirigía a su trabajo al momento de los hechos.",
+   "Según el relato del conductor, el altercado comenzó por una presunta imprudencia vial. Posteriormente, los ocupantes de una camioneta negra lo alcanzaron, lo hicieron caer y lo golpearon. Por su parte, la Policía Nacional negó que los involucrados pertenezcan a la institución, a pesar de que uno de ellos portaba una escarapela policial."
+  ],
+  "etiquetas": [
+   "transmilenio",
+   "bogotá",
+   "sitp",
+   "seguridad vial"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "Nrw8H2vNsFw",
+   "THupC0kyuOA",
+   "uFEZus36CX4",
+   "x1JSw8G6MH4"
+  ],
+  "relacionadas": [
+   "identifican-al-dueno-de-camioneta-vinculada-a-ataque-contra-operario-e41b7"
+  ],
+  "sensible": true,
+  "imagen": "img/17896109316686615.jpg"
  }
 }
