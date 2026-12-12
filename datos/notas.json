@@ -12183,5 +12183,89 @@
   ],
   "sensible": true,
   "imagen": "img/18118665551140922.jpg"
+ },
+ "18043557659851977": {
+  "ig_id": "18043557659851977",
+  "ig_url": "https://www.instagram.com/p/Dg2CfxBBVxk/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-12T10:00:08+00:00",
+  "pie": "#Mundo | Medio nicaragüense reporta que Daniel Ortega habría sido hospitalizado tras una recaída\n\nEl medio independiente Divergentes informó que Daniel Ortega habría ingresado a comienzos de diciembre a una unidad médica del Hospital Militar Escuela Alejandro Dávila Bolaños, tras sufrir una recaída. El reporte se basa en testimonios de tres fuentes cercanas a la familia del mandatario nicaragüense.\n\nHasta la publicación de esa información, la copresidenta Rosario Murillo no había divulgado detalles sobre la salud de Ortega y no había confirmación oficial de la hospitalización. Divergentes también señaló que la celebración familiar de La Purísima fue suspendida este año, en medio de la ausencia pública del dirigente.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DanielOrtega #Nicaragua #RosarioMurillo #Centroamérica",
+  "huella": "e15202c5f907",
+  "creada": "2026-12-12T11:11:16.749514+00:00",
+  "estado": "publicada",
+  "slug": "divergentes-reporta-que-daniel-ortega-habria-sido-hospitalizado-tras-40360",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Divergentes reporta que Daniel Ortega habría sido hospitalizado tras una recaída",
+  "lead": "El medio independiente Divergentes informó que el mandatario nicaragüense Daniel Ortega habría ingresado a una unidad médica tras sufrir una recaída.",
+  "cuerpo": [
+   "El medio independiente Divergentes informó que Daniel Ortega habría ingresado a comienzos de diciembre a una unidad médica del Hospital Militar Escuela Alejandro Dávila Bolaños, tras sufrir una recaída. El reporte se basa en testimonios de tres fuentes cercanas a la familia del mandatario nicaragüense.",
+   "Hasta la publicación de esa información, la copresidenta Rosario Murillo no había divulgado detalles sobre la salud de Ortega y no había confirmación oficial de la hospitalización. Divergentes también señaló que la celebración familiar de La Purísima fue suspendida este año, en medio de la ausencia pública del dirigente."
+  ],
+  "etiquetas": [
+   "daniel ortega",
+   "nicaragua",
+   "rosario murillo",
+   "centroamérica"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "7zR47RnA4jU",
+   "Nrw8H2vNsFw",
+   "THupC0kyuOA",
+   "a5llRJwxmqs",
+   "uFEZus36CX4",
+   "x1JSw8G6MH4"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18043557659851977.jpg"
+ },
+ "17917911354481284": {
+  "ig_id": "17917911354481284",
+  "ig_url": "https://www.instagram.com/p/Dg2JYuYHO43/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-12T11:00:20+00:00",
+  "pie": "#Política | Corte Constitucional avala cinco decretos de emergencia por el terremoto; De La Espriella reconoce su decisión\n\nLa Corte Constitucional declaró exequibles cinco decretos expedidos por el Gobierno durante la emergencia económica decretada tras el terremoto del 10 de agosto. El presidente Abelardo De La Espriella afirmó que la decisión permitirá avanzar en la reconstrucción, recuperar infraestructura hospitalaria y garantizar la educación en las zonas afectadas.\n\n“Mi reconocimiento y respeto a la independencia de la Corte Constitucional”, expresó el mandatario. También reiteró su compromiso con las familias damnificadas y sostuvo que los jueces no deben temer represalias por emitir fallos contrarios a los intereses del Gobierno.\n\n#VélezPorLaMañana – Los hechos primero\n\n#CorteConstitucional #Terremoto #Damnificados #Reconstrucción",
+  "huella": "db8cff6b2719",
+  "creada": "2026-12-12T11:11:26.846019+00:00",
+  "estado": "publicada",
+  "slug": "corte-constitucional-avala-cinco-decretos-de-emergencia-por-el-c2bd1",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Corte Constitucional avala cinco decretos de emergencia por el terremoto",
+  "lead": "La Corte Constitucional declaró exequibles cinco decretos expedidos por el Gobierno tras la emergencia del terremoto del 10 de agosto.",
+  "cuerpo": [
+   "La Corte Constitucional declaró exequibles cinco decretos expedidos por el Gobierno durante la emergencia económica decretada tras el terremoto del 10 de agosto. El presidente Abelardo De La Espriella afirmó que la decisión permitirá avanzar en la reconstrucción, recuperar infraestructura hospitalaria y garantizar la educación en las zonas afectadas.",
+   "“Mi reconocimiento y respeto a la independencia de la Corte Constitucional”, expresó el mandatario. Asimismo, reiteró su compromiso con las familias damnificadas y sostuvo que los jueces no deben temer represalias por emitir fallos contrarios a los intereses del Gobierno."
+  ],
+  "etiquetas": [
+   "corte constitucional",
+   "terremoto",
+   "gobierno nacional",
+   "emergencia económica"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "7zR47RnA4jU",
+   "Nrw8H2vNsFw",
+   "THupC0kyuOA",
+   "a5llRJwxmqs",
+   "uFEZus36CX4",
+   "x1JSw8G6MH4"
+  ],
+  "relacionadas": [
+   "corte-constitucional-avala-cinco-decretos-de-emergencia-por-terremoto-dadc5"
+  ],
+  "sensible": false,
+  "imagen": "img/17917911354481284.jpg"
  }
 }
