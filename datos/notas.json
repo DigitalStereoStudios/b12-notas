@@ -13768,5 +13768,42 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18103234847445284.jpg"
+ },
+ "18649856161039593": {
+  "ig_id": "18649856161039593",
+  "ig_url": "https://www.instagram.com/p/Dg5vYnktIuh/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-13T20:30:05+00:00",
+  "pie": "#Política | Uribe propone reducir el predial mientras se corrigen los avalúos catastrales\n\nEl Centro Democrático propondrá al Gobierno y a otros partidos autorizar reducciones del impuesto predial en municipios y ciudades mientras el Congreso tramita cambios al catastro. Álvaro Uribe dijo que buscan poner topes a los aumentos de los avalúos y del impuesto.\n\nComo ejemplo, Uribe mencionó a un comerciante de Medellín cuyo predial, según relató, pasó de $400.000 a $1,5 millones al año. La iniciativa también plantea limitar los aumentos para predios sin actualización catastral al 30 % y, para los ya actualizados, al IPC. Se trata de una propuesta legislativa, no de una medida aprobada.\n\n#VélezPorLaMañana – Los hechos primero\n\n#ÁlvaroUribe #ImpuestoPredial #Catastro #CentroDemocrático",
+  "huella": "e31851e4c540",
+  "creada": "2026-12-13T21:02:36.829218+00:00",
+  "estado": "publicada",
+  "slug": "centro-democratico-propondra-reducir-el-impuesto-predial-7f400",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Centro Democrático propondrá reducir el impuesto predial",
+  "lead": "El partido Centro Democrático presentará una iniciativa para autorizar reducciones del impuesto predial y poner topes a los avalúos catastrales mientras el Congreso tramita reformas.",
+  "cuerpo": [
+   "El partido Centro Democrático propondrá al Gobierno nacional y a otras colectividades autorizar reducciones en el impuesto predial en municipios y ciudades del país. La iniciativa legislativa busca establecer topes a los aumentos de los avalúos y del tributo mientras se tramitan cambios al catastro en el Congreso.",
+   "Para ilustrar la situación, Álvaro Uribe mencionó el caso de un comerciante en Medellín cuyo impuesto predial pasó de 400.000 pesos a 1,5 millones de pesos al año. El planteamiento incluye limitar los incrementos al 30 por ciento para los predios que no cuentan con actualización catastral y al Índice de Precios al Consumidor para aquellos que ya fueron actualizados."
+  ],
+  "etiquetas": [
+   "impuesto predial",
+   "centro democrático",
+   "catastro",
+   "álvaro uribe"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "LQovu9F9KSU",
+   "uFEZus36CX4"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18649856161039593.jpg"
  }
 }
