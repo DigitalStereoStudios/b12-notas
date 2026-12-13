@@ -13423,5 +13423,45 @@
   ],
   "sensible": true,
   "imagen": "img/18111309038116984.jpg"
+ },
+ "18114225326251459": {
+  "ig_id": "18114225326251459",
+  "ig_url": "https://www.instagram.com/p/Dg5SgSEBRm9/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-13T16:17:44+00:00",
+  "pie": "#Elecciones | Antiguos mandatarios y figuras nacionales empiezan a sonar para las elecciones regionales de 2027\n\nA casi un año de los comicios, distintos sectores tantean posibles candidaturas para alcaldías y gobernaciones. En Bogotá aparecen, entre otros, David Luna, Enrique Peñalosa y Juan Daniel Oviedo; por el progresismo se mencionan María José Pizarro, Susana Muhamad, Carlos Carrillo y Claudia López. Gustavo Petro también figura en el sonajero, aunque su eventual aspiración podría verse afectada por su situación en la lista OFAC, según SEMANA.\n\nEn Antioquia suenan Aníbal Gaviria y Andrés Tobón; en Barranquilla, Ana María Aljure y Armando Benedetti; y en el Valle del Cauca, Jorge Iván Ospina, Roberto Ortiz, Clara Luz Roldán, Alexánder López y Francia Márquez. Por ahora son nombres mencionados o posibles aspirantes, no candidaturas confirmadas. La elección regional está prevista para el 27 de octubre de 2027.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Elecciones2027 #Bogotá #Antioquia #ValleDelCauca",
+  "huella": "1864e91af553",
+  "creada": "2026-12-13T16:40:33.166084+00:00",
+  "estado": "publicada",
+  "slug": "mandatarios-y-figuras-nacionales-suenan-en-el-sonajero-para-las-4f538",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Mandatarios y figuras nacionales suenan en el sonajero para las elecciones de 2027",
+  "lead": "A casi un año de los comicios regionales, distintos sectores tantean posibles candidaturas para alcaldías y gobernaciones en varias zonas del país.",
+  "cuerpo": [
+   "A casi un año de los comicios, distintos sectores tantean posibles candidaturas para alcaldías y gobernaciones. En Bogotá aparecen, entre otros, David Luna, Enrique Peñalosa y Juan Daniel Oviedo; por el progresismo se mencionan María José Pizarro, Susana Muhamad, Carlos Carrillo y Claudia López. Gustavo Petro también figura en el sonajero, aunque su eventual aspiración podría verse afectada por su situación en la lista OFAC, según SEMANA.",
+   "En Antioquia suenan Aníbal Gaviria y Andrés Tobón; en Barranquilla, Ana María Aljure y Armando Benedetti; y en el Valle del Cauca, Jorge Iván Ospina, Roberto Ortiz, Clara Luz Roldán, Alexánder López y Francia Márquez. Por ahora son nombres mencionados o posibles aspirantes, no candidaturas confirmadas. La elección regional está prevista para el 27 de octubre de 2027."
+  ],
+  "etiquetas": [
+   "elecciones 2027",
+   "bogotá",
+   "antioquia",
+   "valle del cauca"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "LQovu9F9KSU",
+   "uFEZus36CX4"
+  ],
+  "relacionadas": [
+   "claudia-lopez-e-i-petro-se-fotografian-en-bogota-para-pacto-electoral-744a1",
+   "claudia-lopez-reaparece-junto-a-gustavo-petro-en-reunion-en-bogota-4a944"
+  ],
+  "sensible": false,
+  "imagen": "img/18114225326251459.jpg"
  }
 }
