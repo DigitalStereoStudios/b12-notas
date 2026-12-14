@@ -9892,17 +9892,19 @@
    "economia",
    "colombia"
   ],
-  "video_id": "",
-  "video_seg": 0,
-  "video_cap": "",
-  "video_titulo": "",
+  "video_id": "FiYghOgzjUw",
+  "video_seg": 13,
+  "video_cap": "ACPM y SOAT: ¿quién paga los subsidios?",
+  "video_titulo": "¿Quiénes se benefician realmente de los subsidios? | Dato Mata Relato | Vélez por la Mañana",
   "video_regla": 5,
   "videos_vistos": [
    "7zR47RnA4jU",
    "8ZX6J8MT954",
+   "D-Sg5UJHCqo",
+   "FiYghOgzjUw",
    "Nrw8H2vNsFw",
-   "THupC0kyuOA",
    "a5llRJwxmqs",
+   "gl1vhbNlgL0",
    "prc5dnQ47Xk",
    "uFEZus36CX4",
    "x1JSw8G6MH4"
@@ -9993,9 +9995,11 @@
   "video_regla": 5,
   "videos_vistos": [
    "7zR47RnA4jU",
+   "D-Sg5UJHCqo",
+   "FiYghOgzjUw",
    "Nrw8H2vNsFw",
-   "THupC0kyuOA",
    "a5llRJwxmqs",
+   "gl1vhbNlgL0",
    "prc5dnQ47Xk",
    "uFEZus36CX4",
    "x1JSw8G6MH4"
@@ -14254,5 +14258,89 @@
   ],
   "sensible": false,
   "imagen": "img/17903122095397834.jpg"
+ },
+ "18150101701570318": {
+  "ig_id": "18150101701570318",
+  "ig_url": "https://www.instagram.com/p/Dg7g11luczS/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-14T13:01:30+00:00",
+  "pie": "#Mundo | Medio nicaragüense reporta que Daniel Ortega estaría “grave, muy grave”\n\nNicaragua Investiga informó que el estado de salud de Daniel Ortega habría empeorado tras una hospitalización de emergencia. El medio citó a una fuente cercana al entorno familiar, que describió su condición como “grave, muy grave”. Divergentes, por su parte, reportó que el mandatario permanece en una unidad médica del Hospital Militar de Managua, con base en testimonios de tres personas cercanas a la familia.\n\nNo hay un pronunciamiento oficial que confirme la hospitalización ni el diagnóstico. Rosario Murillo y el oficialismo no habían ofrecido detalles sobre la salud de Ortega, según la información disponible.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DanielOrtega #Nicaragua #RosarioMurillo #Centroamérica",
+  "huella": "edaf0c600e72",
+  "creada": "2026-12-14T13:58:15.766177+00:00",
+  "estado": "publicada",
+  "slug": "medio-nicaraguense-reporta-deterioro-de-salud-de-daniel-ortega-53f30",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Medio nicaragüense reporta deterioro de salud de Daniel Ortega",
+  "lead": "El estado de salud de Daniel Ortega habría empeorado tras una hospitalización de emergencia, según reportes de medios nicaragüenses sin confirmación oficial.",
+  "cuerpo": [
+   "Nicaragua Investiga informó que la condición de salud de Daniel Ortega habría empeorado tras una hospitalización de emergencia, citando a una fuente cercana al entorno familiar que describió su estado como “grave, muy grave”.",
+   "Por su parte, el medio Divergentes reportó que el mandatario permanece en una unidad médica del Hospital Militar de Managua, con base en testimonios de tres personas cercanas a la familia. Hasta el momento no hay un pronunciamiento oficial que confirme la hospitalización ni el diagnóstico, y Rosario Murillo junto al oficialismo no han ofrecido detalles al respecto."
+  ],
+  "etiquetas": [
+   "daniel ortega",
+   "nicaragua",
+   "rosario murillo",
+   "centroamérica"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "LQovu9F9KSU",
+   "eLcbVXyfSSM",
+   "gl1vhbNlgL0",
+   "gpRbl82glfI",
+   "uFEZus36CX4"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18150101701570318.jpg"
+ },
+ "17995946438862855": {
+  "ig_id": "17995946438862855",
+  "ig_url": "https://www.instagram.com/p/Dg7kHTChOHi/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-14T13:30:05+00:00",
+  "pie": "#Nación | Gobierno inicia trámite para extraditar a EE. UU. a cuatro capturados por atentado en Pasto\n\nLos cuatro capturados por su presunta participación en el atentado con dron contra el presidente Abelardo De La Espriella quedaron bajo medida de aseguramiento en una cárcel mientras avanza el proceso en Colombia. El ministro de Justicia, Iván Cancino, anunció que el Gobierno inició los trámites para extraditarlos a Estados Unidos; la entrega aún requiere completar el procedimiento correspondiente.\n\nLa Fiscalía sostiene que los detenidos habrían planeado y ejecutado el ataque, que dejó dos personas muertas, y atribuye la orden a alias Iván Mordisco. El Gobierno informó que hay una quinta persona vinculada al caso y que las autoridades trabajan para localizarla y capturarla.\n\n#VélezPorLaMañana – Los hechos primero\n\n#AtentadoEnPasto #AbelardoDeLaEspriella #Extradición #Justicia",
+  "huella": "0a4788ebe91d",
+  "creada": "2026-12-14T13:58:28.986109+00:00",
+  "estado": "publicada",
+  "slug": "gobierno-inicia-tramite-para-extraditar-a-ee-uu-a-capturados-por-cc025",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Gobierno inicia trámite para extraditar a EE. UU. a capturados por atentado en Pasto",
+  "lead": "El ministro de Justicia anunció el inicio de los trámites para extraditar a Estados Unidos a cuatro capturados por el atentado con dron en Pasto contra el presidente Abelardo De La Espriella.",
+  "cuerpo": [
+   "Los cuatro capturados por su presunta participación en el atentado con dron contra el presidente Abelardo De La Espriella quedaron bajo medida de aseguramiento en una cárcel mientras avanza el proceso en Colombia. El ministro de Justicia, Iván Cancino, anunció que el Gobierno inició los trámites para extraditarlos a Estados Unidos, aunque la entrega aún requiere completar el procedimiento correspondiente.",
+   "La Fiscalía sostiene que los detenidos habrían planeado y ejecutado el ataque, que dejó dos personas muertas, y atribuye la orden a alias Iván Mordisco. Por su parte, el Gobierno informó que hay una quinta persona vinculada al caso y que las autoridades trabajan para localizarla y capturarla."
+  ],
+  "etiquetas": [
+   "extradición",
+   "atentado en pasto",
+   "abelardo de la espriella",
+   "justicia"
+  ],
+  "video_id": "uFEZus36CX4",
+  "video_seg": 580,
+  "video_cap": "Abelardo De La Espriella: cuatro capturados",
+  "video_titulo": "EN VIVO - TRUMP RESPALDA A DE LA ESPRIELLA, ARRANCA CACERÍA DE AUTORES ATENTADO Velez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "LQovu9F9KSU",
+   "eLcbVXyfSSM",
+   "gl1vhbNlgL0",
+   "gpRbl82glfI",
+   "uFEZus36CX4"
+  ],
+  "relacionadas": [
+   "a-prision-cuatro-implicados-en-atentado-contra-de-la-espriella-5dce4",
+   "atentado-con-dron-en-pasto-enciende-alertas-sobre-la-seguridad-52f1a",
+   "petro-cuestiona-version-de-atentado-con-dron-contra-abelardo-de-la-25a72"
+  ],
+  "sensible": true,
+  "imagen": "img/17995946438862855.jpg"
  }
 }
