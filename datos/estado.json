@@ -1,5 +1,5 @@
 {
- "ultima_corrida": "2026-12-16T20:49:33.979149+00:00",
+ "ultima_corrida": "2026-12-16T21:47:08.905449+00:00",
  "ultimo_error": "2026-12-02 20:33 UTC · Gemini no respondió: HTTP 503 en https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
  "alerta_enviada": "2026-12-02T20:33:22.747396+00:00",
  "fallos_seguidos": 0,
@@ -9,6 +9,6 @@
   "17945007324403371": 1,
   "18151985962600307": 1,
   "18084725981737827": 1,
-  "17971786353219727": 1
+  "17971786353219727": 2
  }
 }
