@@ -17156,5 +17156,42 @@
   ],
   "sensible": false,
   "imagen": "img/18091938551304197.jpg"
+ },
+ "18134002817511816": {
+  "ig_id": "18134002817511816",
+  "ig_url": "https://www.instagram.com/p/DhAqRsTB9kY/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-16T13:00:08+00:00",
+  "pie": "#Regiones | Capturan a alias Camilo, representante de las Autodefensas de la Sierra en diálogos del Gobierno Petro\n\nLa Policía y la Fiscalía capturaron en Santa Marta a César Gustavo Becerra Gómez, alias Camilo, cabecilla de las Autodefensas Conquistadoras de la Sierra. El presidente Abelardo De La Espriella dijo que era requerido por concierto para delinquir agravado, extorsión y amenazas contra líderes sociales, y que habría coordinado cobros de entre $20 y $200 millones, incluso por el uso del agua.\n\nEn octubre de 2024, el Gobierno Petro lo había reconocido como representante de esa organización en un espacio de conversación sociojurídico. Según De La Espriella, Camilo fue detenido mientras cumplía prisión domiciliaria y no llevaba dispositivo electrónico de vigilancia. En una entrevista con SEMANA en 2023, dijo que el grupo recibía aportes de empresarios y ganaderos; la Fiscalía deberá establecer las responsabilidades penales.\n\n#VélezPorLaMañana – Los hechos primero\n\n#SierraNevada #Extorsión #Seguridad #GobiernoPetro",
+  "huella": "f4eb78a2323f",
+  "creada": "2026-12-16T13:59:29.082151+00:00",
+  "estado": "publicada",
+  "slug": "capturan-en-santa-marta-a-cesar-gustavo-becerra-alias-camilo-435b3",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Capturan en Santa Marta a César Gustavo Becerra, alias Camilo",
+  "lead": "La Policía y la Fiscalía capturaron en Santa Marta a César Gustavo Becerra Gómez, alias Camilo, cabecilla de las Autodefensas Conquistadoras de la Sierra, requerido por concierto para delinquir agravado, extorsión y amenazas.",
+  "cuerpo": [
+   "La Policía y la Fiscalía capturaron en Santa Marta a César Gustavo Becerra Gómez, conocido con el alias de Camilo, quien se desempeñaba como cabecilla de las Autodefensas Conquistadoras de la Sierra. El presidente Abelardo De La Espriella indicó que el detenido era requerido por los delitos de concierto para delinquir agravado, extorsión y amenazas contra líderes sociales, y señaló que habría coordinado cobros de entre 20 y 200 millones de pesos, incluso por el uso del agua.",
+   "El aprehendido había sido reconocido en octubre de 2024 por el gobierno de Gustavo Petro como representante de esa organización en un espacio de conversación sociojurídico. Según la información oficial, Camilo fue detenido mientras cumplía prisión domiciliaria y sin portar dispositivo electrónico de vigilancia. Ante los antecedentes expuestos, la Fiscalía deberá establecer las responsabilidades penales correspondientes."
+  ],
+  "etiquetas": [
+   "seguridad",
+   "extorsión",
+   "sierra nevada",
+   "gobierno petro"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XJiC2tFpLZU",
+   "Xanrus8ySw4"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18134002817511816.jpg"
  }
 }
