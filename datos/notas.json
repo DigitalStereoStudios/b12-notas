@@ -19005,5 +19005,46 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18001268172022130.jpg"
+ },
+ "18135831628690840": {
+  "ig_id": "18135831628690840",
+  "ig_url": "https://www.instagram.com/p/DhDZXTrhDGQ/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-17T14:30:05+00:00",
+  "pie": "#Política | Fuente de las Farc asegura que Sandra Ramírez está en Colombia, pero no hay prueba pública de su ubicación\n\nUna fuente anónima que Semana identifica como integrante del antiguo secretariado de las Farc afirmó que habló con Sandra Ramírez el 16 de diciembre y que ella está en Colombia y “muy preocupada” por su situación jurídica. El medio aclaró que no cuenta con fotos ni videos que confirmen su ubicación. Semana\n\nCaracol Radio reportó que Ramírez estaría en el ETCR de Tierra Grata, en el Cesar, y que la JEP prepara una nueva verificación para confirmar que permanece en el país. La exsenadora fue remitida a la Unidad de Investigación y Acusación de la JEP por denuncias de presunta violencia sexual y reproductiva contra niñas reclutadas; aún no hay una acusación formal ni una condena. Caracol Radio, JEP\n\n#VélezPorLaMañana – Los hechos primero\n\n#SandraRamírez #JEP #FARC #JusticiaTransicional",
+  "huella": "ea2d6edc02fd",
+  "creada": "2026-12-17T14:53:08.766301+00:00",
+  "estado": "publicada",
+  "slug": "fuente-de-las-farc-asegura-que-sandra-ramirez-esta-en-colombia-y-la-73363",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Fuente de las Farc asegura que Sandra Ramírez está en Colombia y la JEP alista verificación",
+  "lead": "Una fuente anónima del antiguo secretariado de las Farc afirmó que la exsenadora Sandra Ramírez se encuentra en el país y preocupada por su situación jurídica, mientras la JEP prepara una nueva verificación.",
+  "cuerpo": [
+   "Una fuente anónima identificada por el medio Semana como integrante del antiguo secretariado de las Farc afirmó que habló con Sandra Ramírez el 16 de diciembre. Según esta versión, la exsenadora está en Colombia y se encuentra muy preocupada por su situación jurídica, aunque el medio aclaró que no cuenta con registros visuales que confirmen su ubicación.",
+   "Por su parte, Caracol Radio indicó que Ramírez estaría en el Espacio Territorial de Capacitación y Reincorporación de Tierra Grata, en el departamento del Cesar. Ante esto, la Jurisdicción Especial para la Paz prepara una nueva verificación para confirmar su permanencia en el territorio nacional. La exsenadora fue remitida a la Unidad de Investigación y Acusación de la JEP por denuncias de presunta violencia sexual y reproductiva contra niñas reclutadas, un proceso en el que todavía no registra una acusación formal ni una condena."
+  ],
+  "etiquetas": [
+   "sandra ramírez",
+   "jep",
+   "farc",
+   "justicia transicional"
+  ],
+  "video_id": "WDD0kO07bOQ",
+  "video_seg": 891,
+  "video_cap": "JEP envía a juicio a Sandra Ramírez",
+  "video_titulo": "ESTO ES LO QUE NECESITA SABER DEL SALARIO MÍNIMO. Los líos de Verónica. Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "WDD0kO07bOQ",
+   "XJiC2tFpLZU",
+   "iJ9XmGgbI_o",
+   "pF909JY1lmg"
+  ],
+  "relacionadas": [
+   "jep-remite-caso-de-sandra-ramirez-a-investigacion-por-violencia-d7740"
+  ],
+  "sensible": false,
+  "imagen": "img/18135831628690840.jpg"
  }
 }
