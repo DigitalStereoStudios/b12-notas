@@ -19405,5 +19405,44 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18100430279151993.jpg"
+ },
+ "18042839048902936": {
+  "ig_id": "18042839048902936",
+  "ig_url": "https://www.instagram.com/p/DhECkHdhaWP/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-17T20:30:06+00:00",
+  "pie": "#Nación | Ataque con explosivos en Yumbo dejó un soldado muerto; investigan posible responsabilidad de disidencias\n\nEl Ejército confirmó la muerte del soldado Brandon Stick Fiquitiva Guerrero y reportó tres militares heridos tras un ataque con explosivos contra una patrulla en Yumbo. Además, otras 12 personas resultaron afectadas, según el balance de Caracol Radio. Caracol Radio\n\nLas autoridades investigan quiénes están detrás del atentado. Aunque en Yumbo operan estructuras asociadas a las disidencias de Iván Mordisco, por ahora no se ha confirmado la autoría del ataque. El Espectador\n\n#VélezPorLaMañana – Los hechos primero\n\n#Yumbo #ValleDelCauca #EjércitoNacional #DisidenciasFARC",
+  "huella": "517236bc82e2",
+  "creada": "2026-12-17T20:43:54.458382+00:00",
+  "estado": "publicada",
+  "slug": "ataque-con-explosivos-en-yumbo-deja-un-soldado-muerto-y-tres-heridos-66614",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ataque con explosivos en Yumbo deja un soldado muerto y tres heridos",
+  "lead": "Un ataque con explosivos contra una patrulla en Yumbo dejó un soldado muerto y tres militares heridos, según confirmó el Ejército.",
+  "cuerpo": [
+   "El Ejército confirmó la muerte del soldado Brandon Stick Fiquitiva Guerrero y reportó tres militares heridos tras un ataque con explosivos contra una patrulla en el municipio de Yumbo. Adicionalmente, otras 12 personas resultaron afectadas, de acuerdo con el balance entregado por Caracol Radio.",
+   "Las autoridades adelantan las investigaciones para esclarecer la autoría del atentado. Aunque en la zona operan estructuras asociadas a las disidencias de Iván Mordisco, por ahora no se ha confirmado oficialmente la responsabilidad de este grupo en los hechos."
+  ],
+  "etiquetas": [
+   "yumbo",
+   "valle del cauca",
+   "ejército nacional",
+   "orden público"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "WDD0kO07bOQ",
+   "XJiC2tFpLZU",
+   "gScHVPc9zgk",
+   "pF909JY1lmg"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18042839048902936.jpg"
  }
 }
