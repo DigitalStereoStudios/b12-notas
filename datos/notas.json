@@ -18715,5 +18715,85 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18145351756542340.jpg"
+ },
+ "18041757479904854": {
+  "ig_id": "18041757479904854",
+  "ig_url": "https://www.instagram.com/p/DhDINFyBmnE/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-17T12:00:08+00:00",
+  "pie": "#Nación | Condenan a 22 años y medio al hombre que asesinó a su madre, lideresa social de Magangué\n\nUn juez condenó a Francisco Javier Meza Guerrero a 270 meses y 20 días de prisión por el homicidio agravado de su madre, Alba Ruviela Guerrero Angulo, lideresa comunal de Magangué. El crimen ocurrió el 27 de abril de 2025. Meza Guerrero aceptó su responsabilidad durante el proceso. Caracol Radio\n\nSegún el reporte policial citado en la información del caso, antes del ataque el hombre le habría reclamado a su madre dinero de un subsidio. La mujer fue trasladada a un hospital, donde murió por las heridas. El Universal\n\n#VélezPorLaMañana – Los hechos primero\n\n#Magangué #Bolívar #Justicia #LideresasSociales",
+  "huella": "b16182ca9830",
+  "creada": "2026-12-17T12:56:01.953621+00:00",
+  "estado": "publicada",
+  "slug": "condenan-a-22-anos-y-medio-a-hombre-que-asesino-a-su-madre-en-magangue-f7d79",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Condenan a 22 años y medio a hombre que asesinó a su madre en Magangué",
+  "lead": "Un juez condenó a Francisco Javier Meza Guerrero a 270 meses y 20 días de prisión por el homicidio agravado de su madre, la lideresa comunal Alba Ruviela Guerrero Angulo.",
+  "cuerpo": [
+   "Un juez condenó a Francisco Javier Meza Guerrero a 270 meses y 20 días de prisión por el homicidio agravado de su madre, Alba Ruviela Guerrero Angulo, quien se desempeñaba como lideresa comunal de Magangué. El crimen tuvo lugar el 27 de abril de 2025 y el procesado aceptó su responsabilidad durante el desarrollo del proceso judicial.",
+   "De acuerdo con el reporte policial citado en la información del caso, previo al ataque el hombre le habría reclamado a su madre dinero correspondiente a un subsidio. Tras la agresión, la mujer fue trasladada a un centro médico hospitalario, donde finalmente se produjo su fallecimiento a causa de las heridas."
+  ],
+  "etiquetas": [
+   "magangué",
+   "bolívar",
+   "justicia",
+   "lideresas sociales"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "WDD0kO07bOQ",
+   "XJiC2tFpLZU",
+   "Xanrus8ySw4",
+   "iJ9XmGgbI_o",
+   "pF909JY1lmg"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18041757479904854.jpg"
+ },
+ "17918514330594542": {
+  "ig_id": "17918514330594542",
+  "ig_url": "https://www.instagram.com/reel/DhDOAyRFAkO/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-17T12:51:30+00:00",
+  "pie": "\"No debato con amargadas\": así respondió una representante del Pacto Histórico a su colega Carol\nBorda, cuando la denunció por falsificar su título profesional.",
+  "huella": "c8e353fe6ad9",
+  "creada": "2026-12-17T12:56:13.126917+00:00",
+  "estado": "publicada",
+  "slug": "representante-del-pacto-historico-responde-a-denuncia-por-titulo-9196e",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Representante del Pacto Histórico responde a denuncia por título profesional",
+  "lead": "Una representante del Pacto Histórico respondió a los señalamientos de su colega Carol Borda tras una denuncia por la presunta falsificación de su título profesional.",
+  "cuerpo": [
+   "Durante una discusión en el ámbito político, una representante del Pacto Histórico respondió a las acusaciones hechas por su colega Carol Borda, quien la denunció por la presunta falsificación de su título profesional.",
+   "Ante los señalamientos, la congresista señalada replicó textualmente: \"No debato con amargadas\", desestimando de esta forma la denuncia pública realizada por Borda."
+  ],
+  "etiquetas": [
+   "pacto histórico",
+   "carol borda",
+   "congreso",
+   "política colombiana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "WDD0kO07bOQ",
+   "XJiC2tFpLZU",
+   "Xanrus8ySw4",
+   "iJ9XmGgbI_o",
+   "pF909JY1lmg"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/17918514330594542.jpg"
  }
 }
