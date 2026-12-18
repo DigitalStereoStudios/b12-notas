@@ -20640,5 +20640,58 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18134637490699908.jpg"
+ },
+ "18142848010729649": {
+  "ig_id": "18142848010729649",
+  "ig_url": "https://www.instagram.com/reel/DhG0WI2COBI/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-18T22:24:31+00:00",
+  "pie": "#Entrevista | La situación fiscal de Colombia, el futuro de la reforma tributaria y las advertencias de las calificadoras de riesgo estuvieron en el centro de la conversación con Mauricio Cárdenas. El exministro explicó por qué la decisión de Moody’s de cambiar la perspectiva del país de estable a negativa enciende las alarmas sobre la estabilidad económica y el riesgo de perder el grado de inversión.\n\nTambién advirtió que la reforma no resuelve por completo los problemas fiscales y que el país necesita medidas contundentes para controlar el gasto, recuperar la confianza de los inversionistas y reactivar la economía. Sin crecimiento ni inversión, las oportunidades de empleo y desarrollo para los colombianos también están en riesgo.\n\n#MauricioCárdenas #Economía #ReformaTributaria #GradoDeInversión #Moody's #Inversión #Colombia #VelezPorLaMañana",
+  "huella": "8971034b0361",
+  "creada": "2026-12-18T22:38:57.292397+00:00",
+  "estado": "publicada",
+  "slug": "exministro-mauricio-cardenas-advierte-riesgos-fiscales-y-de-inversion-82aae",
+  "tipo": "analisis",
+  "seccion": "economia",
+  "titular": "Exministro Mauricio Cárdenas advierte riesgos fiscales y de inversión",
+  "lead": "El exministro Mauricio Cárdenas advirtió en Vélez por la Mañana sobre la situación fiscal de Colombia, la reforma tributaria y la decisión de Moody's de cambiar la perspectiva del país a negativa.",
+  "cuerpo": [
+   "Durante su intervención en el programa, el exministro Mauricio Cárdenas explicó que la decisión de la calificadora Moody's de modificar la perspectiva de Colombia de estable a negativa enciende las alarmas sobre la estabilidad económica y el riesgo latente de perder el grado de inversión.",
+   "Asimismo, Cárdenas señaló que la reforma tributaria no resuelve por completo los problemas fiscales del país. El exministro indicó que se requieren medidas contundentes orientadas a controlar el gasto, recuperar la confianza de los inversionistas y reactivar la economía para proteger el empleo y el desarrollo."
+  ],
+  "etiquetas": [
+   "economía",
+   "reforma tributaria",
+   "mauricio cárdenas",
+   "moody's",
+   "grado de inversión"
+  ],
+  "video_id": "29Ikjo3lHzE",
+  "video_seg": 2612,
+  "video_cap": "Mauricio Cárdenas analiza la Ley de Rescate",
+  "video_titulo": "IMÁGENES MEGARUMBA DEL CONGRESO MIENTRAS NOS CLAVAN CON IMPUESTOS  | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "WDD0kO07bOQ",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [
+   "senado-aprueba-la-ley-de-rescate-fiscal-tras-15-horas-de-debate-0ec70",
+   "critican-tarifa-de-renta-corporativa-del-40-para-empresas-en-colombia-a61e2"
+  ],
+  "sensible": false,
+  "imagen": "img/18142848010729649.jpg"
+ },
+ "17921359230280204": {
+  "ig_id": "17921359230280204",
+  "ig_url": "https://www.instagram.com/p/DhG1Fw6BeZi/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-18T22:30:04+00:00",
+  "pie": "#Política | De La Espriella en Salamina, Magdalena: \"Pasamos del gobierno de la traba al gobierno del destrabe\"; acusa al gobierno de Petro de haberse \"robado la plata\" de las víctimas\n\nEl presidente Abelardo De La Espriella lideró una agenda regional en los municipios de Fundación y Salamina, en el Magdalena. En un evento sobre reparación a víctimas del conflicto, dijo: \"Pasamos del gobierno de la traba al gobierno del destrabe\". Afirmó que es la primera vez que un presidente va a Salamina a encontrarse con las víctimas del narcoterrorismo y que la violencia \"se ha ensañado con el Magdalena\", primero con la guerrilla y luego con los paramilitares. Prometió que \"en la era de El Tigre\" volverá la seguridad.\n\nEl mandatario sostuvo que su Gobierno tiene \"un compromiso moral con las víctimas\" y que en el gobierno pasado \"se dedicaron a hacer promesas y politiquería y a robarse la plata con la que había que indemnizar a las víctimas\". Según el Gobierno, la Ruta Milagro de la Reparación ha destinado 1.245 indemnizaciones en Magdalena y Cesar por más de $22.872 millones, y solo en Pivijay 744 por cerca de $16.790 millones. Son declaraciones del presidente y cifras oficiales: el material no presenta pruebas de la acusación contra el gobierno anterior ni verificación independiente de las cifras.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DeLaEspriella #Magdalena #VíctimasDelConflicto #GobiernoPetro",
+  "huella": "7925fcc785bf",
+  "creada": "2026-12-18T22:39:12.065411+00:00",
+  "estado": "omitida",
+  "motivo": "La publicación no contiene una noticia nueva ni un desarrollo informativo propio, sino que reproduce declaraciones y acusaciones ya conocidas de un evento político sin aportar nuevos hechos verificabl"
  }
 }
