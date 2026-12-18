@@ -20693,5 +20693,87 @@
   "creada": "2026-12-18T22:39:12.065411+00:00",
   "estado": "omitida",
   "motivo": "La publicación no contiene una noticia nueva ni un desarrollo informativo propio, sino que reproduce declaraciones y acusaciones ya conocidas de un evento político sin aportar nuevos hechos verificabl"
+ },
+ "18403836253201561": {
+  "ig_id": "18403836253201561",
+  "ig_url": "https://www.instagram.com/p/DhG4hhvhmpM/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-18T23:00:04+00:00",
+  "pie": "#Nación | Ejército frustra una acción terrorista de las disidencias en El Tambo, Cauca, y da de baja a un integrante de la estructura Carlos Patiño: De La Espriella dice que evitan \"30 o 40\" atentados al día\n\nEl presidente Abelardo De La Espriella informó en X que tropas del Ejército frustraron una acción terrorista de las disidencias de las Farc en El Tambo, Cauca. Según el mandatario, en la operación fue dado de baja un integrante de la estructura Carlos Patiño y fueron incautados un fusil, seis proveedores y más de 700 cartuchos. Dijo que el resultado también es un golpe contra quienes participaron en el ataque del 13 de diciembre, que dejó seis militares heridos en la vía Panamericana, y reconoció a la Fuerza de Despliegue Rápido N.° 4.\n\nDesde el Magdalena, el presidente afirmó: \"Estamos en una guerra contra el narcoterrorismo y la estamos ganando\", y aseguró que \"todos los días evitamos más de 30, 40 acciones terroristas\". Según él, el país conoce los atentados que ocurren, pero no los que el Gobierno ha evitado. Son declaraciones y cifras del presidente: el material no incluye un balance oficial de la operación ni verifica de forma independiente el número de atentados frustrados. El abatido es presunto integrante de la estructura, según el mandatario.\n\n#VélezPorLaMañana – Los hechos primero\n\n#ElTambo #Cauca #DisidenciasFarc #EjércitoNacional",
+  "huella": "4b4708a82088",
+  "creada": "2026-12-18T23:34:10.145822+00:00",
+  "estado": "publicada",
+  "slug": "ejercito-frustra-ataque-en-el-tambo-y-abaten-a-presunto-disidente-6c41e",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ejército frustra ataque en El Tambo y abaten a presunto disidente",
+  "lead": "Tropas del Ejército frustraron una acción terrorista de las disidencias en El Tambo, Cauca, y dieron de baja a un presunto integrante de la estructura Carlos Patiño.",
+  "cuerpo": [
+   "Tropas del Ejército Nacional frustraron una acción terrorista de las disidencias de las Farc en el municipio de El Tambo, Cauca, y dieron de baja a un presunto integrante de la estructura Carlos Patiño. Durante la operación, las autoridades incautaron un fusil, seis proveedores y más de 700 cartuchos de munición.",
+   "El resultado militar también representa un golpe contra los participantes en el ataque perpetrado el pasado 13 de diciembre en la vía Panamericana, el cual dejó un saldo de seis militares heridos. Las operaciones contaron con la participación de la Fuerza de Despliegue Rápido N.° 4."
+  ],
+  "etiquetas": [
+   "ejército nacional",
+   "el tambo",
+   "cauca",
+   "disidencias de las farc",
+   "orden público"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "WDD0kO07bOQ",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [
+   "de-la-espriella-afirma-que-se-evitan-mas-de-30-acciones-terroristas-1f754"
+  ],
+  "sensible": false,
+  "imagen": "img/18403836253201561.jpg"
+ },
+ "18115559213300538": {
+  "ig_id": "18115559213300538",
+  "ig_url": "https://www.instagram.com/p/DhG60Jcifl6/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-18T23:20:08+00:00",
+  "pie": "#Nación | Aplazan hasta el 22 de diciembre la imputación de cargos contra Yahir Acuña, alcalde de Sincelejo, porque será sometido a una intervención quirúrgica\n\nLa jueza de control de garantías aplazó para el 22 de diciembre la audiencia de imputación de cargos contra el alcalde de Sincelejo, Yahir Acuña, y cuatro personas detenidas por presuntos hechos de corrupción. La defensa y el centro médico aportaron documentos que indican que Acuña será sometido a una cirugía y no podrá asistir. La Fiscalía explicaría en esa audiencia los hechos, los elementos de prueba y las declaraciones de testigos.\n\nAntes, la jueza legalizó la captura tras concluir que se cumplían los presupuestos y que se respetaron los derechos de los capturados, unos detenidos en un hotel y otros en su residencia. La defensa había pedido negarla, al alegar que el procedimiento se hizo en un sitio privado y sin orden de allanamiento. Según Semana, Acuña dijo a la Dijín que sentía fuerte dolor en el pecho y fue llevado a un centro médico. Son investigaciones en curso: no hay imputación formal ni decisión sobre su responsabilidad, que deberá establecer la justicia. El material no detalla la cirugía ni los cargos.\n\n#VélezPorLaMañana – Los hechos primero\n\n#YahirAcuña #Sincelejo #Fiscalía #Imputación",
+  "huella": "a39167dc0af7",
+  "creada": "2026-12-18T23:34:21.283258+00:00",
+  "estado": "publicada",
+  "slug": "aplazan-imputacion-de-cargos-contra-yahir-acuna-alcalde-de-sincelejo-199cb",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Aplazan imputación de cargos contra Yahir Acuña, alcalde de Sincelejo",
+  "lead": "Una jueza de control de garantías aplazó para el 22 de diciembre la audiencia de imputación contra el alcalde de Sincelejo, Yahir Acuña, y otras cuatro personas, debido a una intervención quirúrgica a la que será sometido el mandatario.",
+  "cuerpo": [
+   "La diligencia judicial fue postergada luego de que la defensa y el centro médico aportaran los documentos que confirman que el alcalde de Sincelejo, Yahir Acuña, será sometido a una cirugía y no podrá asistir. En dicha audiencia, la Fiscalía tiene previsto explicar los hechos, los elementos de prueba y las declaraciones de testigos dentro de la investigación por presuntos hechos de corrupción.",
+   "Previamente, la jueza legalizó la captura del mandatario y de otras cuatro personas tras concluir que se cumplieron los presupuestos legales y se respetaron sus derechos. La defensa había solicitado negar la legalización bajo el argumento de que el procedimiento se realizó en un sitio privado y sin orden de allanamiento. Las personas capturadas se encuentran detenidas en un hotel y en una residencia, mientras continúan las investigaciones en curso sin que hasta el momento exista una imputación formal o una decisión sobre responsabilidades."
+  ],
+  "etiquetas": [
+   "yahir acuña",
+   "sincelejo",
+   "fiscalía",
+   "corrupción"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "WDD0kO07bOQ",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [
+   "investigan-contratos-e-irregularidades-que-rodean-la-captura-del-7c5ad",
+   "alcalde-de-sincelejo-fue-trasladado-de-urgencia-a-un-centro-medico-28e6f"
+  ],
+  "sensible": false,
+  "imagen": "img/18115559213300538.jpg"
  }
 }
