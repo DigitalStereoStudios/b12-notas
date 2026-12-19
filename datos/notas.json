@@ -21244,5 +21244,58 @@
   ],
   "sensible": false,
   "imagen": "img/18138915001892430.jpg"
+ },
+ "18119820014135077": {
+  "ig_id": "18119820014135077",
+  "ig_url": "https://www.instagram.com/p/DhIfhUuNlHf/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-19T14:00:05+00:00",
+  "pie": "#Nación | Aplazan imputación de cargos contra Yahir Acuña tras una cirugía\n\nLa audiencia en la que la Fiscalía prevé imputar cargos al alcalde de Sincelejo y a otras personas investigadas fue aplazada para el 22 de diciembre, a las 9:30 a. m., de manera virtual. La decisión se tomó después de que Acuña fuera sometido a una cirugía y por recomendación médica no participara en la diligencia. La FM\n\nLa investigación se relaciona con presuntas irregularidades en convenios de la Alcaldía con el Cuerpo de Bomberos Voluntarios. En una audiencia previa, una jueza legalizó la captura de Acuña y de otros detenidos; la defensa del alcalde apeló esa decisión. La imputación aún no se ha realizado. Noticias RCN\n\n#VélezPorLaMañana – Los hechos primero\n\n#YahirAcuña #Sincelejo #Fiscalía #ContrataciónPública",
+  "huella": "a39cfb8df9b5",
+  "creada": "2026-12-19T14:38:10.488236+00:00",
+  "estado": "publicada",
+  "slug": "aplazan-imputacion-de-cargos-a-yahir-acuna-tras-una-cirugia-66a73",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Aplazan imputación de cargos a Yahir Acuña tras una cirugía",
+  "lead": "La audiencia de imputación de cargos de la Fiscalía contra el alcalde de Sincelejo, Yahir Acuña, fue aplazada para el 22 de diciembre debido a una intervención quirúrgica.",
+  "cuerpo": [
+   "La diligencia judicial en la que la Fiscalía prevé imputar cargos al alcalde de Sincelejo y a otras personas investigadas fue reprogramada para el próximo 22 de diciembre, a las 9:30 a. m., de manera virtual. La decisión se adoptó luego de que Acuña fuera sometido a una cirugía y recibiera recomendación médica de no participar en la actuación.",
+   "La investigación judicial se deriva de presuntas irregularidades en convenios celebrados entre la Alcaldía y el Cuerpo de Bomberos Voluntarios. Previamente, una jueza legalizó la captura del alcalde y de otros detenidos, determinación que fue apelada por la defensa. Hasta el momento, la imputación de cargos no se ha llevado a cabo."
+  ],
+  "etiquetas": [
+   "yahir acuña",
+   "sincelejo",
+   "fiscalía",
+   "contratación pública"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [
+   "aplazan-imputacion-de-cargos-contra-yahir-acuna-alcalde-de-sincelejo-199cb",
+   "investigan-contratos-e-irregularidades-que-rodean-la-captura-del-7c5ad",
+   "alcalde-de-sincelejo-fue-trasladado-de-urgencia-a-un-centro-medico-28e6f"
+  ],
+  "sensible": true,
+  "imagen": "img/18119820014135077.jpg"
+ },
+ "18122679200171611": {
+  "ig_id": "18122679200171611",
+  "ig_url": "https://www.instagram.com/reel/DhIhSXggWdS/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-19T14:16:09+00:00",
+  "pie": "¡ESTE ES, SIN DUDA, EL SHOW HISTÓRICO DEL AÑO!",
+  "huella": "f031506c5b9d",
+  "creada": "2026-12-19T14:38:21.282094+00:00",
+  "estado": "omitida",
+  "motivo": "La publicación de Instagram contiene únicamente una frase exclamativa y una imagen del programa, sin ofrecer información noticiosa verificable ni hechos concretos."
  }
 }
