@@ -21091,5 +21091,46 @@
   ],
   "sensible": false,
   "imagen": "img/18085528883453598.jpg"
+ },
+ "18077132591609142": {
+  "ig_id": "18077132591609142",
+  "ig_url": "https://www.instagram.com/p/DhIK7QHn5-d/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-19T11:00:08+00:00",
+  "pie": "#Política | De La Espriella pidió esclarecer la muerte de un líder de su campaña en San Vicente del Caguán\n\nEl presidente Abelardo De La Espriella lamentó la muerte de Juan Carlos Floriano, a quien identificó como seguidor de su proyecto político, y pidió a las autoridades establecer las circunstancias del fallecimiento. “Solicito a las autoridades esclarecer las circunstancias de su muerte”, escribió en redes sociales.\n\nUna cuenta de X identificada como “abelardistas” afirmó que a Floriano “le arrebataron la vida” y lo describió como líder local de la campaña. Sin embargo, la información compartida no precisa cómo ocurrió la muerte ni incluye una confirmación oficial sobre sus causas.\n\n#VélezPorLaMañana – Los hechos primero\n\n#JuanCarlosFloriano #SanVicenteDelCaguán #Seguridad #AbelardoDeLaEspriella",
+  "huella": "ce80217360d6",
+  "creada": "2026-12-19T11:05:57.384309+00:00",
+  "estado": "publicada",
+  "slug": "de-la-espriella-pidio-investigar-la-muerte-de-juan-carlos-floriano-en-df02f",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "De La Espriella pidió investigar la muerte de Juan Carlos Floriano en San Vicente del Caguán",
+  "lead": "El presidente Abelardo De La Espriella lamentó el fallecimiento de Juan Carlos Floriano, a quien identificó como seguidor de su campaña en San Vicente del Caguán, y pidió a las autoridades establecer las circunstancias de los hechos.",
+  "cuerpo": [
+   "El presidente Abelardo De La Espriella solicitó a las autoridades esclarecer las circunstancias del fallecimiento de Juan Carlos Floriano, señalado como seguidor de su proyecto político. \"Solicito a las autoridades esclarecer las circunstancias de su muerte\", indicó a través de sus redes sociales.",
+   "Por su parte, una cuenta en la red social X identificada como \"abelardistas\" afirmó que a Floriano \"le arrebataron la vida\" y lo describió como líder local de la campaña en San Vicente del Caguán. No obstante, la información compartida no detalla cómo ocurrió la muerte ni cuenta con una confirmación oficial sobre las causas."
+  ],
+  "etiquetas": [
+   "abelardo de la espriella",
+   "san vicente del caguán",
+   "orden público",
+   "política"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "WDD0kO07bOQ",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [
+   "de-la-espriella-pidio-esclarecer-la-muerte-de-juan-carlos-floriano-2a89f"
+  ],
+  "sensible": true,
+  "imagen": "img/18077132591609142.jpg"
  }
 }
