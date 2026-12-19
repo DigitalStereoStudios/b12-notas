@@ -21297,5 +21297,44 @@
   "creada": "2026-12-19T14:38:21.282094+00:00",
   "estado": "omitida",
   "motivo": "La publicación de Instagram contiene únicamente una frase exclamativa y una imagen del programa, sin ofrecer información noticiosa verificable ni hechos concretos."
+ },
+ "18160076422542448": {
+  "ig_id": "18160076422542448",
+  "ig_url": "https://www.instagram.com/p/DhImZeKhnNN/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-19T15:00:10+00:00",
+  "pie": "#Nación | Ismael Peña: “La autonomía universitaria no puede servir para esconder a un delincuente”\n\nEn entrevista con SEMANA, el rector de la Universidad Nacional sostuvo que la autonomía debe proteger la vida académica y la gestión de la institución, pero no convertirse en refugio para quien cometa delitos. También afirmó que grupos radicales han restringido la expresión de ideas distintas y relató amenazas contra la decana Catalina Toro. Estas afirmaciones corresponden a la versión del rector.\n\nPeña señaló que la universidad busca proteger a estudiantes amenazados, incluso gestionando que algunos continúen sus estudios temporalmente en otras instituciones. Sobre la seguridad, pidió distinguir entre protestas y manifestaciones políticas y actos que, según dijo, pueden constituir terrorismo.\n\n#VélezPorLaMañana – Los hechos primero\n\n#UniversidadNacional #AutonomíaUniversitaria #LibertadAcadémica #Seguridad",
+  "huella": "b469fc137c1c",
+  "creada": "2026-12-19T15:37:52.146686+00:00",
+  "estado": "publicada",
+  "slug": "autonomia-universitaria-no-puede-servir-para-esconder-delincuentes-df95d",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Autonomía universitaria no puede servir para esconder delincuentes, dice rector",
+  "lead": "El rector de la Universidad Nacional, Ismael Peña, afirmó que la autonomía de la institución debe proteger la vida académica mas no convertirse en refugio para la comisión de delitos.",
+  "cuerpo": [
+   "En una entrevista con Semana, el rector de la Universidad Nacional, Ismael Peña, sostuvo que la autonomía universitaria debe proteger la vida académica y la gestión de la institución, pero advirtió que esta no puede servir para esconder a un delincuente.",
+   "Peña señaló que grupos radicales han restringido la libre expresión de ideas distintas y relató que se han presentado amenazas en contra de la decana Catalina Toro. Asimismo, indicó que la universidad busca proteger a estudiantes amenazados mediante la gestión para que continúen sus estudios temporalmente en otras instituciones.",
+   "Sobre las medidas de seguridad dentro de los campus, el rector pidió trazar una distinción clara entre las protestas y manifestaciones políticas legítimas y aquellos actos que, según afirmó, pueden constituir terrorismo."
+  ],
+  "etiquetas": [
+   "universidad nacional",
+   "autonomía universitaria",
+   "seguridad",
+   "educación"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18160076422542448.jpg"
  }
 }
