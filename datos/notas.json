@@ -21581,5 +21581,43 @@
   ],
   "sensible": true,
   "imagen": "img/17971140162254500.jpg"
+ },
+ "18662139022053081": {
+  "ig_id": "18662139022053081",
+  "ig_url": "https://www.instagram.com/reel/DhJaBbtmm4n/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-19T22:31:48+00:00",
+  "pie": "#Tecnología | La inteligencia artificial de Meta tiene un uso que está llamando la atención: identificar cuáles de las personas que seguimos en Facebook no nos siguen de vuelta. Una herramienta que algunos usuarios están aprovechando para depurar sus listas de contactos.\n\nLa tecnología también está llegando a las decisiones más cotidianas de las redes sociales. ¿Usarías la inteligencia artificial para descubrir quién no te sigue y dejar de seguirlo?\n\n#Innovación #InteligenciaArtificial #Meta #Facebook #Tecnología #VelezPorLaMañana",
+  "huella": "b648c4ac443a",
+  "creada": "2026-12-19T23:03:22.244420+00:00",
+  "estado": "publicada",
+  "slug": "la-inteligencia-artificial-de-meta-permite-identificar-quienes-no-te-f2ac1",
+  "tipo": "noticia",
+  "seccion": "tecnologia",
+  "titular": "La inteligencia artificial de Meta permite identificar quiénes no te siguen en Facebook",
+  "lead": "Una herramienta de la inteligencia artificial de Meta en Facebook está siendo utilizada por los usuarios para identificar qué contactos no les siguen de vuelta y depurar sus listas.",
+  "cuerpo": [
+   "La tecnología de inteligencia artificial desarrollada por Meta cuenta con una función en Facebook que está llamando la atención de los usuarios: la capacidad de identificar cuáles de las personas seguidas en la plataforma no devuelven el seguimiento.",
+   "Esta herramienta está siendo aprovechada por diversos usuarios para depurar sus listas de contactos en la red social. Ante esto, el programa plantea el interrogante sobre el uso de estas tecnologías para tomar decisiones cotidianas en las plataformas digitales."
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "meta",
+   "facebook",
+   "tecnología"
+  ],
+  "video_id": "29Ikjo3lHzE",
+  "video_seg": 2495,
+  "video_cap": "El Tiempo: uso de la IA de Meta en Facebook",
+  "video_titulo": "IMÁGENES MEGARUMBA DEL CONGRESO MIENTRAS NOS CLAVAN CON IMPUESTOS  | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18662139022053081.jpg"
  }
 }
