@@ -20896,13 +20896,14 @@
    "magdalena",
    "reparación"
   ],
-  "video_id": "",
-  "video_seg": 0,
-  "video_cap": "",
-  "video_titulo": "",
+  "video_id": "29Ikjo3lHzE",
+  "video_seg": 1158,
+  "video_cap": "Facultades a Abelardo de la Espriella",
+  "video_titulo": "IMÁGENES MEGARUMBA DEL CONGRESO MIENTRAS NOS CLAVAN CON IMPUESTOS  | Vélez por la mañana",
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
+   "PARHhWZPxMk",
    "WDD0kO07bOQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
@@ -20987,6 +20988,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
+   "PARHhWZPxMk",
    "WDD0kO07bOQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
@@ -21026,6 +21028,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
+   "PARHhWZPxMk",
    "WDD0kO07bOQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
@@ -21870,5 +21873,44 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18401388214207971.jpg"
+ },
+ "18398413132227512": {
+  "ig_id": "18398413132227512",
+  "ig_url": "https://www.instagram.com/p/DhK9dexhX85/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-20T13:00:10+00:00",
+  "pie": "#Nación | Denuncian ataque con drones contra estación de Policía en Arenal del Sur, Bolívar\n\nEl exgobernador de Bolívar Vicente Blel Scaff alertó sobre un ataque contra la estación de Policía de Arenal del Sur y pidió apoyo urgente al Gobierno. Las detonaciones causaron daños materiales, incluidos vidrios rotos en viviendas cercanas.\n\nSegún la información preliminar, no hubo uniformados ni civiles heridos. Las autoridades verifican las circunstancias y buscan establecer quiénes estarían detrás del ataque; por ahora, no se ha confirmado la autoría. La estación ya había sido atacada con drones el 6 de diciembre, cuando un policía resultó herido.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Bolívar #ArenalDelSur #Policía #Seguridad",
+  "huella": "9073fc7884df",
+  "creada": "2026-12-20T13:56:51.872350+00:00",
+  "estado": "publicada",
+  "slug": "at-ataque-con-drones-contra-estacion-de-policia-en-arenal-del-sur-a33ee",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "At ataque con drones contra estación de Policía en Arenal del Sur deja daños materiales",
+  "lead": "El exgobernador de Bolívar Vicente Blel Scaff denunció un ataque con drones contra la estación de Policía de Arenal del Sur, que dejó daños materiales en viviendas cercanas.",
+  "cuerpo": [
+   "El exgobernador de Bolívar Vicente Blel Scaff alertó sobre un ataque con drones contra la estación de Policía de Arenal del Sur y pidió apoyo urgente al Gobierno nacional. Las detonaciones ocasionaron daños materiales, entre ellos vidrios rotos en viviendas aledañas.",
+   "De acuerdo con la información preliminar, el hecho no dejó uniformados ni civiles heridos. Las autoridades se encuentran verificando las circunstancias de lo sucedido para establecer los autores del ataque, cuya autoría aún no ha sido confirmada. La estación ya había sido blanco de una acción similar con drones el pasado 6 de diciembre, cuando un agente resultó herido."
+  ],
+  "etiquetas": [
+   "bolívar",
+   "arenal del sur",
+   "policía nacional",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18398413132227512.jpg"
  }
 }
