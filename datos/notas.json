@@ -22026,5 +22026,44 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18134752339889523.jpg"
+ },
+ "18125190815054540": {
+  "ig_id": "18125190815054540",
+  "ig_url": "https://www.instagram.com/p/DhLY67jo4Zp/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-20T17:00:09+00:00",
+  "pie": "#Nación | Incautan 7.800 botellas de licor adulterado y 50.000 estampillas en bodega de Medellín\n\nEn un allanamiento en el barrio Laureles, las autoridades decomisaron 7.800 botellas de ron, whisky y tequila adulterados, además de tapas, empaques, bolsas, equipos electrónicos y una impresora especializada en estampillas. La mercancía tendría un valor de $1.331 millones en el mercado ilegal. Según las pesquisas preliminares, las bebidas se distribuirían a domicilio en Medellín y otros municipios del Valle de Aburrá.\n\nLos peritos detectaron irregularidades en las etiquetas, partículas extrañas en el líquido y alteraciones en los sellos de seguridad. La Fiscalía recibió los elementos incautados y adelanta las indagaciones para establecer posibles conexiones comerciales y determinar si existe una estructura criminal. Hasta el momento no se reportan capturas ni medidas de aseguramiento.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Medellín #LicorAdulterado #Laureles #SaludPública",
+  "huella": "dd1a89fcaf4c",
+  "creada": "2026-12-20T17:54:07.541574+00:00",
+  "estado": "publicada",
+  "slug": "incautan-7-800-botellas-de-licor-adulterado-en-bodega-de-medellin-57386",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Incautan 7.800 botellas de licor adulterado en bodega de Medellín",
+  "lead": "Las autoridades decomisaron 7.800 botellas de licor adulterado y 50.000 estampillas en una bodega del barrio Laureles en Medellín.",
+  "cuerpo": [
+   "En un allanamiento llevado a cabo en el barrio Laureles, las autoridades decomisaron 7.800 botellas de ron, whisky y tequila adulterados, así como tapas, empaques, bolsas, equipos electrónicos y una impresora especializada en estampillas. La mercancía incautada tendría un valor estimado de 1.331 millones de pesos en el mercado ilegal. De acuerdo con las pesquisas preliminares, las bebidas adulteradas se distribuirían a domicilio en Medellín y otros municipios del Valle de Aburrá.",
+   "Durante la revisión, los peritos detectaron irregularidades en las etiquetas, partículas extrañas en el líquido y alteraciones en los sellos de seguridad. Los elementos decomisados fueron entregados a la Fiscalía, que adelanta las indagaciones para establecer posibles conexiones comerciales y determinar la existencia de una estructura criminal. Hasta el momento no se han reportado capturas ni medidas de aseguramiento en este caso."
+  ],
+  "etiquetas": [
+   "medellín",
+   "licor adulterado",
+   "laureles",
+   "salud pública",
+   "fiscalía"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18125190815054540.jpg"
  }
 }
