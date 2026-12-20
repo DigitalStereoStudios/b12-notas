@@ -21950,5 +21950,43 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18125738387076473.jpg"
+ },
+ "18136670560825127": {
+  "ig_id": "18136670560825127",
+  "ig_url": "https://www.instagram.com/p/DhLLMJpCJAa/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-20T15:00:10+00:00",
+  "pie": "#Nación | Operación multinacional incauta más de 6,2 toneladas de cocaína en aguas de Surinam\n\nLas autoridades interceptaron un semisumergible con más de 6,2 toneladas de cocaína en aguas de Surinam y capturaron a tres ciudadanos ecuatorianos. El presidente Abelardo De La Espriella informó sobre el operativo, realizado en el marco de la Estrategia Multinacional Zeus.\n\nEn la acción participaron agencias de Brasil, Colombia, Estados Unidos, Francia, Guyana, República Dominicana y Surinam. Según el reporte, las labores de inteligencia permitieron identificar un corredor ilícito que conectaba rutas aéreas y marítimas para enviar droga a mercados internacionales.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Narcotráfico #Surinam #CooperaciónInternacional #Cocaína",
+  "huella": "6435025d3b94",
+  "creada": "2026-12-20T15:41:38.485206+00:00",
+  "estado": "publicada",
+  "slug": "incautan-mas-de-6-2-toneladas-de-cocaina-en-aguas-de-surinam-ec331",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Incautan más de 6,2 toneladas de cocaína en aguas de Surinam",
+  "lead": "Un operativo multinacional permitió la intercepción de un semisumergible con más de 6,2 toneladas de cocaína en Surinam, dejando tres capturados.",
+  "cuerpo": [
+   "Las autoridades interceptaron un semisumergible que transportaba más de 6,2 toneladas de cocaína en aguas de Surinam y capturaron a tres ciudadanos ecuatorianos. El operativo se realizó en el marco de la Estrategia Multinacional Zeus.",
+   "En la acción participaron agencias de Brasil, Colombia, Estados Unidos, Francia, Guyana, República Dominicana y Surinam. Según el reporte oficial, las labores de inteligencia permitieron identificar un corredor ilícito que conectaba rutas aéreas y marítimas para enviar droga a mercados internacionales."
+  ],
+  "etiquetas": [
+   "narcotráfico",
+   "surinam",
+   "cooperación internacional",
+   "cocaína"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18136670560825127.jpg"
  }
 }
