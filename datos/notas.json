@@ -21776,5 +21776,44 @@
   ],
   "sensible": true,
   "imagen": "img/18104264153433111.jpg"
+ },
+ "18115846628336394": {
+  "ig_id": "18115846628336394",
+  "ig_url": "https://www.instagram.com/p/DhKvuWuJxrn/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-20T11:00:09+00:00",
+  "pie": "#Nación | Director de la Policía respalda a uniformados tras choque con alcaldesa de San Onofre\n\nEl director de la Policía, general Jesús Alejandro Barrera Peña, rechazó las presuntas agresiones contra varios agentes durante un control vial en San Onofre, Sucre. “Nuestros policías merecen respeto”, afirmó. Los uniformados presentaron denuncias ante la Fiscalía y quejas ante la Procuraduría.\n\nLa alcaldesa Marta Cantillo también presentó una queja, en la que señaló presunto abuso de autoridad y extralimitación de funciones por parte de los policías. La administración municipal sostiene que el procedimiento ocurrió durante el desplazamiento de una caravana navideña con regalos para niños. Las autoridades deberán establecer qué ocurrió.\n\n#VélezPorLaMañana – Los hechos primero\n\n#SanOnofre #PolicíaNacional #Sucre #Justicia",
+  "huella": "3e2f00af9722",
+  "creada": "2026-12-20T11:37:34.187939+00:00",
+  "estado": "publicada",
+  "slug": "general-barrera-rechaza-agresiones-a-policias-tras-operativo-en-san-807db",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "General Barrera rechaza agresiones a policías tras operativo en San Onofre",
+  "lead": "El director de la Policía Nacional rechazó las presuntas agresiones contra varios agentes durante un control vial en San Onofre, Sucre, y afirmó que los uniformados merecen respeto.",
+  "cuerpo": [
+   "El director de la Policía, general Jesús Alejandro Barrera Peña, rechazó las presuntas agresiones contra varios agentes durante un control vial en el municipio de San Onofre, Sucre. \"Nuestros policías merecen respeto\", afirmó el oficial tras los hechos.",
+   "Por su parte, los uniformados presentaron denuncias formales ante la Fiscalía General de la Nación y quejas disciplinarias ante la Procuraduría. En respuesta, la alcaldesa Marta Cantillo también interpuso una queja en la que señaló un presunto abuso de autoridad y extralimitación de funciones por parte de los agentes.",
+   "La administración municipal indicó que el procedimiento ocurrió durante el desplazamiento de una caravana navideña con regalos para niños. Las autoridades competentes deberán establecer lo sucedido en el operativo."
+  ],
+  "etiquetas": [
+   "policía nacional",
+   "san onofre",
+   "sucre",
+   "justicia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "acVbVCvMOl0",
+   "gScHVPc9zgk"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18115846628336394.jpg"
  }
 }
