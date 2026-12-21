@@ -22564,5 +22564,81 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18002381673022813.jpg"
+ },
+ "17925600525544057": {
+  "ig_id": "17925600525544057",
+  "ig_url": "https://www.instagram.com/p/DhNbY1rTciN/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-21T12:00:10+00:00",
+  "pie": "#Nación | Muere soldado herido en ataque con explosivos en Anorí, Antioquia\n\nEl Ejército confirmó la muerte del soldado profesional Ricardo Andrés Suárez, quien había resultado gravemente herido en un ataque con explosivos ocurrido el viernes 18 de diciembre en la vereda Los Trozos, zona rural de Anorí. En el hecho fueron heridos cinco militares de la Fuerza de Despliegue Rápido 7; los uniformados fueron trasladados a Medellín para recibir atención médica.\n\nEl Ejército atribuyó el ataque a integrantes de grupos armados que delinquen en la zona y anunció que intensificará las operaciones para ubicar a los responsables. El gobernador de Antioquia, Andrés Julián Rendón, rechazó el hecho y dijo que debe ser respondido “con toda la fuerza y capacidades del Estado”.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Anorí #Antioquia #EjércitoNacional #Seguridad",
+  "huella": "237d64745d62",
+  "creada": "2026-12-21T13:04:13.069114+00:00",
+  "estado": "publicada",
+  "slug": "muere-soldado-herido-en-ataque-con-explosivos-en-anori-antioquia-7602f",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Muere soldado herido en ataque con explosivos en Anorí, Antioquia",
+  "lead": "El Ejército confirmó la muerte del soldado profesional Ricardo Andrés Suárez, herido en un ataque con explosivos en Anorí. En el hecho también resultaron afectados otros cinco militares.",
+  "cuerpo": [
+   "El Ejército confirmó la muerte del soldado profesional Ricardo Andrés Suárez, quien había resultado gravemente herido en un ataque con explosivos ocurrido el viernes 18 de diciembre en la vereda Los Trozos, zona rural de Anorí. En el mismo hecho fueron heridos otros cinco militares pertenecientes a la Fuerza de Despliegue Rápido 7, los cuales debieron ser trasladados a la ciudad de Medellín para recibir atención médica especializada.",
+   "Ante lo sucedido, el Ejército atribuyó la autoría del atentado a integrantes de grupos armados que delinquen en la región y anunció que se intensificarán las operaciones militares para dar con el paradero de los responsables. Por su parte, el gobernador de Antioquia, Andrés Julián Rendón, rechazó enfáticamente el hecho y señaló que este debe ser respondido \"con toda la fuerza y capacidades del Estado\"."
+  ],
+  "etiquetas": [
+   "anorí",
+   "antioquia",
+   "ejército nacional",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/17925600525544057.jpg"
+ },
+ "18129551860995124": {
+  "ig_id": "18129551860995124",
+  "ig_url": "https://www.instagram.com/p/DhNiQMNlb5k/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-21T13:00:09+00:00",
+  "pie": "#Política | De La Espriella celebra el rescate de Presto tras la compra de sus activos por Grupo Nutresa\n\nEl presidente Abelardo De La Espriella destacó la nueva etapa de Presto e invitó a los colombianos a comprar sus productos. Grupo Nutresa asumió el control de los activos de la cadena el 5 de noviembre, mediante su filial IRCC, tras la liquidación judicial de la empresa que la operaba.\n\nSegún De La Espriella, más de 700 trabajadores conservaron sus empleos y se crearán 70 nuevos puestos directos. También aseguró que en 45 días la marca recuperó elementos de su identidad, incluida su salsa tradicional. El mandatario atribuyó la salida a la intervención de su Gobierno, aunque la adquisición fue realizada por Grupo Nutresa.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Presto #GrupoNutresa #Empleo #EmpresasColombianas",
+  "huella": "7a5317649c83",
+  "creada": "2026-12-21T13:04:23.871214+00:00",
+  "estado": "publicada",
+  "slug": "abelardo-de-la-espriella-destaca-el-rescate-de-presto-por-grupo-71f6f",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Abelardo De La Espriella destaca el rescate de Presto por Grupo Nutresa",
+  "lead": "El presidente Abelardo De La Espriella destacó la nueva etapa de Presto y señaló que más de 700 trabajadores conservaron sus empleos tras la compra de activos por parte de Grupo Nutresa.",
+  "cuerpo": [
+   "El Grupo Nutresa asumió el control de los activos de la cadena de comidas rápidas Presto el pasado 5 de noviembre, a través de su filial IRCC, luego de un proceso de liquidación judicial de la empresa operadora.",
+   "Según lo informado, la operación permitió que más de 700 trabajadores conservaran sus puestos de trabajo y se prevé la creación de 70 nuevos empleos directos. Asimismo, se indicó que la marca recuperó elementos de su identidad en un periodo de 45 días."
+  ],
+  "etiquetas": [
+   "presto",
+   "grupo nutresa",
+   "empleo",
+   "empresas colombianas"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18129551860995124.jpg"
  }
 }
