@@ -22526,5 +22526,43 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18000958673843832.jpg"
+ },
+ "18002381673022813": {
+  "ig_id": "18002381673022813",
+  "ig_url": "https://www.instagram.com/p/DhNUhBLvAp7/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-21T11:00:07+00:00",
+  "pie": "#Política | Miller Soto acusa al petrismo de manipular con IA videos de la despedida de Teo Gutiérrez\n\nEl vocero del Gobierno, Miller Soto, sostuvo que algunos videos difundidos tras el homenaje a Teófilo Gutiérrez en el estadio Metropolitano fueron alterados con inteligencia artificial. Según Soto, los cánticos decían “¡Olé, olé, olé, Teo, Teo!” y no “Petro, Petro”. No presentó en la nota una verificación técnica de esa presunta manipulación.\n\nLa polémica surgió por grabaciones del evento del sábado, en el que también hubo silbidos y consignas políticas durante la intervención del presidente Abelardo De La Espriella, según otros videos citados por SEMANA. Soto calificó de montaje algunas publicaciones y acusó al petrismo de intentar convertir la despedida deportiva en un homenaje a Gustavo Petro.\n\n#VélezPorLaMañana – Los hechos primero\n\n#TeófiloGutiérrez #MillerSoto #InteligenciaArtificial #PolíticaColombiana",
+  "huella": "8e9a019635ea",
+  "creada": "2026-12-21T11:50:52.057642+00:00",
+  "estado": "publicada",
+  "slug": "miller-soto-acusa-al-petrismo-de-alterar-con-ia-videos-de-despedida-9f035",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Miller Soto acusa al petrismo de alterar con IA videos de despedida de Teo Gutiérrez",
+  "lead": "El vocero del Gobierno, Miller Soto, sostuvo que algunos videos del homenaje a Teófilo Gutiérrez en el estadio Metropolitano fueron alterados con inteligencia artificial.",
+  "cuerpo": [
+   "El vocero del Gobierno, Miller Soto, sostuvo que algunos videos difundidos tras el homenaje a Teófilo Gutiérrez en el estadio Metropolitano fueron alterados con inteligencia artificial. Según Soto, los cánticos decían \"¡Olé, olé, olé, Teo, Teo!\" y no \"Petro, Petro\". El funcionario no presentó en la nota una verificación técnica de esa presunta manipulación.",
+   "La polémica surgió por grabaciones del evento del sábado, en el que también hubo silbidos y consignas políticas durante la intervención del presidente Abelardo De La Espriella, según otros videos citados por SEMANA. Soto califica de montaje algunas publicaciones y acusa al petrismo de intentar convertir la despedida deportiva en un homenaje a Gustavo Petro."
+  ],
+  "etiquetas": [
+   "miller soto",
+   "teófilo gutiérrez",
+   "inteligencia artificial",
+   "política colombiana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "29Ikjo3lHzE",
+   "PARHhWZPxMk",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18002381673022813.jpg"
  }
 }
