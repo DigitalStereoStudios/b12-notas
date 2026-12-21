@@ -21784,6 +21784,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
   ],
@@ -21826,6 +21827,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
   ],
@@ -21906,6 +21908,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0",
    "gScHVPc9zgk"
   ],
@@ -21945,6 +21948,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0"
   ],
   "relacionadas": [],
@@ -21983,6 +21987,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0"
   ],
   "relacionadas": [],
@@ -22021,6 +22026,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0"
   ],
   "relacionadas": [],
@@ -22060,6 +22066,7 @@
   "videos_vistos": [
    "29Ikjo3lHzE",
    "PARHhWZPxMk",
+   "YxBw2TujGVQ",
    "acVbVCvMOl0"
   ],
   "relacionadas": [],
@@ -22692,5 +22699,45 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18141087592817847.jpg"
+ },
+ "18503183470129766": {
+  "ig_id": "18503183470129766",
+  "ig_url": "https://www.instagram.com/p/DhNv_fssoR_/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-21T15:00:12+00:00",
+  "pie": "#Economía | Acuerdo con EE. UU. aliviaría aranceles adicionales a exportaciones colombianas, pero gremios esperan el texto final\n\nSegún el ministro de Comercio, Mauricio Gómez Amín, exportaciones colombianas por US$2.099 millones dejarían de pagar el arancel adicional del 12,5 %. La proporción de ventas a Estados Unidos exentas de ese cobro subiría del 69 % al 81 %. Flores, textiles, confecciones, aceite de palma, esmeraldas y joyería estarían entre los sectores beneficiados; otros productos pasarían a pagar un 10 % adicional.\n\nVarios gremios celebraron el anuncio, pero pidieron claridad sobre sus alcances. Fedearroz expresó preocupación por una posible aceleración de la apertura del arroz estadounidense, y Analdex y Asocaña señalaron dudas sobre las barreras al etanol. El texto definitivo aún no se conoce; tampoco está claro qué compromisos requerirían aprobación del Congreso o revisión de la Corte Constitucional.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Colombia #EstadosUnidos #Exportaciones #ComercioExterior",
+  "huella": "5242392eed86",
+  "creada": "2026-12-21T15:53:47.203928+00:00",
+  "estado": "publicada",
+  "slug": "acuerdo-con-ee-uu-aliviaria-aranceles-a-exportaciones-segun-el-f31c1",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Acuerdo con EE. UU. aliviaría aranceles a exportaciones, según el Ministerio de Comercio",
+  "lead": "Un acuerdo comercial con Estados Unidos reduciría el arancel adicional a exportaciones colombianas por 2.099 millones de dólares, según el ministro Mauricio Gómez Amín. Gremios piden conocer el texto definitivo.",
+  "cuerpo": [
+   "De acuerdo con el ministro de Comercio, Mauricio Gómez Amín, las exportaciones colombianas por valor de 2.099 millones de dólares dejarán de pagar el arancel adicional del 12,5 %. Con esta medida, la proporción de ventas hacia Estados Unidos exentas de dicho cobro aumentará del 69 % al 81 %.",
+   "Entre los sectores que se beneficiarán se encuentran las flores, los textiles, las confecciones, el aceite de palma, las esmeraldas y la joyería. No obstante, otros productos pasarán a pagar un arancel adicional del 10 %.",
+   "Varios gremios manifestaron su respaldo al anuncio, pero solicitaron mayor claridad sobre sus alcances. Fedearroz expresó inquietud ante una posible aceleración de la apertura comercial para el arroz estadounidense, mientras que Analdex y Asocaña señalaron dudas respecto a las barreras impuestas al etanol.",
+   "Hasta el momento no se conoce el texto definitivo del acuerdo y sigue sin definirse qué compromisos requerirán la aprobación del Congreso de la República o la revisión por parte de la Corte Constitucional."
+  ],
+  "etiquetas": [
+   "exportaciones",
+   "estados unidos",
+   "comercio exterior",
+   "economia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18503183470129766.jpg"
  }
 }
