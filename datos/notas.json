@@ -23255,5 +23255,45 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/17918698497488078.jpg"
+ },
+ "17888743752628953": {
+  "ig_id": "17888743752628953",
+  "ig_url": "https://www.instagram.com/reel/DhOZ2ADDcWi/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-21T21:07:00+00:00",
+  "pie": "#MiniControl | Las declaraciones de Angie Rodríguez en Estados Unidos y la información revelada por el periodista Felipe Zuleta sobre al menos cinco exfuncionarios del gobierno Petro que podrían convertirse en testigos ante la justicia estadounidense abren nuevos interrogantes sobre el panorama del presidente.\n\nEn el Mini control se recuerdan los acercamientos de Gustavo Petro con Nicolás Maduro, la firma del acuerdo para crear una zona binacional y los reportes sobre su inclusión en la lista OFAC. ¿Qué nuevas revelaciones podrían surgir en Estados Unidos?\n\n#MiniControl #GustavoPetro #AngieRodríguez #EstadosUnidos #Colombia #VelezPorLaMañana",
+  "huella": "b6ac976e7d9b",
+  "creada": "2026-12-21T21:45:32.061587+00:00",
+  "estado": "publicada",
+  "slug": "nuevos-interrogantes-sobre-gustavo-petro-en-estados-unidos-3f7d4",
+  "tipo": "analisis",
+  "seccion": "colombia",
+  "titular": "Nuevos interrogantes sobre Gustavo Petro en Estados Unidos",
+  "lead": "Las recientes declaraciones de Angie Rodríguez en Estados Unidos y la información revelada por el periodista Felipe Zuleta sobre exfuncionarios del gobierno de Gustavo Petro abren nuevos interrogantes sobre el panorama del mandatario.",
+  "cuerpo": [
+   "Las declaraciones de Angie Rodríguez en Estados Unidos y la información revelada por el periodista Felipe Zuleta sobre al menos cinco exfuncionarios del gobierno de Gustavo Petro que podrían convertirse en testigos ante la justicia estadounidense abren nuevos interrogantes sobre el panorama del presidente.",
+   "En el programa se recuerdan los acercamientos del mandatario con Nicolás Maduro, la firma del acuerdo para crear una zona binacional y los reportes sobre su inclusión en la lista OFAC."
+  ],
+  "etiquetas": [
+   "gustavo petro",
+   "angie rodríguez",
+   "estados unidos",
+   "felipe zuleta"
+  ],
+  "video_id": "YxBw2TujGVQ",
+  "video_seg": 5327,
+  "video_cap": "María Andrea Nieto: cerco a Petro",
+  "video_titulo": "¿Quiénes pagarán más impuestos desde enero de 2027? | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [
+   "angie-rodriguez-pide-prueba-toxicologica-para-gustavo-petro-ante-la-034b3"
+  ],
+  "sensible": false,
+  "imagen": "img/17888743752628953.jpg"
  }
 }
