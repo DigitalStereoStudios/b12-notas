@@ -24211,5 +24211,82 @@
   ],
   "sensible": false,
   "imagen": "img/18022498133989710.jpg"
+ },
+ "18138894097774244": {
+  "ig_id": "18138894097774244",
+  "ig_url": "https://www.instagram.com/reel/DhQyMTMj1WJ/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-22T19:19:17+00:00",
+  "pie": "#Política | El Congreso aprobó la autonomía financiera del Consejo Nacional Electoral (CNE), un proyecto que recibió mensaje de urgencia del Gobierno y que ahora pasa a sanción presidencial.\n\nLa aprobación desató cuestionamientos por los recursos adicionales que manejaría la entidad, especialmente en medio de las medidas de austeridad y las necesidades económicas del país. ¿Por qué darle más autonomía financiera al CNE en este momento?\n\n#VelezPorLaMañana #CNE #Congreso #PolíticaColombiana #Colombia",
+  "huella": "187bb72574c2",
+  "creada": "2026-12-22T19:53:57.752831+00:00",
+  "estado": "publicada",
+  "slug": "congreso-aprueba-autonomia-financiera-del-consejo-nacional-electoral-fe0fa",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Congreso aprueba autonomía financiera del Consejo Nacional Electoral",
+  "lead": "El Congreso de la República aprobó la autonomía financiera del Consejo Nacional Electoral (CNE) tras recibir mensaje de urgencia del Gobierno. La iniciativa ahora pasa a sanción presidencial.",
+  "cuerpo": [
+   "El proyecto que otorga autonomía financiera al Consejo Nacional Electoral (CNE) fue aprobado en el Congreso de la República y quedó listo para su sanción presidencial, luego de haber recibido mensaje de urgencia por parte del Gobierno nacional.",
+   "La aprobación del proyecto generó cuestionamientos respecto al manejo de recursos adicionales por parte de la entidad, en particular en un escenario marcado por medidas de austeridad y necesidades económicas en el país."
+  ],
+  "etiquetas": [
+   "cne",
+   "congreso",
+   "política colombiana",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "HCpDbHE8U4I",
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18138894097774244.jpg"
+ },
+ "18092791151305857": {
+  "ig_id": "18092791151305857",
+  "ig_url": "https://www.instagram.com/p/DhQzq8pB1TD/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-22T19:30:05+00:00",
+  "pie": "#Política | Canciller Bula afirma que Colombia recuperó relaciones con EE. UU., Israel, Perú y Ecuador\n\nAl presentar el balance de sus primeros 100 días, el canciller Omar Bula sostuvo que la diplomacia colombiana estuvo rezagada durante el Gobierno de Gustavo Petro. Afirmó que la administración de Abelardo De La Espriella restableció relaciones con Estados Unidos, Israel, Perú y Ecuador.\n\n“Volvió Colombia al escenario internacional. Ya se siente”, dijo Bula. El canciller también destacó la reapertura de la embajada colombiana en Jerusalén y señaló que el Gobierno busca recuperar el protagonismo diplomático del país. Sus afirmaciones hacen parte del balance oficial de la Cancillería.\n\n#VélezPorLaMañana – Los hechos primero\n\n#OmarBula #Diplomacia #Colombia #RelacionesInternacionales",
+  "huella": "970ea0c7bdc0",
+  "creada": "2026-12-22T19:54:12.515210+00:00",
+  "estado": "publicada",
+  "slug": "canciller-omar-bula-destaca-restablecimiento-de-relaciones-e666b",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Canciller Omar Bula destaca restablecimiento de relaciones diplomáticas",
+  "lead": "Al presentar el balance de sus primeros 100 días, el canciller Omar Bula afirmó que la administración actual restableció las relaciones diplomáticas con Estados Unidos, Israel, Perú y Ecuador.",
+  "cuerpo": [
+   "Durante la presentación del balance de sus primeros 100 días, el canciller Omar Bula sostuvo que la diplomacia colombiana estuvo rezagada durante el Gobierno de Gustavo Petro y afirmó que la administración de Abelardo De La Espriella logró restablecer las relaciones con Estados Unidos, Israel, Perú y Ecuador.",
+   "\"Volvió Colombia al escenario internacional. Ya se siente\", señaló Bula, quien también destacó la reapertura de la embajada colombiana en Jerusalén y agregó que el Gobierno busca recuperar el protagonismo diplomático del país en el marco del balance oficial de la Cancillería."
+  ],
+  "etiquetas": [
+   "cancillería",
+   "relaciones internacionales",
+   "omar bula",
+   "diplomacia",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "HCpDbHE8U4I",
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18092791151305857.jpg"
  }
 }
