@@ -23816,5 +23816,46 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18163729843452734.jpg"
+ },
+ "18123546629091629": {
+  "ig_id": "18123546629091629",
+  "ig_url": "https://www.instagram.com/p/DhQAMCRJCm1/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-22T12:00:13+00:00",
+  "pie": "#Nación | Identifican a seis víctimas adultas de la masacre de Quinchía; dos menores también murieron\n\nLas autoridades identificaron a seis de las ocho personas asesinadas en el ataque ocurrido en el corregimiento de Irra, Quinchía, Risaralda: Yimi Sebastián Morales Morales, Jhoan Camilo Higinio García, Jhonatan Alexander Gaspar Tapasco, Yojanes Esteban Ibarra Soto, Waner Correa Hernández y Cristian Camilo Tapasco Trejos. Las identidades de los dos menores fallecidos se mantienen reservadas. (El Tiempo, republicado por Minuto 24)\n\nLa actualización reporta siete personas heridas, una cifra distinta a los cinco lesionados informados inicialmente. Las autoridades investigan los móviles y anunciaron una recompensa de hasta $60 millones por información que permita esclarecer el crimen. (Telemedellín)\n\n#VélezPorLaMañana – Los hechos primero\n\n#Quinchía #Risaralda #Masacre #Seguridad",
+  "huella": "2e15a1c7e426",
+  "creada": "2026-12-22T12:19:35.778239+00:00",
+  "estado": "publicada",
+  "slug": "identifican-a-seis-victimas-adultas-de-la-masacre-en-quinchia-ec6c7",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Identifican a seis víctimas adultas de la masacre en Quinchía",
+  "lead": "Las autoridades identificaron a seis de las ocho personas asesinadas en el corregimiento de Irra, en Quinchía. Los nombres de los dos menores de edad fallecidos se mantienen bajo reserva.",
+  "cuerpo": [
+   "Las autoridades lograron identificar a seis de las ocho víctimas adultas que perdieron la vida en el ataque registrado en el corregimiento de Irra, ubicado en el municipio de Quinchía, Risaralda. Las personas fallecidas corresponden a Yimi Sebastián Morales Morales, Jhoan Camilo Higinio García, Jhonatan Alexander Gaspar Tapasco, Yojanes Esteban Ibarra Soto, Waner Correa Hernández y Cristian Camilo Tapasco Trejos.",
+   "Asimismo, el reporte oficial indica que la cifra de personas heridas ascendió a siete, un número diferente al de cinco lesionados informado inicialmente. Ante estos hechos, las autoridades se encuentran investigando los móviles del crimen y anunciaron el ofrecimiento de una recompensa de hasta 60 millones de pesos por información que permita dar con su esclarecimiento."
+  ],
+  "etiquetas": [
+   "masacre",
+   "quinchía",
+   "risaralda",
+   "seguridad",
+   "orden público"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ",
+   "acVbVCvMOl0"
+  ],
+  "relacionadas": [
+   "ocho-muertos-y-cinco-heridos-deja-ataque-en-quinchia-risaralda-73bf8"
+  ],
+  "sensible": true,
+  "imagen": "img/18123546629091629.jpg"
  }
 }
