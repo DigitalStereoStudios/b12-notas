@@ -24964,5 +24964,82 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17886606051678450.jpg"
+ },
+ "18132804349856669": {
+  "ig_id": "18132804349856669",
+  "ig_url": "https://www.instagram.com/p/DhSaq1Hh81y/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T10:30:06+00:00",
+  "pie": "Cine | #Hollywood Murió Clint Eastwood a los 96 años: el actor y director que marcó la historia del cine\n\nClint Eastwood murió el martes 22 de diciembre a los 96 años, según confirmaron medios estadounidenses. Una portavoz de su familia informó a Reuters que falleció por causas naturales. Su carrera abarcó más de siete décadas, primero como estrella de wésterns y películas de acción y luego como director ganador del Óscar.\n\nEastwood quedó en la memoria del público como el Hombre sin Nombre en la trilogía de Sergio Leone y como Harry el Sucio. Detrás de cámara dirigió clásicos como Los imperdonables y Million Dollar Baby, películas que consolidaron su legado como una de las figuras más influyentes de Hollywood.\n\n#VélezPorLaMañana – Los hechos primero\n\n#ClintEastwood #Cine #Hollywood #Óscar",
+  "huella": "eed3a8fd9119",
+  "creada": "2026-12-23T11:20:46.602372+00:00",
+  "estado": "publicada",
+  "slug": "murio-el-actor-y-director-clint-eastwood-a-los-96-anos-2187a",
+  "tipo": "noticia",
+  "seccion": "entretenimiento",
+  "titular": "Murió el actor y director Clint Eastwood a los 96 años",
+  "lead": "El actor y director Clint Eastwood murió el martes 22 de diciembre a los 96 años por causas naturales, según confirmaron medios estadounidenses y una portavoz de su familia.",
+  "cuerpo": [
+   "La carrera de Clint Eastwood abarcó más de siete décadas, en las cuales se destacó primero como estrella de wésterns y películas de acción, y posteriormente como director ganador del Óscar.",
+   "El artista quedó en la memoria del público por interpretar al Hombre sin Nombre en la trilogía de Sergio Leone y a Harry el Sucio. Detrás de cámara, dirigió clásicos como Los imperdonables y Million Dollar Baby, consolidando su legado en Hollywood."
+  ],
+  "etiquetas": [
+   "clint eastwood",
+   "cine",
+   "hollywood",
+   "fallecimiento"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "HCpDbHE8U4I",
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18132804349856669.jpg"
+ },
+ "18159443335547889": {
+  "ig_id": "18159443335547889",
+  "ig_url": "https://www.instagram.com/p/DhSeH1uhRCg/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T11:00:17+00:00",
+  "pie": "#Nación | #Seguridad Mandos del ELN contemplarían refugiarse en Nicaragua ante la presión de Estados Unidos sobre Cuba y Venezuela\n\nSegún reportes citados por El Tiempo, algunos jefes del ELN estarían evaluando Nicaragua como posible destino. No hay confirmación oficial de que alguno haya llegado al país. Entre los mandos mencionados en Cuba figuran alias Gabino, Pablo Beltrán y Carbonel.\n\nEl Gobierno colombiano revisa qué circulares rojas de Interpol siguen activas contra los cabecillas y ofrece recompensas de hasta $4.000 millones por información que permita ubicar a Gabino y alias Pablito. La eventual salida de los guerrilleros se da en medio de la ruptura diplomática de Colombia con Cuba y Nicaragua.\n\n#VélezPorLaMañana – Los hechos primero\n\n#ELN #Nicaragua #Cuba #Seguridad",
+  "huella": "c7ef82ee3630",
+  "creada": "2026-12-23T11:20:57.380304+00:00",
+  "estado": "publicada",
+  "slug": "mandos-del-eln-evaluarian-refugiarse-en-nicaragua-ante-presion-a-cuba-53e9f",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Mandos del ELN evaluarían refugiarse en Nicaragua ante presión a Cuba y Venezuela",
+  "lead": "Mandos del ELN contemplarían trasladarse a Nicaragua debido a la presión de Estados Unidos sobre Cuba y Venezuela, mientras el Gobierno colombiano revisa circulares rojas y ofrece recompensas.",
+  "cuerpo": [
+   "Según reportes citados por El Tiempo, algunos jefes del ELN estarían evaluando Nicaragua como posible destino ante la presión internacional sobre Cuba y Venezuela. Entre los mandos mencionados en territorio cubano figuran alias Gabino, Pablo Beltrán y Carbonel, aunque no existe confirmación oficial de que alguno haya llegado a territorio nicaragüense.",
+   "Paralelamente, el Gobierno colombiano se encuentra revisando cuáles circulares rojas de Interpol continúan activas contra los cabecillas de esta organización armada. Asimismo, mantiene ofertas de recompensas de hasta 4.000 millones de pesos por información que permita la ubicación de alias Gabino y alias Pablito, en un escenario marcado por la ruptura diplomática de Colombia con Cuba y Nicaragua."
+  ],
+  "etiquetas": [
+   "eln",
+   "nicaragua",
+   "cuba",
+   "seguridad",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "HCpDbHE8U4I",
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18159443335547889.jpg"
  }
 }
