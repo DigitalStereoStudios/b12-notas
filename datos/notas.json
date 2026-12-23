@@ -21567,7 +21567,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "gScHVPc9zgk"
   ],
   "relacionadas": [
@@ -21647,7 +21646,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "gScHVPc9zgk"
   ],
   "relacionadas": [],
@@ -21685,7 +21683,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "gScHVPc9zgk"
   ],
   "relacionadas": [],
@@ -21724,7 +21721,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "gScHVPc9zgk"
   ],
   "relacionadas": [],
@@ -21764,7 +21760,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "YxBw2TujGVQ",
    "gScHVPc9zgk"
   ],
@@ -21806,7 +21801,6 @@
   "video_regla": 5,
   "videos_vistos": [
    "29Ikjo3lHzE",
-   "PARHhWZPxMk",
    "YxBw2TujGVQ",
    "gScHVPc9zgk"
   ],
@@ -25488,5 +25482,122 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18127984936937843.jpg"
+ },
+ "18075723680502807": {
+  "ig_id": "18075723680502807",
+  "ig_url": "https://www.instagram.com/reel/DhTkXRGDyx0/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-23T21:14:37+00:00",
+  "pie": "#Innovación | ¿Te imaginas dormir con audífonos que monitorean la calidad de tu sueño? José Carlos García presentó los Oslo Sleepbuds 2, unos dispositivos diseñados para usarse durante la noche, que detectan cuándo te duermes y registran información sobre el sueño REM y tus movimientos.\n\nAdemás, permiten escuchar podcasts, música y sonidos ambientales, generan recomendaciones para mejorar el descanso y cuentan con cancelación de ruido.\n\n#Innovación #Tecnología #Sleepbuds #Sueño #VelezPorLaMañana",
+  "huella": "79c8f110f2e2",
+  "creada": "2026-12-23T21:43:53.169670+00:00",
+  "estado": "publicada",
+  "slug": "presentan-los-oslo-sleepbuds-2-para-monitorear-el-sueno-d4c63",
+  "tipo": "noticia",
+  "seccion": "tecnologia",
+  "titular": "Presentan los Oslo Sleepbuds 2 para monitorear el sueño",
+  "lead": "José Carlos García presentó en Vélez por la Mañana los Oslo Sleepbuds 2, unos dispositivos diseñados para usarse durante la noche que detectan cuándo se duerme el usuario y registran información sobre el sueño REM y los movimientos.",
+  "cuerpo": [
+   "Los dispositivos están pensados para usarse durante la noche y cuentan con funciones para detectar el momento en que la persona se duerme, además de registrar datos detallados sobre el sueño REM y los movimientos corporales.",
+   "Asimismo, los equipos permiten reproducir podcasts, música y sonidos ambientales, generan recomendaciones orientadas a mejorar el descanso e incluyen un sistema de cancelación de ruido."
+  ],
+  "etiquetas": [
+   "tecnología",
+   "sleepbuds",
+   "sueño",
+   "innovación"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18075723680502807.jpg"
+ },
+ "18094900745275721": {
+  "ig_id": "18094900745275721",
+  "ig_url": "https://www.instagram.com/p/DhTnV-wBCe6/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T21:40:05+00:00",
+  "pie": "#Política | Corte Suprema abre indagación previa contra tres congresistas del Pacto Histórico por sus títulos académicos\n\nLa Corte Suprema inició una indagación previa contra Luz Verónica Estrada, Claudia Romero y Andrea Vargas para establecer si hubo irregularidades en la presentación de sus estudios. En el caso de Estrada, la Universidad Nacional informó que no obtuvo el título de ingeniera que figuraba en el diploma presentado al Congreso; la Procuraduría la suspendió.\n\nLa Universidad Javeriana señaló que Romero no tiene título ni registro de estudios en esa institución. Vargas, por su parte, afirma que terminó las materias de Derecho en la Universidad del Atlántico y está pendiente de graduarse; niega haber cometido delitos. La indagación está en etapa inicial y no implica que las congresistas hayan sido declaradas responsables.\n\n#VélezPorLaMañana – Los hechos primero\n\n#PactoHistórico #CorteSuprema #TítulosAcadémicos #Congreso",
+  "huella": "e86fcd72a776",
+  "creada": "2026-12-23T21:44:04.234768+00:00",
+  "estado": "publicada",
+  "slug": "corte-suprema-abre-indagacion-a-tres-congresistas-del-pacto-historico-59837",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Corte Suprema abre indagación a tres congresistas del Pacto Histórico por títulos",
+  "lead": "La Corte Suprema inició una indagación previa contra tres congresistas del Pacto Histórico para establecer si existen irregularidades en sus títulos académicos.",
+  "cuerpo": [
+   "La Corte Suprema de Justicia abrió una indagación previa contra las congresistas Luz Verónica Estrada, Claudia Romero y Andrea Vargas con el fin de establecer si se presentaron irregularidades en sus estudios y en la documentación entregada al Congreso.",
+   "Según la información disponible, en el caso de Estrada la Universidad Nacional indicó que no obtuvo el título de ingeniera que figuraba en su diploma, motivo por el cual la Procuraduría la suspendió. Por su parte, la Universidad Javeriana señaló que Romero no registra títulos ni estudios en esa institución. En cuanto a Vargas, la congresista afirmó que terminó las materias de Derecho en la Universidad del Atlántico, está pendiente de graduarse y negó haber cometido delitos.",
+   "La indagación se encuentra en una etapa inicial y desde el programa se aclaró que este proceso no implica que las congresistas hayan sido declaradas responsables."
+  ],
+  "etiquetas": [
+   "corte suprema",
+   "pacto histórico",
+   "congreso",
+   "títulos académicos"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18094900745275721.jpg"
+ },
+ "17979373413186422": {
+  "ig_id": "17979373413186422",
+  "ig_url": "https://www.instagram.com/p/DhTnWC3pOQ-/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T21:40:05+00:00",
+  "pie": "#Seguridad | De La Espriella ofrece $4.000 millones por alias Marlon y critican a Petro\n\nSegún informó la revista Semana, el presidente Abelardo De La Espriella anunció este miércoles 23 de diciembre una recompensa de hasta $4.000 millones por Iván Jacob Idrobo Arredondo, alias Marlon, segundo cabecilla del Estado Mayor Central de las Farc, tras reaparecer en mensajes amenazantes luego de que el anterior gobierno lo diera por muerto en junio de 2026. El anuncio desató cuestionamientos contra el expresidente Gustavo Petro —cuyo mensaje celebrando la supuesta baja en el Cauca fue recordado por el representante Daniel Briceño, quien afirmó: “Alias Marlon está vivo. Petro le mintió al país diciendo que lo habían dado de baja”— y dejó al descubierto los desaciertos de seguridad del petrismo frente a la ofensiva actual.\n\nDe acuerdo con el reporte periodístico, De La Espriella divulgó su oferta en X señalando: “Iván Jacob Idrobo, alias Marlon, segundo cabecilla del Estado Mayor Central de las Farc. Ofrecemos una recompensa de hasta $4.000 millones por información que permita su captura”. El episodio revive el contraste con el 20 de junio, cuando Petro calificó la supuesta muerte como “el golpe más duro a las estructuras armadas de la mafia” y el entonces comandante general de las Fuerzas Militares, Erik Rodríguez Aparicio, aseguró que el cabecilla había sido neutralizado.\n\n#VélezPorLaMañana – Los hechos primero\n\n#AbelardoDeLaEspriella #GustavoPetro #Seguridad #Colombia",
+  "huella": "80795c0a255f",
+  "creada": "2026-12-23T21:44:15.557483+00:00",
+  "estado": "publicada",
+  "slug": "recompensa-de-4-000-millones-por-alias-marlon-tras-reaparicion-4dea4",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Recompensa de $4.000 millones por alias Marlon tras reaparición",
+  "lead": "El presidente Abelardo De La Espriella ofreció una recompensa de hasta $4.000 millones por Iván Jacob Idrobo Arredondo, alias Marlon, tras su reaparición con mensajes amenazantes.",
+  "cuerpo": [
+   "El presidente Abelardo De La Espriella anunció este miércoles 23 de diciembre una recompensa de hasta $4.000 millones por Iván Jacob Idrobo Arredondo, alias Marlon, segundo cabecilla del Estado Mayor Central de las Farc. La medida se da tras la reaparición del disidente en mensajes amenazantes, luego de que el anterior gobierno lo diera por muerto en junio de 2026.",
+   "El anuncio generó cuestionamientos contra el expresidente Gustavo Petro, cuyo mensaje celebrando la supuesta baja en el Cauca fue recordado por el representante Daniel Briceño, quien afirmó: “Alias Marlon está vivo. Petro le mintió al país diciendo que lo habían dado de baja”. Según el reporte periodístico de la revista Semana, De La Espriella divulgó su oferta en X señalando que la recompensa busca información que permita su captura."
+  ],
+  "etiquetas": [
+   "seguridad",
+   "disidencias farc",
+   "abelardo de la espriella",
+   "gustavo petro"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [
+   "gobierno-ofrece-recompensa-de-hasta-4-000-millones-por-alias-marlon-2e2c1"
+  ],
+  "sensible": false,
+  "imagen": "img/17979373413186422.jpg"
  }
 }
