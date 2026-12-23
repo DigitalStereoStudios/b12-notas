@@ -25179,5 +25179,46 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18115538260899808.jpg"
+ },
+ "18103582970399482": {
+  "ig_id": "18103582970399482",
+  "ig_url": "https://www.instagram.com/p/DhTABbuhCBF/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T15:56:30+00:00",
+  "pie": "COLOMBIA, ENTRE ESCÁNDALOS POLÍTICOS, CRISIS CLIMÁTICA Y ALERTAS DE SEGURIDAD\n\nLas declaraciones de Eva Ferrer ante autoridades de Estados Unidos, los señalamientos contra Gustavo Petro y Verónica Alcocer y el testimonio de Angie Rodríguez sacuden el panorama político. A esto se suman el caso de Yahir Acuña, las amenazas denunciadas por Miller Soto y las tensiones diplomáticas entre Estados Unidos y Cuba. También analizamos los movimientos del Gobierno frente al Escudo de las Américas y la candidatura de María Ángela Holguín a la ONU.\n\nEn materia ambiental, el exdirector del IDEAM Ricardo Lozano advierte sobre un fenómeno de El Niño que podría ser el más intenso en 80 años, con enero como mes crítico y temperaturas hasta cuatro grados por encima de lo habitual. Además, Cristina Plazas denuncia la impunidad en la trata de personas, José Carlos García presenta las cifras de violencia intrafamiliar y María Andrea Nieto cuestiona la posición de los gobiernos de México y Brasil frente a Cuba.\n\n#VelezPorLaMañana #Colombia #Política #Actualidad #ElNiño #EstadosUnidos #Cuba #Noticias #VelezPorLaManana",
+  "huella": "681947c2c5c3",
+  "creada": "2026-12-23T16:53:36.818920+00:00",
+  "estado": "publicada",
+  "slug": "panorama-politico-y-ambiental-sacude-al-pais-segun-velez-por-la-manana-95ef8",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Panorama político y ambiental sacude al país según Vélez por la Mañana",
+  "lead": "Vélez por la Mañana analizó el panorama político nacional marcado por las declaraciones de Eva Ferrer y los testimonios sobre Gustavo Petro, además de las advertencias climáticas.",
+  "cuerpo": [
+   "Las declaraciones de Eva Ferrer ante autoridades de Estados Unidos y los señalamientos contra Gustavo Petro y Verónica Alcocer sacuden el panorama político del país, de acuerdo con lo informado por el programa Vélez por la Mañana. A esto se suman el testimonio de Angie Rodríguez, el caso de Yahir Acuña y las amenazas denunciadas por Miller Soto.",
+   "En materia ambiental, el programa destacó la advertencia del exdirector del IDEAM Ricardo Lozano sobre un fenómeno de El Niño que podría ser el intenso en ochenta años, con enero como mes crítico. Asimismo, se abordaron las cifras de violencia intrafamiliar y las tensiones diplomáticas entre Estados Unidos y Cuba."
+  ],
+  "etiquetas": [
+   "colombia",
+   "política",
+   "el niño",
+   "actualidad"
+  ],
+  "video_id": "0webY7drQp4",
+  "video_seg": 0,
+  "video_cap": "Eva Ferrer declara en EE. UU. contra Petro",
+  "video_titulo": "EMPEORAN LAS COSAS PARA GUSTAVO PETRO, ¿Qué dijo EVA Ferrer a EEUU? | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [
+   "eva-ferrer-declara-ante-la-justicia-de-ee-uu-sobre-gustavo-petro-y-c3f58",
+   "angie-rodriguez-asegura-que-petro-estaba-en-estado-lamentable-tras-1c3aa"
+  ],
+  "sensible": false,
+  "imagen": "img/18103582970399482.jpg"
  }
 }
