@@ -21962,6 +21962,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -21999,6 +22000,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -22037,6 +22039,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -22075,6 +22078,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -22115,6 +22119,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -22164,6 +22169,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -22252,6 +22258,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "PARHhWZPxMk",
    "YxBw2TujGVQ"
   ],
@@ -24841,5 +24848,45 @@
   ],
   "sensible": true,
   "imagen": "img/18242876719319059.jpg"
+ },
+ "17898593238653507": {
+  "ig_id": "17898593238653507",
+  "ig_url": "https://www.instagram.com/p/DhSQYaZPW9J/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-23T09:00:11+00:00",
+  "pie": "#Política | Angie Rodríguez asegura que Petro estaba “en un estado lamentable” tras el atentado contra Miguel Uribe\n\nAnte la Comisión de Acusación del Congreso, la exdirectora del Dapre Angie Rodríguez afirmó que, tras el atentado contra Miguel Uribe Turbay, no lograba ubicar al entonces presidente Gustavo Petro. Según su testimonio, le dijeron que estaba “en un estado lamentable” y que “no se puede parar”.\n\nRodríguez también aseguró que vio a Petro consumir un polvo rosado en el baño del Palacio y lo identificó como tusi, aunque dijo basarse en lo que pudo investigar. Son afirmaciones de la exfuncionaria expuestas en su declaración; la nota no presenta una verificación independiente de esos señalamientos.\n\n#VélezPorLaMañana – Los hechos primero\n\n#AngieRodríguez #GustavoPetro #MiguelUribeTurbay #ComisiónDeAcusación",
+  "huella": "2fa72af6d27d",
+  "creada": "2026-12-23T09:28:41.545717+00:00",
+  "estado": "publicada",
+  "slug": "angie-rodriguez-asegura-que-petro-estaba-en-estado-lamentable-tras-1c3aa",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Angie Rodríguez asegura que Petro estaba en estado lamentable tras atentado a Miguel Uribe",
+  "lead": "La exdirectora del Dapre, Angie Rodríguez, declaró ante la Comisión de Acusación que no pudo ubicar al entonces presidente Gustavo Petro tras el atentado contra Miguel Uribe Turbay y señaló presuntos consumos de sustancias en el Palacio.",
+  "cuerpo": [
+   "Ante la Comisión de Acusación del Congreso, la exdirectora del Dapre, Angie Rodríguez, afirmó que tras el atentado contra Miguel Uribe Turbay no lograba ubicar al entonces presidente Gustavo Petro. Según su testimonio, le informaron que el mandatario se encontraba “en un estado lamentable” y que “no se puede parar”.",
+   "Rodríguez también aseguró haber visto a Petro consumir un polvo rosado en el baño del Palacio, el cual identificó como tusi, indicando que basó su afirmación en investigaciones propias. Estas declaraciones fueron expuestas por la exfuncionaria ante la Comisión; la información no cuenta con una verificación independiente."
+  ],
+  "etiquetas": [
+   "angie rodríguez",
+   "gustavo petro",
+   "miguel uribe turbay",
+   "comisión de acusación"
+  ],
+  "video_id": "YxBw2TujGVQ",
+  "video_seg": 5327,
+  "video_cap": "María Andrea Nieto: cerco a Petro",
+  "video_titulo": "¿Quiénes pagarán más impuestos desde enero de 2027? | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "HCpDbHE8U4I",
+   "PARHhWZPxMk",
+   "YxBw2TujGVQ"
+  ],
+  "relacionadas": [
+   "comision-de-acusacion-dejaria-en-firme-investigacion-contra-gustavo-a8dc5"
+  ],
+  "sensible": true,
+  "imagen": "img/17898593238653507.jpg"
  }
 }
