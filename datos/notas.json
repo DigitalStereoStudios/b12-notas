@@ -26001,5 +26001,45 @@
   ],
   "sensible": true,
   "imagen": "img/18122945930088716.jpg"
+ },
+ "18007983765002615": {
+  "ig_id": "18007983765002615",
+  "ig_url": "https://www.instagram.com/p/DhU8Cgjo2OS/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-24T10:00:10+00:00",
+  "pie": "#Gobierno | Miller Soto le respondió a Petro: “El único borracho eres tú”\n\nEl vocero del Gobierno, Miller Soto, reaccionó a una publicación de Gustavo Petro en X. El expresidente compartió un video antiguo en el que Abelardo De La Espriella le decía “quizás estás borracho” y anticipó que presentaría denuncias por calumnia.\n\nSoto contestó que la posibilidad de denunciar habría caducado por el tiempo transcurrido y acusó a Petro de calumniar al director del Dapre, Carlos Ríos. La interpretación jurídica sobre los plazos fue planteada por el vocero; no se informó de una decisión judicial sobre el caso.\n\n#VélezPorLaMañana – Los hechos primero\n\n#MillerSoto #GustavoPetro #CarlosRíos #PolíticaColombiana",
+  "huella": "ed45f8bfec5c",
+  "creada": "2026-12-24T10:31:37.912600+00:00",
+  "estado": "publicada",
+  "slug": "choque-entre-petro-y-miller-soto-el-unico-borracho-eres-tu-58182",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Choque entre Petro y Miller Soto: “El único borracho eres tú”",
+  "lead": "El voceró del Gobierno, Miller Soto, respondió enérgicamente a una publicación del expresidente Gustavo Petro en la red social X, en la cual se abordaba un video antiguo y se mencionaban posibles denuncias.",
+  "cuerpo": [
+   "El vocero del Gobierno, Miller Soto, respondió a una publicación realizada por el expresidente Gustavo Petro en X. En dicha publicación, el exmandatario compartió un video antiguo en el que Abelardo De La Espriella le decía a Petro “quizás estás borracho” y anticipó que presentaría denuncias por calumnia.",
+   "Ante esto, Soto contestó con la frase “El único borracho eres tú”. Adicionalmente, el vocero sostuvo que la posibilidad de interponer denuncias habría caducado por el tiempo transcurrido y acusó a Petro de calumniar al director del Dapre, Carlos Ríos. El programa indicó que la interpretación jurídica sobre los plazos fue planteada directamente por el vocero y que no se informó de una decisión judicial sobre el caso."
+  ],
+  "etiquetas": [
+   "miller soto",
+   "gustavo petro",
+   "carlos ríos",
+   "política colombiana"
+  ],
+  "video_id": "0webY7drQp4",
+  "video_seg": 488,
+  "video_cap": "Miller Soto denuncia amenazas en redes",
+  "video_titulo": "EMPEORAN LAS COSAS PARA GUSTAVO PETRO, ¿Qué dijo EVA Ferrer a EEUU? | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "XQEVYP2zyhA",
+   "YxBw2TujGVQ",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18007983765002615.jpg"
  }
 }
