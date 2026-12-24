@@ -26438,5 +26438,85 @@
   ],
   "sensible": false,
   "imagen": "img/18144793795723735.jpg"
+ },
+ "18152445250576575": {
+  "ig_id": "18152445250576575",
+  "ig_url": "https://www.instagram.com/p/DhVy96fpHt6/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-24T18:00:08+00:00",
+  "pie": "#Política | Piden investigar a Alfredo Mondragón por presunta campaña mientras seguía vinculado al SENA\n\nUna queja presentada ante la Procuraduría solicita investigar al representante del Pacto Histórico Alfredo Mondragón por presunta participación en actividades proselitistas durante la campaña al Congreso de 2022, cuando aún trabajaba como instructor del SENA, según informó Semana.\n\nEl denunciante sostiene que Mondragón habría participado en actos de campaña antes de renunciar, el 18 de marzo de 2022, cinco días después de las elecciones. También pide revisar si usó su cargo, horario o recursos del SENA para favorecer su candidatura. La queja plantea señalamientos que deberán ser evaluados por la Procuraduría; no constituyen una decisión sobre responsabilidad.\n\n#VélezPorLaMañana – Los hechos primero\n\n#AlfredoMondragón #PactoHistórico #SENA #Procuraduría",
+  "huella": "f96c016e232e",
+  "creada": "2026-12-24T18:52:07.337716+00:00",
+  "estado": "publicada",
+  "slug": "piden-investigar-a-alfredo-mondragon-por-presunto-proselitismo-en-el-68d1a",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Piden investigar a Alfredo Mondragón por presunto proselitismo en el SENA",
+  "lead": "Una queja presentada ante la Procuraduría solicita investigar al representante del Pacto Histórico Alfredo Mondragón por presunta participación en actividades proselitistas durante la campaña al Congreso de 2022.",
+  "cuerpo": [
+   "Una queja presentada ante la Procuraduría solicita investigar al representante del Pacto Histórico Alfredo Mondragón por presunta participación en actividades proselitistas durante la campaña al Congreso de 2022, cuando aún trabajaba como instructor del SENA, según informó Semana.",
+   "El denunciante sostiene que Mondragón habría participado en actos de campaña antes de renunciar, el 18 de marzo de 2022, cinco días después de las elecciones. También pide revisar si usó su cargo, horario o recursos del SENA para favorecer su candidatura. La queja plantea señalamientos que deberán ser evaluados por la Procuraduría; no constituyen una decisión sobre responsabilidad."
+  ],
+  "etiquetas": [
+   "alfredo mondragón",
+   "pacto histórico",
+   "sena",
+   "procuraduría"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18152445250576575.jpg"
+ },
+ "18011782913791379": {
+  "ig_id": "18011782913791379",
+  "ig_url": "https://www.instagram.com/reel/DhV3z-5jlZc/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-24T18:43:40+00:00",
+  "pie": "#ElRegaloDeRegalar | Construir una empresa también significa enfrentar momentos en los que parece que todo está perdido. Cristian Daes cuenta cómo Tecnoglass atravesó dificultades económicas, llegó a estar en ley 550 y estuvo al borde de no poder pagar ni siquiera la luz.\n\nSu historia deja una reflexión sobre la perseverancia, la resiliencia y la importancia de no abandonar los sueños.\n\n#VelezPorLaMañana #Tecnoglass #Empresarios #Emprendimiento #Colombia",
+  "huella": "73172c136d80",
+  "creada": "2026-12-24T18:52:18.819501+00:00",
+  "estado": "publicada",
+  "slug": "cristian-daes-relata-las-dificultades-economicas-que-enfrento-9cf86",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Cristian Daes relata las dificultades económicas que enfrentó Tecnoglass",
+  "lead": "El empresario Cristian Daes contó en Vélez por la Mañana cómo Tecnoglass atravesó momentos críticos, llegó a estar en ley 550 y estuvo al borde de no poder pagar los servicios públicos.",
+  "cuerpo": [
+   "Construir una empresa también significa enfrentar momentos en los que parece que todo está perdido. Así lo señaló Cristian Daes al relatar las dificultades económicas que atravesó Tecnoglass en el pasado.",
+   "Según indicó, la compañía llegó a estar en ley 550 y estuvo al borde de no poder pagar ni siquiera el servicio de luz, una historia que deja una reflexión sobre la perseverancia y la importancia de no abandonar los sueños."
+  ],
+  "etiquetas": [
+   "tecnoglass",
+   "cristian daes",
+   "emprendimiento",
+   "empresarios"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "cristian-daes-hablo-en-velez-por-la-manana-sobre-el-legado-empresarial-e2aff"
+  ],
+  "sensible": false,
+  "imagen": "img/18011782913791379.jpg"
  }
 }
