@@ -21917,6 +21917,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "29Ikjo3lHzE",
    "YxBw2TujGVQ"
   ],
   "relacionadas": [],
@@ -25956,5 +25957,49 @@
   ],
   "sensible": false,
   "imagen": "img/18121715783015967.jpg"
+ },
+ "18122945930088716": {
+  "ig_id": "18122945930088716",
+  "ig_url": "https://www.instagram.com/p/DhU1LA2xpW9/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-24T09:00:09+00:00",
+  "pie": "#Seguridad | De La Espriella tras el atentado contra la presidenta de la SAE: “Quien se mete con un funcionario de mi Gobierno se mete conmigo”\n\nUno de los vehículos asignados por la UNP a Diana Bravo Vélez fue baleado la noche del 22 de diciembre en el sector de Rosales, en Bogotá. La presidenta de la SAE no estaba en la camioneta y la Policía informó que no hubo personas heridas. Según la institución, los presuntos atacantes se movilizaban en motocicleta.\n\nEl presidente Abelardo De La Espriella ordenó desplegar capacidades de investigación e inteligencia para identificar y llevar ante la justicia a los responsables. Bravo afirmó que semanas atrás otra de sus camionetas también había recibido disparos y expresó preocupación por la seguridad de quienes la protegen.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DianaBravo #SAE #Bogotá #Seguridad",
+  "huella": "6d60e111776b",
+  "creada": "2026-12-24T09:28:31.534527+00:00",
+  "estado": "publicada",
+  "slug": "de-la-espriella-tras-atentado-a-presidenta-de-la-sae-quien-se-mete-6e6cd",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "De La Espriella tras atentado a presidenta de la SAE: Quien se mete con un funcionario se mete conmigo",
+  "lead": "Un vehículo asignado a la presidenta de la SAE, Diana Bravo Vêcutelez, fue baleado en Bogotá. El presidente Abelardo De La Espriella ordenó investigar.",
+  "cuerpo": [
+   "Un vehículo asignado por la UNP a Diana Bravo Vêcutelez, presidenta de la SAE, fue baleado la noche del 22 de diciembre en el sector de Rosales, en Bogotá. La funcionaria no se encontraba en la camioneta y la Policía confirmó que no hubo personas heridas, mientras que los presuntos atacantes se movilizaban en motocicleta.",
+   "Tras el hecho, el presidente Abelardo De La Espriella se pronunció y advirtió que quien se mete con un funcionario de su gobierno se mete con él, ordenando desplegar capacidades de investigación e inteligencia. Por su parte, Bravo afirmó que semanas atrás otra de sus camionetas también había recibido disparos y expresó preocupación por su seguridad."
+  ],
+  "etiquetas": [
+   "diana bravo",
+   "sae",
+   "seguridad",
+   "bogotá",
+   "abelardo de la espriella"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "XQEVYP2zyhA",
+   "YxBw2TujGVQ",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "de-la-espriella-retira-a-coronel-y-suspende-contrato-de-drones-por-9c60b",
+   "de-la-espriella-promete-respaldo-total-a-fuerza-publica-y-advierte-cc618"
+  ],
+  "sensible": true,
+  "imagen": "img/18122945930088716.jpg"
  }
 }
