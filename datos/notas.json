@@ -27485,5 +27485,46 @@
   ],
   "sensible": false,
   "imagen": "img/18128415946916916.jpg"
+ },
+ "18100162700175493": {
+  "ig_id": "18100162700175493",
+  "ig_url": "https://www.instagram.com/p/DhX8TKFl0Gj/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T14:00:09+00:00",
+  "pie": "#Justicia | Aplazan de nuevo audiencia que definirá si Yahir Acuña va a prisión\n\nLa audiencia de medida de aseguramiento contra el alcalde de Sincelejo, Yahir Acuña, fue suspendida nuevamente este jueves después de más de siete horas. La Fiscalía pidió que él y otros investigados sean enviados a prisión por presuntas irregularidades en contratos relacionados con recursos de la sobretasa bomberil.\n\nLa diligencia continuará el miércoles 30 de diciembre a las 8:30 a. m., cuando está previsto que intervengan las defensas. Acuña y los demás procesados son investigados por presuntos delitos relacionados con contratación sin requisitos legales, peculado por apropiación y fraude procesal; la solicitud de la Fiscalía aún debe ser resuelta por una jueza.\n\n#VélezPorLaMañana – Los hechos primero\n\n#YahirAcuña #Sincelejo #Fiscalía #ContrataciónPública",
+  "huella": "d4a1a6115117",
+  "creada": "2026-12-25T14:25:14.540826+00:00",
+  "estado": "publicada",
+  "slug": "aplazan-nuevamente-audiencia-de-medida-de-aseguramiento-contra-yahir-5e58e",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Aplazan nuevamente audiencia de medida de aseguramiento contra Yahir Acuña",
+  "lead": "La diligencia judicial contra el alcalde de Sincelejo, Yahir Acuña, fue suspendida este jueves tras más de siete horas de desarrollo y continuará la próxima semana.",
+  "cuerpo": [
+   "La audiencia de medida de aseguramiento que define si el alcalde de Sincelejo, Yahir Acuña, va a prisión fue suspendida nuevamente este jueves tras prolongarse por más de siete horas.",
+   "Durante la diligencia, la Fiscalía General de la Nación solicitó que el mandatario y otros investigados sean enviados a prisión por presuntas irregularidades en contratos vinculados con recursos de la sobretasa bomberil.",
+   "La instalación de la defensa y la continuidad del proceso quedaron programadas para el miércoles 30 de diciembre a las 8:30 a. m. Los implicados son investigados por presuntos delitos de contratación sin requisitos legales, peculado por apropiación y fraude procesal, y la solicitud del ente acusador debe ser resuelta por una jueza."
+  ],
+  "etiquetas": [
+   "yahir acuña",
+   "sincelejo",
+   "fiscalía",
+   "justicia"
+  ],
+  "video_id": "0webY7drQp4",
+  "video_seg": 3342,
+  "video_cap": "Johana Fuentes: audiencia de Yahir Acuña",
+  "video_titulo": "EMPEORAN LAS COSAS PARA GUSTAVO PETRO, ¿Qué dijo EVA Ferrer a EEUU? | Vélez por la mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "suspenden-por-siete-horas-audiencia-contra-yahir-acuna-sigue-el-30-de-ebdef"
+  ],
+  "sensible": true,
+  "imagen": "img/18100162700175493.jpg"
  }
 }
