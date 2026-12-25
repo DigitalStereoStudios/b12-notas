@@ -27526,5 +27526,47 @@
   ],
   "sensible": true,
   "imagen": "img/18100162700175493.jpg"
+ },
+ "17930885655205032": {
+  "ig_id": "17930885655205032",
+  "ig_url": "https://www.instagram.com/p/DhYDMxohJJh/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T15:00:27+00:00",
+  "pie": "#Mundo | Díaz-Canel advierte a Trump: “Si alguien se equivoca con Cuba, va a entrar en un verdadero infierno”\n\nEl presidente cubano, Miguel Díaz-Canel, afirmó que la isla mantiene activos sus dispositivos de defensa y aseguró que alcanzó altos niveles de preparación durante 2026. Su declaración se conoció después de que Donald Trump dijera a NBC News que en las próximas semanas decidirá si considera necesaria una acción militar contra Cuba.\n\nTrump no anunció una decisión ni confirmó una operación. Díaz-Canel, por su parte, sostuvo que la preparación defensiva de Cuba seguirá activa durante las festividades de fin de año y advirtió sobre las consecuencias de una eventual agresión.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #EstadosUnidos #DonaldTrump #MiguelDíazCanel",
+  "huella": "f8ac78f9fe8d",
+  "creada": "2026-12-25T15:22:56.916794+00:00",
+  "estado": "publicada",
+  "slug": "diaz-canel-advierte-a-trump-que-cuba-respondera-ante-una-agresion-3f812",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Díaz-Canel advierte a Trump que Cuba responderá ante una agresión",
+  "lead": "El presidente cubano, Miguel Díaz-Canel, advirtió que la isla mantiene activos sus dispositivos de defensa y que cualquier agresión tendría una respuesta, tras declaraciones de Donald Trump.",
+  "cuerpo": [
+   "El presidente cubano, Miguel Díaz-Canel, afirmó que la isla mantiene activos sus dispositivos de defensa y aseguró que alcanzó altos niveles de preparación durante 2026. Sus declaraciones se conocieron después de que Donald Trump dijera a NBC News que en las próximas semanas decidirá si considera necesaria una acción militar contra Cuba.",
+   "Trump no anunció una decisión ni confirmó una operación. Por su parte, Díaz-Canel sostuvo que la preparación defensiva de Cuba seguirá activa durante las festividades de fin de año y advirtió sobre las consecuencias de una eventual agresión."
+  ],
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "donald trump",
+   "miguel díaz-canel"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "trump-advierte-a-iran-y-cuba-y-destaca-petroleo-de-venezuela-7fd20",
+   "trump-fija-plazo-de-dos-semanas-para-decidir-accion-contra-cuba-25110",
+   "rusia-advierte-a-estados-unidos-por-cuba-en-medio-de-tension-en-4ff0b"
+  ],
+  "sensible": false,
+  "imagen": "img/17930885655205032.jpg"
  }
 }
