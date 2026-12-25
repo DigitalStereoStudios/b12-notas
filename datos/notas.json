@@ -27229,5 +27229,44 @@
   "creada": "2026-12-25T03:59:59.040969+00:00",
   "estado": "omitida",
   "motivo": "La publicación corresponde a un mensaje institucional o saludo navideño del programa dirigido a sus oyentes y no contiene una noticia informativa."
+ },
+ "18112324097632883": {
+  "ig_id": "18112324097632883",
+  "ig_url": "https://www.instagram.com/p/DhXg0_PhYLI/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T10:00:07+00:00",
+  "pie": "#Nación | Mujer lanzó su celular durante un forcejeo con un ladrón en Bogotá\n\nUna cámara de seguridad registró el intento de hurto en un establecimiento del barrio Villa Mayor, en la localidad de Antonio Nariño. El hombre se abalanzó sobre una mujer que esperaba sus productos y trató de quitarle el celular.\n\nLa mujer forcejeó con el presunto ladrón y lanzó el teléfono; luego cayó al suelo. El hombre huyó en una motocicleta con un cómplice que lo esperaba. Según la información disponible, no se conoce si la víctima resultó herida ni si los sospechosos habían actuado antes en el sector.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Bogotá #Inseguridad #Hurto #AntonioNariño",
+  "huella": "9f446d82b5a4",
+  "creada": "2026-12-25T10:25:12.673050+00:00",
+  "estado": "publicada",
+  "slug": "mujer-lanzo-su-celular-durante-forcejeo-con-ladron-en-bogota-78ff1",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Mujer lanzó su celular durante forcejeo con ladrón en Bogotá",
+  "lead": "Una cámara de seguridad captó el intento de hurto a una mujer en el barrio Villa Mayor, en la localidad de Antonio Nariño, donde la víctima forcejeó con el asaltante y lanzó su teléfono antes de caer al suelo.",
+  "cuerpo": [
+   "El hecho ocurrió en un establecimiento comercial ubicado en el barrio Villa Mayor, perteneciente a la localidad de Antonio Nariño en Bogotá. En las imágenes registradas por una cámara de seguridad se observa cuando un hombre se abalanza sobre una mujer que esperaba sus productos para intentar quitarle el teléfono celular.",
+   "Durante el forcejeo, la mujer lanzó el dispositivo y posteriormente cayó al suelo. Tras la acción, el presunto ladrón huyó del lugar a bordo de una motocicleta en compañía de un cómplice que lo esperaba. Según la información disponible, hasta el momento se desconoce si la víctima sufrió lesiones o si los sospechosos habían cometido delitos similares previamente en el sector."
+  ],
+  "etiquetas": [
+   "bogotá",
+   "inseguridad",
+   "hurto",
+   "antonio nariño"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "HCpDbHE8U4I",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18112324097632883.jpg"
  }
 }
