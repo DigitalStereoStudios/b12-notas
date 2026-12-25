@@ -27568,5 +27568,43 @@
   ],
   "sensible": false,
   "imagen": "img/17930885655205032.jpg"
+ },
+ "18255739078313050": {
+  "ig_id": "18255739078313050",
+  "ig_url": "https://www.instagram.com/p/DhYJhkUB1Ll/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T15:55:43+00:00",
+  "pie": "#Mundo | Poder, catástrofes e inteligencia artificial marcaron un año que puso a prueba al planeta\n\nUn especial de SEMANA repasa 2026 a través de tres grandes temas: las disputas por el poder, las catástrofes y el avance de sistemas de inteligencia artificial cada vez más autónomos.\n\nEl balance aborda cómo estos fenómenos pusieron a prueba a gobiernos y sociedades y reavivaron preguntas sobre el control y los riesgos de la IA.\n\n#VélezPorLaMañana – Los hechos primero\n\n#2026 #Geopolítica #InteligenciaArtificial #Catástrofes",
+  "huella": "e74c1d789b3e",
+  "creada": "2026-12-25T16:19:52.789595+00:00",
+  "estado": "publicada",
+  "slug": "poder-global-catastrofes-e-inteligencia-artificial-marcaron-el-2026-03486",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Poder global, catástrofes e inteligencia artificial marcaron el 2026",
+  "lead": "Un especial de Semana repasa los acontecimientos de 2026 a través de tres ejes que pusieron a prueba a los gobiernos y a las sociedades del planeta.",
+  "cuerpo": [
+   "Las disputas por el poder, las catástrofes naturales y el avance de sistemas de inteligencia artificial cada vez más autónomos marcaron el balance del año 2026, según un especial publicado por Semana.",
+   "El informe señala que estos fenómenos pusieron a prueba a los gobiernos y a las sociedades, además de reavivar las discusiones en torno al control y los riesgos asociados al desarrollo de la inteligencia artificial."
+  ],
+  "etiquetas": [
+   "mundo",
+   "inteligencia artificial",
+   "geopolítica",
+   "catástrofes"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18255739078313050.jpg"
  }
 }
