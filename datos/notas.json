@@ -28008,5 +28008,82 @@
   ],
   "sensible": true,
   "imagen": "img/18461701663133040.jpg"
+ },
+ "18023627942994617": {
+  "ig_id": "18023627942994617",
+  "ig_url": "https://www.instagram.com/p/DhY2p_Phx3S/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T22:30:05+00:00",
+  "pie": "#Economía | Hackean a Banco Caja Social y Colmena Seguros; activan protocolos\n\nSegún informó la revista Semana, la Fundación Grupo Social reportó un incidente de ciberseguridad detectado el martes 22 de diciembre que incluyó acceso no autorizado a bases de información —con algunos datos de clientes— en Banco Caja Social y Colmena Seguros, tras lo cual activó sus protocolos con especialistas y notificó a las autoridades. En su comunicado del jueves 24 de diciembre, la organización señaló: “Los productos de los clientes del Banco Caja Social y de Colmena Seguros están protegidos y pueden ser utilizados con normalidad, sin ninguna restricción”.\n\nDe acuerdo con el reporte periodístico, la entidad aseguró que el ataque no comprometió la operación de ambas compañías, la integridad de claves o credenciales ni el funcionamiento de sus canales presenciales y digitales, mientras adelanta comunicaciones directas con los usuarios. El episodio se suma a las alertas de seguridad digital en el país en medio de las fiestas de fin de año.\n\n#VélezPorLaMañana – Los hechos primero\n\n#BancoCajaSocial #ColmenaSeguros #Ciberseguridad #EconomíaColombiana",
+  "huella": "d5e442a888cb",
+  "creada": "2026-12-25T23:12:32.860546+00:00",
+  "estado": "publicada",
+  "slug": "hackeo-en-banco-caja-social-y-colmena-seguros-claves-no-afectadas-b94ff",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Hackeo en Banco Caja Social y Colmena Seguros; claves no afectadas",
+  "lead": "La Fundación Grupo Social reportó un incidente de ciberseguridad en el Banco Caja Social y Colmena Seguros con acceso no autorizado a bases de información.",
+  "cuerpo": [
+   "La Fundación Grupo Social informó sobre un incidente de ciberseguridad detectado el martes 22 de diciembre, el cual incluyó un acceso no autorizado a bases de información con algunos datos de clientes en el Banco Caja Social y Colmena Seguros.",
+   "Tras conocerse el hecho, la organización activó sus protocolos con especialistas y notificó a las autoridades competentes. Según indicó en un comunicado emitido el jueves 24 de diciembre, los productos de los usuarios en ambas entidades se encuentran protegidos y pueden utilizarse con normalidad.",
+   "De acuerdo con el reporte periodístico, la entidad aseguró que el ataque no comprometió la operación de las compañías, la integridad de las claves o credenciales, ni el funcionamiento de sus canales presenciales y digitales, mientras se adelantan comunicaciones directas con los afectados."
+  ],
+  "etiquetas": [
+   "banco caja social",
+   "colmena seguros",
+   "ciberseguridad",
+   "economía colombiana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18023627942994617.jpg"
+ },
+ "18352435294287015": {
+  "ig_id": "18352435294287015",
+  "ig_url": "https://www.instagram.com/p/DhY6GrYN0MZ/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-25T23:00:13+00:00",
+  "pie": "#Seguridad | Gobierno ofrece hasta $4.000 millones por cúpula del ELN\n\nSegún informó la revista Semana, el presidente Abelardo De La Espriella ha divulgado en diciembre carteles de búsqueda con recompensas de hasta $4.000 millones contra cuatro cabecillas del ELN —entre ellos tres integrantes del Comando Central (COCE): Nicolás Rodríguez Bautista, alias Gabino; Gustavo Aníbal Giraldo Quinchía, alias Pablito, e Israel Ramírez Pineda, alias Pablo Beltrán—, marcando un giro de mano dura frente a la permisividad de administraciones anteriores hacia los negociadores guerrilleros. Los anuncios se escalonaron entre el 17 y el 24 de diciembre y se sumaron al cartel emitido el 13 de diciembre contra Robinson Navarro Flórez, alias Alfred, cabecilla del Frente de Guerra Nororiental.\n\nDe acuerdo con el reporte periodístico, Gabino —con circular de Interpol desde 2018 y señalado en Cuba— dirigió la guerrilla hasta 2021, Pablito acumula antecedentes en el oriente del país y más de 200 ataques al oleoducto Caño Limón-Coveñas, y Beltrán encabezó las mesas de negociación con los gobiernos de Juan Manuel Santos y Gustavo Petro. La ofensiva integra una lista mayor de objetivos de alto valor que abarca al Clan del Golfo, las disidencias de las Farc, la Segunda Marquetalia y las Autodefensas Conquistadoras de la Sierra Nevada.\n\n#VélezPorLaMañana – Los hechos primero\n\n#ELN #AbelardoDeLaEspriella #SeguridadNacional #Colombia",
+  "huella": "226bf1b90b6b",
+  "creada": "2026-12-25T23:12:49.920802+00:00",
+  "estado": "publicada",
+  "slug": "gobierno-ofrece-recompensa-de-hasta-4-000-millones-por-cupula-del-eln-42c0f",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Gobierno ofrece recompensa de hasta $4.000 millones por cúpula del ELN",
+  "lead": "El Gobierno divulgó carteles de búsqueda con recompensas de hasta $4.000 millones por cuatro cabecillas del ELN, en una medida de mano dura.",
+  "cuerpo": [
+   "El presidente Abelardo De La Espriella ha divulgado en diciembre carteles de búsqueda con recompensas de hasta $4.000 millones contra cuatro cabecillas del ELN. Entre los señalados se encuentran tres integrantes del Comando Central (COCE): Nicolás Rodríguez Bautista, alias Gabino; Gustavo Aníbal Giraldo Quinchía, alias Pablito, e Israel Ramírez Pineda, alias Pablo Beltrán. Los anuncios se escalonaron entre el 17 y el 24 de diciembre y se sumaron al cartel emitido el 13 de diciembre contra Robinson Navarro Flórez, alias Alfred, cabecilla del Frente de Guerra Nororiental.",
+   "De acuerdo con el reporte periodístico, Gabino cuenta con circular de Interpol desde 2018 y dirigió la guerrilla hasta 2021. Pablito acumula antecedentes en el oriente del país y más de 200 ataques al oleoducto Caño Limón-Coveñas, mientras que Beltrán encabezó las mesas de negociación con las administraciones anteriores. La ofensiva integra una lista mayor de objetivos de alto valor que incluye al Clan del Golfo, las disidencias de las Farc, la Segunda Marquetalia y las Autodefensas Conquistadoras de la Sierra Nevada."
+  ],
+  "etiquetas": [
+   "eln",
+   "abelardo de la espriella",
+   "seguridad nacional",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18352435294287015.jpg"
  }
 }
