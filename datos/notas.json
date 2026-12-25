@@ -27174,5 +27174,50 @@
   ],
   "sensible": false,
   "imagen": "img/17994536151087963.jpg"
+ },
+ "17929058976450574": {
+  "ig_id": "17929058976450574",
+  "ig_url": "https://www.instagram.com/reel/DhWyYpUDnGH/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-25T03:14:45+00:00",
+  "pie": "¡Misión especial\nde Navidad en marcha!\n\nRecibimos una solicitud directamente desde el Polo Norte:\nPapá Noel decidió darles un merecido descanso a sus renos y confió su misión de Navidad a las tripulaciones de nuestra División de Aviación Asalto Aéreo, reconocidas por su experiencia y profesionalismo.\n\n#AEstaHora, Papá Noel se encuentra en el Fuerte Militar de Tolemaida, realizando la primera entrega de regalos con el apoyo de nuestros soldados.\n\nLos helicópteros están listos, las tripulaciones preparadas y la ilusión de miles de niños es nuestra prioridad.",
+  "huella": "3730823e58f3",
+  "creada": "2026-12-25T03:59:48.703178+00:00",
+  "estado": "publicada",
+  "slug": "papa-noel-realiza-entrega-de-regalos-desde-el-fuerte-militar-de-e1f33",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Papá Noel realiza entrega de regalos desde el Fuerte Militar de Tolemaida",
+  "lead": "La División de Aviación Asalto Aéreo asumió la misión navideña para realizar la primera entrega de regalos con el apoyo de los soldados en el Fuerte Militar de Tolemaida.",
+  "cuerpo": [
+   "Papá Noel decidió delegar temporalmente su misión de Navidad en las tripulaciones de la División de Aviación Asalto Aéreo, de acuerdo con la información divulgada por el programa.",
+   "En las instalaciones del Fuerte Militar de Tolemaida se lleva a cabo la primera entrega de regalos con el acompañamiento de los soldados y las tripulaciones dispuestas para la jornada."
+  ],
+  "etiquetas": [
+   "fuerte militar de tolemaida",
+   "ejército nacional",
+   "navidad",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/17929058976450574.jpg"
+ },
+ "18113012246251020": {
+  "ig_id": "18113012246251020",
+  "ig_url": "https://www.instagram.com/reel/DhW0JIcCYad/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-25T03:30:11+00:00",
+  "pie": "De nuestra familia a cada uno de los hogares colombianos, les enviamos un abrazo lleno de amor, fe y esperanza.\n\nEsta noche, nuestras oraciones están especialmente dedicadas a nuestros héroes, soldados y policías que protegen la patria lejos de sus familias, y a nuestros compatriotas que permanecen secuestrados, con la esperanza de que pronto puedan regresar a los brazos de quienes tanto los aman.\n\nQue el nacimiento del Niño Dios ilumine nuestros hogares, fortalezca nuestra fe y nos permita valorar la bendición de estar juntos. Que nunca nos falten motivos para sonreír, sueños por cumplir y esperanza en el\nmañana.",
+  "huella": "d1cb46d3f875",
+  "creada": "2026-12-25T03:59:59.040969+00:00",
+  "estado": "omitida",
+  "motivo": "La publicación corresponde a un mensaje institucional o saludo navideño del programa dirigido a sus oyentes y no contiene una noticia informativa."
  }
 }
