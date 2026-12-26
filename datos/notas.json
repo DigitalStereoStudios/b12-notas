@@ -28530,5 +28530,81 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17943398454127879.jpg"
+ },
+ "18169073371493136": {
+  "ig_id": "18169073371493136",
+  "ig_url": "https://www.instagram.com/p/Dhan9sCBL-P/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T15:00:11+00:00",
+  "pie": "#Nación | Pólvora deja 687 lesionados en Colombia durante la temporada decembrina, reporta el INS\n\nEl Instituto Nacional de Salud informó que, con corte a las 2:00 p. m. del 25 de diciembre, se habían notificado 687 personas lesionadas por pólvora en la temporada 2026-2027: 213 menores de edad y 474 adultos. El total representa una disminución del 8,9 % frente al mismo periodo del año anterior.\n\nEl reporte advierte sobre lesiones asociadas al consumo de alcohol: 169 adultos afectados estaban bajo sus efectos y, entre los menores lesionados, 18 estaban acompañados por un adulto que también había consumido bebidas alcohólicas. Los hombres representan el 76 % de los casos registrados.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Pólvora #INS #SaludPública #Colombia",
+  "huella": "e370c372b3b9",
+  "creada": "2026-12-26T15:38:21.403414+00:00",
+  "estado": "publicada",
+  "slug": "ins-reporta-687-lesionados-por-polvora-en-colombia-03dfe",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "INS reporta 687 lesionados por pólvora en Colombia",
+  "lead": "El Instituto Nacional de Salud reportó que con corte al 25 de diciembre se registraron 687 personas lesionadas por pólvora en el país, lo que representa una disminución del 8,9 % frente al año anterior.",
+  "cuerpo": [
+   "El Instituto Nacional de Salud (INS) informó que, con corte a las 2:00 p. m. del 25 de diciembre, se notificaron 687 personas lesionadas por pólvora durante la temporada 2026-2027. La cifra incluye a 213 menores de edad y 474 adultos, lo que representa una disminución del 8,9 % frente al mismo periodo del año anterior.",
+   "El reporte señaló que 169 adultos afectados estaban bajo los efectos del alcohol y que 18 menores lesionados se encontraban acompañados por un adulto que también había consumido bebidas alcohólicas. Asimismo, los hombres concentran el 76 % de los casos registrados en el país."
+  ],
+  "etiquetas": [
+   "pólvora",
+   "ins",
+   "salud pública",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18169073371493136.jpg"
+ },
+ "18066295331545081": {
+  "ig_id": "18066295331545081",
+  "ig_url": "https://www.instagram.com/reel/DhartgFgnc4/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-26T15:33:51+00:00",
+  "pie": "Miller Soto, vocero del Gobierno de Abelardo De La Espriella, respondió a denuncias sobre supuesto espionaje con Pegasus: \"Estamos frente a una acusación tan grave como irresponsable\".",
+  "huella": "6cedc0483d36",
+  "creada": "2026-12-26T15:38:31.402852+00:00",
+  "estado": "publicada",
+  "slug": "gobierno-rechaza-denuncias-sobre-supuesto-espionaje-con-pegasus-f62fb",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Gobierno rechaza denuncias sobre supuesto espionaje con Pegasus",
+  "lead": "Miller Soto, vocero del Gobierno de Abelardo De La Espriella, calificó las denuncias sobre un supuesto espionaje con el software Pegasus como una acusación grave e irresponsable.",
+  "cuerpo": [
+   "Miller Soto, vocero del Gobierno de Abelardo De La Espriella, se pronunció ante las denuncias relacionadas con un supuesto espionaje a través del software Pegasus.",
+   "\"Estamos frente a una acusación tan grave como irresponsable\", señaló Soto al responder a dichos señalamientos en el marco de la actual coyuntura institucional."
+  ],
+  "etiquetas": [
+   "pegasus",
+   "gobierno",
+   "abelardo de la espriella",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "velez-defiende-a-de-la-espriella-y-destaca-su-labor-constante-en-el-4c59c"
+  ],
+  "sensible": true,
+  "imagen": "img/18066295331545081.jpg"
  }
 }
