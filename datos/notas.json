@@ -29069,5 +29069,46 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18155175784603787.jpg"
+ },
+ "18115134074260467": {
+  "ig_id": "18115134074260467",
+  "ig_url": "https://www.instagram.com/p/DhbRJthph1R/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T21:00:06+00:00",
+  "pie": "#Mundo | Buque estadounidense fue visto frente a Cuba en medio de la tensión con Washington\n\nReuters verificó imágenes del buque de la Armada de Estados Unidos Hershel “Woody” Williams a unos 12 kilómetros de la playa Covarrubias, en Cuba. El video fue grabado el 24 de diciembre. En ese contexto, el congresista republicano Carlos A. Giménez escribió: “¡Que suceda lo que tenga que suceder y que viva Cuba libre!”.\n\nEl presidente Donald Trump dijo a NBC News que decidirá en las próximas dos semanas si considera necesaria una acción militar contra Cuba. No anunció que hubiera ordenado una operación; el presidente cubano, Miguel Díaz-Canel, ha advertido sobre la respuesta de la isla ante una eventual agresión.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #EstadosUnidos #DonaldTrump #TensiónInternacional",
+  "huella": "a6b98b499f94",
+  "creada": "2026-12-26T21:37:48.951215+00:00",
+  "estado": "publicada",
+  "slug": "buque-de-ee-uu-fue-visto-frente-a-cuba-en-medio-de-tension-con-6d401",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Buque de EE. UU. fue visto frente a Cuba en medio de tensión con Washington",
+  "lead": "Imágenes verificadas por Reuters muestran al buque de la Armada estadounidense Hershel Wood Williams a unos 12 kilómetros de la playa Covarrubias, en Cuba, en medio de declaraciones de Donald Trump y advertencias desde la isla.",
+  "cuerpo": [
+   "Reuters verificó imágenes del buque de la Armada de Estados Unidos Hershel “Woody” Williams a unos 12 kilómetros de la playa Covarrubias, en Cuba. El registro audiovisual fue grabado el pasado 24 de diciembre.",
+   "En este contexto, el congresista republicano Carlos A. Giménez se pronunció a través de un mensaje en el que señaló: “¡Que suceda lo que tenga que suceder y que viva Cuba libre!”.",
+   "Por su parte, el presidente estadounidense Donald Trump indicó a NBC News que tomará una decisión en las próximas dos semanas sobre si considera necesaria una acción militar contra Cuba, aunque no anunció que se haya ordenado una operación. En respuesta, el mandatario cubano, Miguel Díaz-Canel, advirtió sobre la postura defensiva de la isla ante una eventual agresión."
+  ],
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "donald trump",
+   "tensión internacional"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "flightradar24-registra-aviones-cisterna-rumbo-a-florida-cc3c8",
+   "diaz-canel-advierte-a-trump-que-cuba-respondera-ante-una-agresion-3f812"
+  ],
+  "sensible": false,
+  "imagen": "img/18115134074260467.jpg"
  }
 }
