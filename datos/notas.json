@@ -28414,5 +28414,44 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18145593739723436.jpg"
+ },
+ "18659286241039716": {
+  "ig_id": "18659286241039716",
+  "ig_url": "https://www.instagram.com/p/DhaTX4dhVfo/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T12:00:16+00:00",
+  "pie": "#Nación | Investigan muerte de soldado en batallón de Leticia; otro uniformado estaría involucrado\n\nJulián David Medina Cifuentes murió tras recibir un disparo dentro del Batallón de Instrucción, Entrenamiento y Reentrenamiento N.° 26, en Leticia, Amazonas. Según informó la Sexta División del Ejército, el hecho ocurrió hacia el mediodía del jueves 24 de diciembre.\n\nLa información preliminar de la institución indica que otro uniformado estaría involucrado y habría accionado un arma de dotación. Las circunstancias del disparo y las posibles responsabilidades siguen bajo investigación; el Ejército expresó sus condolencias a los familiares y compañeros del soldado.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Leticia #Amazonas #EjércitoNacional #Investigación",
+  "huella": "e7ac3692cea0",
+  "creada": "2026-12-26T12:50:57.041018+00:00",
+  "estado": "publicada",
+  "slug": "investigan-muerte-de-soldado-en-batallon-de-leticia-40344",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Investigan muerte de soldado en batallón de Leticia",
+  "lead": "Un soldado murió tras recibir un disparo dentro de un batallón en Leticia y las autoridades investigan la presunta implicación de otro uniformado.",
+  "cuerpo": [
+   "Julián David Medina Cifuentes murió tras recibir un disparo dentro del Batallón de Instrucción, Entrenamiento y Reentrenamiento N.° 26, ubicado en Leticia, Amazonas. De acuerdo con la información entregada por la Sexta División del Ejército, el hecho se registró hacia el mediodía del jueves 24 de diciembre.",
+   "Datos preliminares de la institución señalan que otro uniformado estaría involucrado en los hechos y habría accionado un arma de dotación. Las circunstancias y responsabilidades continúan bajo indagación, mientras el Ejército expresó sus condolencias a los allegados y compañeros del militar."
+  ],
+  "etiquetas": [
+   "ejército nacional",
+   "leticia",
+   "amazonas",
+   "seguridad",
+   "investigación"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18659286241039716.jpg"
  }
 }
