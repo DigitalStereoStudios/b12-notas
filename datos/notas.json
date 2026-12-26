@@ -28453,5 +28453,45 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18659286241039716.jpg"
+ },
+ "18138704506682031": {
+  "ig_id": "18138704506682031",
+  "ig_url": "https://www.instagram.com/p/DhaaOBdRTm8/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T13:00:05+00:00",
+  "pie": "#Política | Ley 2645 otorga autonomía presupuestal al CNE antes de las elecciones de 2027\n\nEl Gobierno sancionó el 24 de diciembre la Ley 2645 de 2026, que crea una sección presupuestal independiente para el Consejo Nacional Electoral dentro del Presupuesto General de la Nación. Con el cambio, el CNE podrá contratar, comprometer recursos y ordenar gastos con cargo a las partidas que le sean asignadas.\n\nLa norma también establece mecanismos de identificación de recursos, transparencia y rendición de cuentas. La autonomía cobra relevancia de cara a las elecciones territoriales de 2027, cuando el CNE tendrá funciones de inspección, vigilancia y control electoral, incluida la financiación de campañas.\n\n#VélezPorLaMañana – Los hechos primero\n\n#CNE #Elecciones2027 #Política #Colombia",
+  "huella": "d627f6e901d6",
+  "creada": "2026-12-26T13:47:15.776735+00:00",
+  "estado": "publicada",
+  "slug": "ley-2645-otorga-autonomia-presupuestal-al-cne-para-elecciones-de-2027-de2c1",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ley 2645 otorga autonomía presupuestal al CNE para elecciones de 2027",
+  "lead": "El Gobierno sancionó la Ley 2645, que crea una sección presupuestal independiente para el Consejo Nacional Electoral dentro del Presupuesto General de la Nación.",
+  "cuerpo": [
+   "El Gobierno sancionó el 24 de diciembre la Ley 2645 de 2026, mediante la cual se crea una sección presupuestal independiente para el Consejo Nacional Electoral (CNE) dentro del Presupuesto General de la Nación. Con esta modificación, el CNE tendrá la facultad de contratar, comprometer recursos y ordenar gastos utilizando las partidas asignadas.",
+   "La normativa también contempla mecanismos destinados a la identificación de recursos, la transparencia y la rendición de cuentas. Esta autonomía adquiere relevancia de cara a las elecciones territoriales de 2027, periodo en el cual el CNE ejercerá funciones de inspección, vigilancia y control electoral, lo que incluye la supervisión de la financiación de campañas."
+  ],
+  "etiquetas": [
+   "cne",
+   "elecciones 2027",
+   "política",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "0webY7drQp4",
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "elecciones-regionales-de-2027-mediran-la-fuerza-politica-en-colombia-76c7e"
+  ],
+  "sensible": false,
+  "imagen": "img/18138704506682031.jpg"
  }
 }
