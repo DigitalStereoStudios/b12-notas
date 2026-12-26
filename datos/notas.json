@@ -28956,5 +28956,81 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18004207139824058.jpg"
+ },
+ "18146383714616837": {
+  "ig_id": "18146383714616837",
+  "ig_url": "https://www.instagram.com/p/DhbG2fBpU28/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T19:30:06+00:00",
+  "pie": "#Deportes | Santiago Arias podría volver al FPC: Santa Fe, Medellín y Deportivo Cali lo siguen\n\nMedios argentinos reportan que Santiago Arias podría salir de Independiente de Avellaneda y regresar al fútbol colombiano en 2027. Independiente Santa Fe, Deportivo Cali e Independiente Medellín estarían interesados en el lateral de la Selección Colombia.\n\nSegún esos reportes, Santa Fe y Medellín serían los clubes que más han avanzado, aunque no hay una incorporación confirmada. La decisión también dependería de Arias y su familia, y la viabilidad de su regreso se conocería en las próximas semanas.\n\n#VélezPorLaMañana – Los hechos primero\n\n#SantiagoArias #SantaFe #DeportivoCali #IndependienteMedellín",
+  "huella": "2e5ee92dfdc6",
+  "creada": "2026-12-26T20:06:26.999922+00:00",
+  "estado": "publicada",
+  "slug": "santa-fe-medellin-y-deportivo-cali-siguen-a-santiago-arias-ante-su-df3d5",
+  "tipo": "noticia",
+  "seccion": "deportes",
+  "titular": "Santa Fe, Medellín y Deportivo Cali siguen a Santiago Arias ante su posible regreso al FPC",
+  "lead": "Medios argentinos reportan que el lateral de la Selección Colombia, Santiago Arias, podría salir de Independiente de Avellaneda y regresar al fútbol colombiano en 2027.",
+  "cuerpo": [
+   "Independiente Santa Fe, el Deportivo Cali y el Independiente Medellín estarían interesados en contar con los servicios del lateral de la Selección Colombia, según reportes de medios argentinos que señalan una posible salida del jugador de Independiente de Avellaneda para regresar al fútbol profesional colombiano en 2027.",
+   "De acuerdo con la información disponible, Independiente Santa Fe y el Independiente Medellín son los clubes que han presentado mayor avance en el seguimiento, aunque por el momento no existe una incorporación confirmada. La viabilidad del regreso y la decisión final también dependerán del jugador y su familia, con definiciones previstas para las próximas semanas."
+  ],
+  "etiquetas": [
+   "santiago arias",
+   "santa fe",
+   "deportivo cali",
+   "independiente medellín",
+   "fpc"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18146383714616837.jpg"
+ },
+ "17945442714407744": {
+  "ig_id": "17945442714407744",
+  "ig_url": "https://www.instagram.com/p/DhbKSbWsZGq/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-26T20:00:07+00:00",
+  "pie": "#Política | Miller Soto responde a Petro por la alerta de oleaje en Tumaco\n\nGustavo Petro pidió al director de la UNGRD, David Tamayo, actuar ante el fuerte oleaje en Tumaco. El vocero del Gobierno, Miller Soto, respondió que la Dimar había emitido alertas desde el 21 de diciembre y que las autoridades territoriales coordinaban medidas preventivas.\n\nSoto también cuestionó por qué Petro no tomó una decisión similar durante su mandato y le recordó el nombramiento de Olmedo López al frente de la UNGRD. La Dimar había advertido sobre un aumento del nivel del mar en el Pacífico entre el 21 y el 29 de diciembre, con mayor incidencia prevista para el 26.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Tumaco #UNGRD #Dimar #GustavoPetro",
+  "huella": "de079e8f1c51",
+  "creada": "2026-12-26T20:06:37.210918+00:00",
+  "estado": "publicada",
+  "slug": "miller-soto-respondio-a-petro-tras-alerta-de-oleaje-en-tumaco-df5f6",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Miller Soto respondió a Petro tras alerta de oleaje en Tumaco",
+  "lead": "El vocero del Gobierno, Miller Soto, respondió a la solicitud del presidente Gustavo Petro de actuar ante el fuerte oleaje en Tumaco, señalando que la Dimar ya había emitido alertas y cuestionó las decisiones del mandatario.",
+  "cuerpo": [
+   "El presidente Gustavo Petro pidió al director de la UNGRD, David Tamayo, actuar ante el fuerte oleaje registrado en Tumaco. En respuesta, el vocero del Gobierno, Miller Soto, señaló que la Dirección General Marítima (Dimar) había emitido alertas desde el pasado 21 de diciembre y que las autoridades territoriales ya se encontraban coordinando las medidas preventivas necesarias.",
+   "Soto también cuestionó por qué Petro no adoptó una decisión similar durante su mandato y le recordó el nombramiento de Olmedo López al frente de la Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD). Por su parte, la Dimar había advertido sobre un incremento en el nivel del mar en el Pacífico entre el 21 y el 29 de diciembre, con mayor incidencia prevista para el 26 de diciembre."
+  ],
+  "etiquetas": [
+   "miller soto",
+   "gustavo petro",
+   "tumaco",
+   "ungrd",
+   "dimar"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/17945442714407744.jpg"
  }
 }
