@@ -28333,6 +28333,7 @@
   "videos_vistos": [
    "0webY7drQp4",
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28371,6 +28372,7 @@
   "videos_vistos": [
    "0webY7drQp4",
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28409,6 +28411,7 @@
   "videos_vistos": [
    "0webY7drQp4",
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28448,6 +28451,7 @@
   "videos_vistos": [
    "0webY7drQp4",
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28486,6 +28490,7 @@
   "videos_vistos": [
    "0webY7drQp4",
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [
@@ -28525,6 +28530,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28562,6 +28568,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28599,6 +28606,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [
@@ -28638,6 +28646,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [
@@ -28678,6 +28687,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [],
@@ -28715,6 +28725,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [
@@ -28754,6 +28765,7 @@
   "video_regla": 5,
   "videos_vistos": [
    "XQEVYP2zyhA",
+   "_t7dOcNRlnw",
    "rpYUyCz_1Hs"
   ],
   "relacionadas": [
@@ -29357,5 +29369,44 @@
   ],
   "sensible": false,
   "imagen": "img/17973401961219843.jpg"
+ },
+ "18355711480250362": {
+  "ig_id": "18355711480250362",
+  "ig_url": "https://www.instagram.com/p/DhdF4v2R7Xo/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T14:00:08+00:00",
+  "pie": "#Política | Colombia expresa condolencias a Ecuador tras lluvias que dejan al menos 17 muertos\n\nLa Cancillería colombiana manifestó su solidaridad con Ecuador por las inundaciones y deslizamientos asociados a las fuertes lluvias. El Gobierno ecuatoriano reportó al menos 17 personas fallecidas; las provincias de Esmeraldas y Manabí figuran entre las zonas afectadas.\n\nColombia extendió sus condolencias a las familias de las víctimas y expresó su deseo de que las labores de búsqueda permitan encontrar a las personas desaparecidas. En Esmeraldas, Petroecuador suspendió temporalmente las operaciones de su refinería para proteger la infraestructura.\n\n#VélezPorLaMañana – Los hechos primero",
+  "huella": "684c7bffdfa6",
+  "creada": "2026-12-27T14:39:44.047404+00:00",
+  "estado": "publicada",
+  "slug": "colombia-expresa-solidaridad-a-ecuador-por-lluvias-que-dejan-al-menos-c38cb",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Colombia expresa solidaridad a Ecuador por lluvias que dejan al menos 17 muertos",
+  "lead": "La Cancillería colombiana manifestó su solidaridad y condolencias a Ecuador tras las inundaciones y deslizamientos causados por las fuertes lluvias, que dejan al menos 17 fallecidos.",
+  "cuerpo": [
+   "La Cancillería colombiana manifestó su solidaridad con Ecuador por las inundaciones y deslizamientos asociados a las fuertes lluvias. El Gobierno ecuatoriano reportó al menos 17 personas fallecidas, situando a las provincias de Esmeraldas y Manabí entre las zonas afectadas.",
+   "Colombia extendió sus condolencias a las familias de las víctimas y expresó su deseo de que las labores de búsqueda permitan encontrar a las personas desaparecidas. En Esmeraldas, Petroecuador suspendió temporalmente las operaciones de su refinería para proteger la infraestructura."
+  ],
+  "etiquetas": [
+   "ecuador",
+   "lluvias",
+   "cancillería",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "cancilleria-expresa-solidaridad-con-peru-tras-avalanchas-6a940"
+  ],
+  "sensible": true,
+  "imagen": "img/18355711480250362.jpg"
  }
 }
