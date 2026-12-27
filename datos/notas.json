@@ -29563,5 +29563,45 @@
   ],
   "sensible": false,
   "imagen": "img/18200081593406153.jpg"
+ },
+ "18153218713576147": {
+  "ig_id": "18153218713576147",
+  "ig_url": "https://www.instagram.com/p/DhdhWhvTels/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T18:00:08+00:00",
+  "pie": "#Mundo | Díaz-Canel dice que Cuba está dispuesta a dialogar con EE. UU., pero no cederá soberanía\n\nEl presidente cubano afirmó ante el Parlamento que durante el último año hubo comunicación directa con Washington y que La Habana busca resolver diferencias mediante el diálogo. El canciller Bruno Rodríguez divulgó el pronunciamiento en X.\n\nDíaz-Canel también criticó las sanciones y advertencias de Estados Unidos. Dijo que podrían alcanzarse acuerdos de interés para ambos países, siempre que Cuba no renuncie a su soberanía, la Revolución ni el socialismo. Washington no había confirmado públicamente esos contactos, según el material compartido.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #EstadosUnidos #Diplomacia #RelacionesInternacionales",
+  "huella": "4e6fba65581a",
+  "creada": "2026-12-27T18:11:29.881383+00:00",
+  "estado": "publicada",
+  "slug": "cuba-expresa-disposicion-al-dialogo-con-estados-unidos-sin-ceder-bda62",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Cuba expresa disposición al diálogo con Estados Unidos sin ceder soberanía",
+  "lead": "El presidente cubano afirmó ante el Parlamento que existen canales de comunicación directa con Washington y que el país busca resolver diferencias mediante la vía diplomática.",
+  "cuerpo": [
+   "Durante su intervención ante el Parlamento, el mandatario cubano indicó que en el último año se mantuvo comunicación directa con Washington y señaló que La Habana tiene la voluntad de resolver las diferencias a través del diálogo. Dicho pronunciamiento fue divulgado posteriormente por el canciller Bruno Rodríguez.",
+   "El jefe de Estado cuestionó las sanciones y advertencias emitidas por Estados Unidos, aunque puntualizó que es posible alcanzar acuerdos de interés mutuo bajo la condición de no renunciar a la soberanía, la Revolución ni el socialismo. Por su parte, la administración estadounidense no ha emitido confirmación pública sobre los contactos mencionados."
+  ],
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "diplomacia",
+   "relaciones internacionales"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "buque-de-ee-uu-fue-visto-frente-a-cuba-en-medio-de-tension-con-6d401",
+   "flightradar24-registra-aviones-cisterna-rumbo-a-florida-cc3c8"
+  ],
+  "sensible": false,
+  "imagen": "img/18153218713576147.jpg"
  }
 }
