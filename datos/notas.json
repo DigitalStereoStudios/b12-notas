@@ -29603,5 +29603,42 @@
   ],
   "sensible": false,
   "imagen": "img/18153218713576147.jpg"
+ },
+ "18091576142716037": {
+  "ig_id": "18091576142716037",
+  "ig_url": "https://www.instagram.com/p/DhdoNsMtNQh/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T19:00:05+00:00",
+  "pie": "#Política | De La Espriella anuncia una meta de reducir en 40 % los costos de funcionamiento del Estado\n\nEl presidente Abelardo De La Espriella anunció una reestructuración de la administración pública para reducir en 40 % los costos de funcionamiento. El plan contempla revisar entidades y gastos, fusionar ministerios, cerrar organismos que considere prescindibles y reducir hasta en 70 % algunos contratos de prestación de servicios, si es técnica y jurídicamente viable.\n\nEl mandatario dijo que el ajuste no será igual para todas las entidades y pidió a cada sector presentar metas, cronogramas y cálculos de ahorro. La Presidencia aún no ha detallado el calendario ni las normas para ejecutar los cambios anunciados.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Gobierno #GastoPúblico #Austeridad #ReformaEstatal",
+  "huella": "22fc2e5ee41e",
+  "creada": "2026-12-27T19:17:56.131785+00:00",
+  "estado": "publicada",
+  "slug": "abelardo-de-la-espriella-anuncia-meta-de-reducir-en-40-costos-del-23b79",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Abelardo De La Espriella anuncia meta de reducir en 40 % costos del Estado",
+  "lead": "El presidente Abelardo De La Espriella anunció una reestructuración de la administración pública para reducir en 40 % los costos de funcionamiento del Estado.",
+  "cuerpo": [
+   "El plan contempla revisar entidades y gastos, fusionar ministerios, cerrar organismos prescindibles y reducir hasta en 70 % algunos contratos de prestación de servicios, bajo condición de viabilidad técnica y jurídica.",
+   "El mandatario indicó que el ajuste variará según la entidad y solicitó a cada sector presentar metas, cronogramas y cálculos de ahorro. Hasta el momento, la Presidencia no ha detallado el calendario ni las normas para ejecutar los cambios."
+  ],
+  "etiquetas": [
+   "gasto público",
+   "gobierno",
+   "reforma estatal",
+   "austeridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18091576142716037.jpg"
  }
 }
