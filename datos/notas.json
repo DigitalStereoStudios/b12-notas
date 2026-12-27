@@ -29146,5 +29146,42 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18102231641142077.jpg"
+ },
+ "18116280578363797": {
+  "ig_id": "18116280578363797",
+  "ig_url": "https://www.instagram.com/p/Dhcjj1HsvAm/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T09:00:10+00:00",
+  "pie": "#Política | Cancillería expresa solidaridad con Perú tras avalanchas que dejan decenas de víctimas\n\nEl Ministerio de Relaciones Exteriores expresó sus condolencias al Gobierno y al pueblo peruano por las avalanchas y deslizamientos causados por las fuertes lluvias en las regiones de Puno y Huancavelica. En San Gabán, Puno, el alcalde reportó 73 personas fallecidas y decenas desaparecidas, según AFP.\n\nLa Cancillería manifestó su apoyo a las comunidades afectadas y deseó que las labores de búsqueda y rescate permitan localizar pronto a las personas desaparecidas. “Colombia reitera sus sentimientos de hermandad y cercanía con el Perú”, indicó en su comunicado.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Perú #EmergenciaClimática #Puno #Cancillería",
+  "huella": "c8c1953864b3",
+  "creada": "2026-12-27T09:43:12.608493+00:00",
+  "estado": "publicada",
+  "slug": "cancilleria-expresa-solidaridad-con-peru-tras-avalanchas-6a940",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Cancillería expresa solidaridad con Perú tras avalanchas",
+  "lead": "El Ministerio de Relaciones Exteriores expresó sus condolencias al Gobierno y al pueblo peruano por las avalanchas y deslizamientos causados por las fuertes lluvias en las regiones de Puno y Huancavelica.",
+  "cuerpo": [
+   "El Ministerio de Relaciones Exteriores expresó sus condolencias al Gobierno y al pueblo peruano por las avalanchas y deslizamientos causados por las fuertes lluvias en las regiones de Puno y Huancavelica. En San Gabán, Puno, el alcalde reportó 73 personas fallecidas y decenas desaparecidas, según AFP.",
+   "La Cancillería manifestó su apoyo a las comunidades afectadas y deseó que las labores de búsqueda y rescate permitan localizar pronto a las personas desaparecidas. “Colombia reitera sus sentimientos de hermandad y cercanía con el Perú”, indicó en su comunicado."
+  ],
+  "etiquetas": [
+   "perú",
+   "cancillería",
+   "emergencia climática",
+   "puno"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "XQEVYP2zyhA",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18116280578363797.jpg"
  }
 }
