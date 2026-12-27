@@ -29408,5 +29408,44 @@
   ],
   "sensible": true,
   "imagen": "img/18355711480250362.jpg"
+ },
+ "18112186280575008": {
+  "ig_id": "18112186280575008",
+  "ig_url": "https://www.instagram.com/p/DhdMwH8lkJH/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T15:00:07+00:00",
+  "pie": "#Nación | Pólvora dejó 212 lesionados durante Navidad; el acumulado de diciembre llegó a 912\n\nCon corte a las 2:00 p. m. del 26 de diciembre, el Ministerio de Salud y el INS reportaron 212 personas lesionadas por pólvora durante las celebraciones de Navidad: 80 casos el 24 de diciembre y 132 el 25. En lo corrido de diciembre, el balance preliminar suma 912 personas afectadas, entre ellas 259 menores de edad.\n\nLas autoridades informaron que 262 adultos lesionados estaban bajo los efectos del alcohol y pidieron evitar la manipulación de pólvora, especialmente en estado de embriaguez, y mantener estos artefactos lejos de los niños. El reporte aún podría cambiar con la llegada de nuevas notificaciones.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Pólvora #Prevención #SaludPública #Navidad",
+  "huella": "d085c1a83b2a",
+  "creada": "2026-12-27T15:38:37.641357+00:00",
+  "estado": "publicada",
+  "slug": "polvora-deja-212-lesionados-en-navidad-y-912-afectados-en-diciembre-dfea1",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Pólvora deja 212 lesionados en Navidad y 912 afectados en diciembre",
+  "lead": "El Ministerio de Salud y el INS reportaron 212 personas lesionadas por pólvora durante la Navidad, elevando el acumulado de diciembre a 912 afectados en el país.",
+  "cuerpo": [
+   "Con corte a las 2:00 p. m. del 26 de diciembre, el Ministerio de Salud y el Instituto Nacional de Salud informaron que se registraron 212 personas lesionadas por pólvora durante las celebraciones de Navidad. Del total de casos, 80 corresponden al 24 de diciembre y 132 al 25 de diciembre.",
+   "En lo corrido del mes, el balance preliminar acumulado llegó a 912 personas afectadas, cifra que incluye a 259 menores de edad. Adicionalmente, las autoridades señalaron que 262 adultos lesionados se encontraban bajo los efectos del alcohol, por lo que reiteraron el llamado a evitar la manipulación de estos artefactos y a mantenerlos alejados de los niños."
+  ],
+  "etiquetas": [
+   "pólvora",
+   "salud pública",
+   "navidad",
+   "colombia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "ins-reporta-687-lesionados-por-polvora-en-colombia-03dfe"
+  ],
+  "sensible": false,
+  "imagen": "img/18112186280575008.jpg"
  }
 }
