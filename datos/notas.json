@@ -29523,5 +29523,45 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17953577553085332.jpg"
+ },
+ "18200081593406153": {
+  "ig_id": "18200081593406153",
+  "ig_url": "https://www.instagram.com/p/Dhdafcmov9w/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-27T17:00:11+00:00",
+  "pie": "#Política | Briceño acusa a Cepeda de usar el caso Pegasus para desviar la atención de imputaciones a su campaña\n\nEl representante Daniel Briceño afirmó que las denuncias de Iván Cepeda sobre una supuesta reactivación del software Pegasus serían una “cortina de humo”. El Gobierno ha rechazado esos señalamientos. La existencia de una nueva operación de espionaje con ese programa no está confirmada en el material disponible.\n\nLa Fiscalía imputó a cinco personas vinculadas con la campaña de la consulta del Pacto Histórico de 2025, entre ellas su exgerente y su contadora, por presuntas irregularidades en la financiación y rendición de cuentas. Cepeda no fue imputado; la Fiscalía remitió copias a la Corte Suprema para que determine si procede investigarlo. La imputación no equivale a una condena.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DanielBriceño #IvánCepeda #Fiscalía #PolíticaColombiana",
+  "huella": "5483f0123443",
+  "creada": "2026-12-27T17:36:43.730919+00:00",
+  "estado": "publicada",
+  "slug": "briceno-senala-que-denuncias-sobre-pegasus-buscan-desviar-atencion-de-acc51",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Briceño señala que denuncias sobre Pegasus buscan desviar atención de imputaciones",
+  "lead": "El representante Daniel Briceño aseguró que las denuncias de Iván Cepeda sobre el software Pegasus son una cortina de humo tras la imputación a cinco personas vinculadas con la campaña del Pacto Histórico.",
+  "cuerpo": [
+   "El representante Daniel Briceño afirmó que las denuncias de Iván Cepeda sobre una supuesta reactivación del software Pegasus funcionarían como una cortina de humo. Por su parte, el Gobierno ha rechazado dichos señalamientos, mientras que la existencia de una nueva operación de espionaje con ese programa no está confirmada en el material disponible.",
+   "En paralelo, la Fiscalía imputó a cinco personas vinculadas con la campaña de la consulta del Pacto Histórico de 2025, entre ellas su exgerente y su contadora, debido a presuntas irregularidades en la financiación y rendición de cuentas. Cepeda no recibió imputación, pero la Fiscalía remitió copias a la Corte Suprema para que determine si procede investigarlo, recordando que una imputación no equivale a una condena."
+  ],
+  "etiquetas": [
+   "daniel briceño",
+   "iván cepeda",
+   "fiscalía",
+   "política colombiana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "gobierno-niega-reactivacion-de-pegasus-y-pide-pruebas-a-ivan-cepeda-7ca31",
+   "gobierno-rechaza-denuncias-sobre-supuesto-espionaje-con-pegasus-f62fb"
+  ],
+  "sensible": false,
+  "imagen": "img/18200081593406153.jpg"
  }
 }
