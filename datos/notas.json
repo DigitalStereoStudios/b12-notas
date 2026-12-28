@@ -30036,5 +30036,42 @@
   ],
   "sensible": true,
   "imagen": "img/18180207715455939.jpg"
+ },
+ "18112328186150008": {
+  "ig_id": "18112328186150008",
+  "ig_url": "https://www.instagram.com/p/DhfIWVOImfn/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-28T09:00:09+00:00",
+  "pie": "#Nación | Chiva cayó a un abismo de 60 metros mientras la remolcaban en Cauca\n\nEl bus escalera cubría la ruta entre Suárez y Morales y estaba averiado en la vereda Los Quingos. Según el reporte de las unidades de carreteras, la cadena usada para remolcarlo se reventó y el vehículo rodó por una pendiente de unos 60 metros.\n\nLa Policía del Cauca informó a Semana que no hubo personas fallecidas ni heridas. El accidente ocurrió tres días después de otro volcamiento de una chiva en la vía Panamericana, que dejó tres muertos y 62 heridos, según las autoridades.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cauca #AccidenteVial #Transporte #SeguridadVial",
+  "huella": "899ebf014316",
+  "creada": "2026-12-28T09:05:30.109018+00:00",
+  "estado": "publicada",
+  "slug": "chiva-cayo-a-un-abismo-de-60-metros-tras-romperse-cadena-de-remolque-40e26",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Chiva cayó a un abismo de 60 metros tras romperse cadena de remolque en Cauca",
+  "lead": "Un bus escalera que se encontraba averiado rodó por una pendiente de 60 metros en el departamento de Cauca luego de que se reventara la cadena con la que era remolcado.",
+  "cuerpo": [
+   "El incidente ocurrió en la vereda Los Quingos, en la ruta que comunica a los municipios de Suárez y Morales. Según el reporte emitido por las unidades de carreteras, el vehículo de transporte público transitaba en condición de avería y era halado por otro automotor cuando se produjo la ruptura de la cadena de remolque.",
+   "La Policía del Cauca confirmó que no se registraron personas fallecidas ni heridas a causa de la caída. Este hecho se presentó tres días después de otro volcamiento de un bus escalera en la vía Panamericana, el cual dejó un saldo de tres muertos y 62 heridos, de acuerdo con el informe de las autoridades."
+  ],
+  "etiquetas": [
+   "cauca",
+   "accidente vial",
+   "transporte",
+   "seguridad vial"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18112328186150008.jpg"
  }
 }
