@@ -30111,5 +30111,47 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18179467003460259.jpg"
+ },
+ "18109688981572261": {
+  "ig_id": "18109688981572261",
+  "ig_url": "https://www.instagram.com/p/DhfWGQtBCzJ/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-28T11:00:16+00:00",
+  "pie": "#Mundo | Trump habla de “liberar” Cuba mientras aumenta la tensión con el Gobierno de Díaz-Canel\n\nDonald Trump dijo que Estados Unidos tiene “la oportunidad de liberar” la isla, pero no confirmó una ofensiva militar. El mandatario cubano rechazó las acusaciones de que Cuba desarrolla misiles y drones; congresistas de ambos partidos en EE. UU. advirtieron que una intervención requeriría autorización legislativa.\n\nLa FAA activó por tercera noche consecutiva una zona de advertencia aérea entre Cayo Hueso y La Habana, según el reporte citado. La medida coincide con el despliegue de aviones cisterna en el sur de Florida y el avistamiento del buque estadounidense USS Hershel “Woody” Williams frente a Cuba.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #EstadosUnidos #DonaldTrump #TensiónInternacional",
+  "huella": "5ff916ed865d",
+  "creada": "2026-12-28T11:52:34.438753+00:00",
+  "estado": "publicada",
+  "slug": "trump-habla-de-liberar-a-cuba-en-medio-de-tensiones-y-advertencias-2187d",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Trump habla de liberar a Cuba en medio de tensiones y advertencias aéreas",
+  "lead": "Donald Trump afirmó que Estados Unidos tiene la oportunidad de liberar a Cuba, mientras crecen las tensiones con el gobierno de Miguel Díaz-Canel y la FAA activa zonas de advertencia aérea.",
+  "cuerpo": [
+   "Donald Trump declaró que Estados Unidos cuenta con “la oportunidad de liberar” a Cuba, aunque evitó confirmar si habrá una ofensiva militar contra la isla. Por su parte, el mandatario cubano rechazó los señalamientos sobre el supuesto desarrollo de misiles y drones.",
+   "En paralelo, legisladores de diferentes partidos en Estados Unidos advirtieron que cualquier intervención de carácter militar requeriría la debida autorización del poder legislativo.",
+   "La Administración Federal de Aviación (FAA) activó por tercera noche consecutiva una zona de advertencia aérea entre Cayo Hueso y La Habana. Esta medida coincide con el despliegue de aviones cisterna en el sur de Florida y el avistamiento del buque USS Hershel “Woody” Williams frente a las costas cubanas."
+  ],
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "donald trump",
+   "tensión internacional"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw",
+   "rpYUyCz_1Hs"
+  ],
+  "relacionadas": [
+   "buque-de-ee-uu-fue-visto-frente-a-cuba-en-medio-de-tension-con-6d401",
+   "flightradar24-registra-aviones-cisterna-rumbo-a-florida-cc3c8",
+   "diaz-canel-rechaza-posible-intervencion-de-ee-uu-y-advierte-defensa-ce16f"
+  ],
+  "sensible": false,
+  "imagen": "img/18109688981572261.jpg"
  }
 }
