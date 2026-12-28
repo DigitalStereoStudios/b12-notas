@@ -30153,5 +30153,79 @@
   ],
   "sensible": false,
   "imagen": "img/18109688981572261.jpg"
+ },
+ "18062461601803808": {
+  "ig_id": "18062461601803808",
+  "ig_url": "https://www.instagram.com/p/Dhfc8yxHXWr/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-28T12:00:08+00:00",
+  "pie": "#Nación | Melani Durán volvió a casa en Navidad con el uniforme de Policía que soñaba vestir\n\nLa patrullera Melani Durán Sierra se reencontró con su madre y sus hermanos el 24 de diciembre, en el corregimiento de Sevillano, Ciénaga, después de completar su formación policial. Al llegar, saludó a sus hermanos y recibió la bendición de su madre.\n\nDurán contó a Noticias Caracol que su hermano mayor dejó sus estudios para trabajar y mantener a sus cuatro hermanos cuando su padre ya no estaba y su madre enfermó. La familia celebró el reencuentro en un video que circuló en redes sociales.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Policía #Navidad #Familia #Magdalena",
+  "huella": "f1a303e0fd29",
+  "creada": "2026-12-28T13:01:16.051247+00:00",
+  "estado": "publicada",
+  "slug": "patrullera-melani-duran-se-reencontro-con-su-familia-en-navidad-con-78cad",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Patrullera Melani Durán se reencontró con su familia en Navidad con el uniforme policial",
+  "lead": "La patrullera Melani Durán Sierra regresó a su hogar en Ciénaga el 24 de diciembre tras completar su formación, en un reencuentro que conmovió a su familia.",
+  "cuerpo": [
+   "La patrullera Melani Durán Sierra se reencontró con su madre y sus hermanos el 24 de diciembre en el corregimiento de Sevillano, ubicado en Ciénaga, Magdalena, luciendo el uniforme de la Policía Nacional tras culminar su proceso de formación.",
+   "Durante su llegada al municipio, la uniformada saludó a sus hermanos y recibió la bendición de su madre. Según relató Durán a Noticias Caracol, su hermano mayor asumió la responsabilidad de trabajar y sostener a los cuatro hermanos cuando su padre falleció y su madre enfermó. El momento del reencuentro quedó registrado en un video que circuló en redes sociales."
+  ],
+  "etiquetas": [
+   "policía",
+   "navidad",
+   "familia",
+   "magdalena"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18062461601803808.jpg"
+ },
+ "18231847819337991": {
+  "ig_id": "18231847819337991",
+  "ig_url": "https://www.instagram.com/p/Dhfj1ZgpYss/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-28T13:00:19+00:00",
+  "pie": "#Nación | Bombardean carretera ilegal en Cauca; defensora del Pueblo pregunta si era un objetivo legítimo\n\nLa Fuerza Aérea y el Ejército atacaron una vía ilegal de 24 kilómetros en el Cauca, en la que, según las autoridades, se movilizaban integrantes de la estructura Jaime Martínez y se facilitaban actividades de narcotráfico y minería ilegal. El Gobierno informó que la operación inutilizó el corredor.\n\nLa defensora del Pueblo, Iris Marín, cuestionó la acción y pidió evaluar su legalidad a la luz del derecho internacional humanitario: “Señor Presidente, vale la pena preguntarse si una carretera es un objetivo legítimo bajo el DIH”. El reporte señala que fue el bombardeo número 14 del Gobierno de De La Espriella.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cauca #DIH #FuerzaPública #Narcotráfico",
+  "huella": "c28fb8ee1a32",
+  "creada": "2026-12-28T13:01:29.462630+00:00",
+  "estado": "publicada",
+  "slug": "fuerzas-militares-bombardean-carretera-ilegal-en-el-cauca-ae11a",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Fuerzas Militares bombardean carretera ilegal en el Cauca",
+  "lead": "La Fuerza Aérea y el Ejército atacaron una vía ilegal de 24 kilómetros en el Cauca, utilizada por la estructura Jaime Martínez para actividades ilícitas. La defensora del Pueblo cuestionó la legalidad de la acción.",
+  "cuerpo": [
+   "La Fuerza Aérea y el Ejército llevaron a cabo el bombardeo de una vía ilegal de 24 kilómetros ubicada en el departamento del Cauca. Según la información oficial de las autoridades, por este corredor se movilizaban integrantes de la estructura Jaime Martínez y se facilitaban actividades vinculadas al narcotráfico y a la minería ilegal. El Gobierno informó que la operación militar inutilizó dicho corredor vial.",
+   "Tras la acción militar, la defensora del Pueblo, Iris Marín, cuestionó la medida y solicitó evaluar su legalidad a la luz del derecho internacional humanitario. A través de un mensaje dirigido al mandatario, señaló: “Señor Presidente, vale la pena preguntarse si una carretera es un objetivo legítimo bajo el DIH”. El reporte añade que este ataque corresponde al bombardeo número 14 registrado durante el mandato de De La Espriella."
+  ],
+  "etiquetas": [
+   "cauca",
+   "dih",
+   "fuerza pública",
+   "narcotráfico"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [
+   "gobierno-ordena-bombardear-carretera-ilegal-de-disidencias-en-el-naya-4a52b"
+  ],
+  "sensible": false,
+  "imagen": "img/18231847819337991.jpg"
  }
 }
