@@ -31440,5 +31440,43 @@
   ],
   "sensible": false,
   "imagen": "img/18084065792751092.jpg"
+ },
+ "18104913548658720": {
+  "ig_id": "18104913548658720",
+  "ig_url": "https://www.instagram.com/p/Dhh0CneBS4-/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-29T10:00:23+00:00",
+  "pie": "#Deportes | Falleció Ana Gabriela Amato, esposa de Julián Quiñones; Al Qadsiah y la Federación Mexicana expresaron condolencias\n\nEl club saudí Al Qadsiah confirmó la muerte de Ana Gabriela Amato, esposa del delantero Julián Quiñones. La Federación Mexicana de Fútbol también publicó un mensaje de condolencias para el jugador y su familia.\n\nHasta ahora no se ha informado la causa del fallecimiento. Al Qadsiah pidió respetar la privacidad de Quiñones y sus seres queridos durante el duelo.\n\n#VélezPorLaMañana – Los hechos primero\n\n#JuliánQuiñones #Fútbol #AlQadsiah #SelecciónMexicana",
+  "huella": "ea11fab2812a",
+  "creada": "2026-12-29T10:55:41.595436+00:00",
+  "estado": "publicada",
+  "slug": "fallecio-ana-gabriela-amato-esposa-del-futbolista-julian-quinones-048ae",
+  "tipo": "noticia",
+  "seccion": "deportes",
+  "titular": "Falleció Ana Gabriela Amato, esposa del futbolista Julián Quiñones",
+  "lead": "El club Al Qadsiah y la Federación Mexicana de Fútbol confirmaron el fallecimiento de Ana Gabriela Amato, esposa del delantero Julián Quiñones.",
+  "cuerpo": [
+   "El club saudí Al Qadsiah confirmó la muerte de Ana Gabriela Amato, esposa del delantero Julián Quiñones. Tras la noticia, la institución y la Federación Mexicana de Fútbol publicaron mensajes de condolencias dirigidos al jugador y a su familia.",
+   "Hasta el momento no se ha informado la causa del fallecimiento. Por su parte, el club Al Qadsiah solicitó respetar la privacidad de Quiñones y de sus seres queridos durante el duelo."
+  ],
+  "etiquetas": [
+   "julián quiñones",
+   "fútbol",
+   "al qadsiah",
+   "selección mexicana"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18104913548658720.jpg"
  }
 }
