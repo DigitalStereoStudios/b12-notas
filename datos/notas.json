@@ -31516,5 +31516,43 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18176571313477944.jpg"
+ },
+ "18406471339161856": {
+  "ig_id": "18406471339161856",
+  "ig_url": "https://www.instagram.com/p/DhiBxvGBO6j/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-29T12:00:25+00:00",
+  "pie": "#Antioquia | Rescatan en Antioquia a Gloria Palacios, secuestrada durante 21 días\n\nGloria Palacios, de 63 años, fue rescatada por las autoridades tras ser secuestrada el 7 de diciembre en zona rural de Entrerríos. Según informó el presidente Abelardo De La Espriella, el operativo se realizó en límites con San Pedro de los Milagros y contó con la participación de los Gaula de la Policía y Militar, el CTI, la Sijín y la Sipol.\n\nEl mandatario afirmó que los captores exigieron inicialmente $5.000 millones y luego redujeron la suma a $1.000 millones. De La Espriella anunció que ordenó intensificar las acciones contra las estructuras criminales que recurren al secuestro.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Entrerríos #Antioquia #Secuestro #Gaula",
+  "huella": "384cf84a7ecb",
+  "creada": "2026-12-29T12:58:33.738007+00:00",
+  "estado": "publicada",
+  "slug": "rescatan-en-antioquia-a-gloria-palacios-secuestrada-durante-21-dias-41245",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Rescatan en Antioquia a Gloria Palacios, secuestrada durante 21 días",
+  "lead": "Las autoridades rescataron en zona rural de Antioquia a Gloria Palacios, de 63 años, quien había sido secuestrada el pasado 7 de diciembre.",
+  "cuerpo": [
+   "Gloria Palacios, de 63 años, fue rescatada por las autoridades tras permanecer secuestrada durante 21 días. El operativo se llevó a cabo en una zona rural de Entrerríos, en los límites con San Pedro de los Milagros, según informó la presidencia.",
+   "De acuerdo con la información oficial, en la operación participaron los Gaula de la Policía y Militar, el CTI, la Sijín y la Sipol. Los captores habían exigido inicialmente el pago de 5.000 millones de pesos, suma que posteriormente redujeron a 1.000 millones de pesos."
+  ],
+  "etiquetas": [
+   "antioquia",
+   "secuestro",
+   "seguridad",
+   "orden público"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18406471339161856.jpg"
  }
 }
