@@ -31478,5 +31478,43 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18104913548658720.jpg"
+ },
+ "18176571313477944": {
+  "ig_id": "18176571313477944",
+  "ig_url": "https://www.instagram.com/p/Dhh66BTNBRw/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-29T11:00:23+00:00",
+  "pie": "#Nación | Ejército neutralizó tres explosivos con más de 50 kilos en una carretera de Policarpa\n\nTropas de la Fuerza de Despliegue Rápido n.º 2 hallaron y destruyeron en una zona rural de Policarpa, Nariño, tres artefactos explosivos improvisados conectados en cadena, con más de 50 kilos de explosivos. El Ejército atribuyó los dispositivos a la estructura Franco Benavides de las disidencias de las Farc.\n\nLa institución advirtió que los artefactos, ubicados cerca de la carretera principal, ponían en riesgo a residentes y viajeros. La intervención hizo parte de la campaña militar Viaje Seguro, desplegada para proteger a quienes transitan por las vías del departamento durante fin de año.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Nariño #Policarpa #FuerzaPública #SeguridadVial",
+  "huella": "a64584154217",
+  "creada": "2026-12-29T11:49:57.029994+00:00",
+  "estado": "publicada",
+  "slug": "ejercito-neutraliza-tres-explosivos-en-una-via-de-policarpa-8945b",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ejército neutraliza tres explosivos en una vía de Policarpa",
+  "lead": "Tropas de la Fuerza de Despliegue Rápido n.º 2 hallaron y destruyeron tres artefactos explosivos conectados en cadena con más de 50 kilos de material explosivo en una zona rural de Policarpa, Nariño.",
+  "cuerpo": [
+   "Tropas de la Fuerza de Despliegue Rápido n.º 2 hallaron y destruyeron en una zona rural de Policarpa, Nariño, tres artefactos explosivos improvisados conectados en cadena, los cuales contenían más de 50 kilos de explosivos. El Ejército atribuyó los dispositivos a la estructura Franco Benavides de las disidencias de las Farc.",
+   "La institución advirtió que los artefactos, ubicados cerca de la carretera principal, ponían en riesgo a residentes y viajeros. La intervención hizo parte de la campaña militar Viaje Seguro, desplegada para proteger a quienes transitan por las vías del departamento durante fin de año."
+  ],
+  "etiquetas": [
+   "nariño",
+   "policarpa",
+   "ejército nacional",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18176571313477944.jpg"
  }
 }
