@@ -31554,5 +31554,82 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/18406471339161856.jpg"
+ },
+ "18119560241620081": {
+  "ig_id": "18119560241620081",
+  "ig_url": "https://www.instagram.com/p/DhiIokVoSPA/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-29T13:00:21+00:00",
+  "pie": "#Nariño | Inundaciones destruyen 27 viviendas en Nariño; más de 1.000 están afectadas\n\nLa erosión costera y las inundaciones afectan a cuatro municipios del Pacífico nariñense. Según el balance preliminar de la Gobernación, 27 viviendas fueron destruidas, cerca de 200 están en riesgo directo y más de 1.000 resultaron afectadas.\n\nEl Consejo Departamental de Gestión del Riesgo emitió concepto favorable para declarar la calamidad pública. La UNGRD enviará un equipo técnico a Tumaco para evaluar los daños y las necesidades; también se estudiarán medidas de mitigación y posibles reubicaciones con las comunidades en zonas de peligro inminente.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Nariño #Inundaciones #ErosiónCostera #UNGRD",
+  "huella": "0323cd7615c9",
+  "creada": "2026-12-29T14:55:16.683963+00:00",
+  "estado": "publicada",
+  "slug": "inundaciones-en-narino-dejan-27-viviendas-destruidas-y-mas-de-1-000-aa9da",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Inundaciones en Nariño dejan 27 viviendas destruidas y más de 1.000 afectados",
+  "lead": "La erosión costera y las inundaciones en el Pacífico nariñense han destruido 27 viviendas y dejado más de 1.000 personas afectadas en cuatro municipios.",
+  "cuerpo": [
+   "Las inundaciones y la erosión costera golpean a cuatro municipios del Pacífico nariñense, según un balance preliminar entregado por la Gobernación. La emergencia deja 27 viviendas destruidas, cerca de 200 edificaciones en riesgo directo y más de 1.000 personas afectadas.",
+   "Ante esta situación, el Consejo Departamental de Gestión del Riesgo emitió un concepto favorable para declarar la calamidad pública. Por su parte, la Unidad Nacional para la Gestión del Riesgo de Desastres enviará un equipo técnico a Tumaco para evaluar los daños, las necesidades de la población y estudiar medidas de mitigación y posibles reubicaciones en zonas de peligro inminente."
+  ],
+  "etiquetas": [
+   "nariño",
+   "inundaciones",
+   "erosión costera",
+   "ungrd"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18119560241620081.jpg"
+ },
+ "18084947426724300": {
+  "ig_id": "18084947426724300",
+  "ig_url": "https://www.instagram.com/p/DhiPeoQljX1/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-29T14:00:09+00:00",
+  "pie": "#Bogotá | Capturan a cinco hombres en un pagadiario de Las Cruces con 12,5 kilos de marihuana\n\nLa Policía Metropolitana de Bogotá llegó al inmueble tras perseguir a un hombre que huyó de un control en el barrio Las Cruces. Allí encontró a cinco personas que, según las autoridades, presuntamente dosificaban marihuana.\n\nEn el operativo fueron incautados 12,5 kilogramos de la sustancia. Los cinco capturados quedaron a disposición de la autoridad judicial, que determinará su situación y posibles responsabilidades.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Bogotá #LasCruces #Policía #Antinarcóticos",
+  "huella": "5efd24a78768",
+  "creada": "2026-12-29T14:55:28.883867+00:00",
+  "estado": "publicada",
+  "slug": "capturan-a-cinco-hombres-en-un-pagadiario-de-las-cruces-con-12-5-3b560",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Capturan a cinco hombres en un pagadiario de Las Cruces con 12,5 kilos de marihuana",
+  "lead": "Tras una persecución en el barrio Las Cruces, la Policía Metropolitana de Bogotá detuvo a cinco personas en un pagadiario que presuntamente dosificaban marihuana y les incautó 12,5 kilogramos de la sustancia.",
+  "cuerpo": [
+   "La Policía Metropolitana de Bogotá llegó a un inmueble en el barrio Las Cruces tras perseguir a un hombre que huyó de un control en la zona. En el lugar, las autoridades encontraron a cinco personas que, según la institución, presuntamente se dedicaban a dosificar marihuana.",
+   "Durante el operativo, los uniformados incautaron 12,5 kilogramos de la sustancia ilícita. Los cinco capturados quedaron a disposición de la autoridad judicial para que se determine su situación jurídica y sus posibles responsabilidades."
+  ],
+  "etiquetas": [
+   "bogotá",
+   "las cruces",
+   "policía",
+   "marihuana",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "_t7dOcNRlnw"
+  ],
+  "relacionadas": [],
+  "sensible": false,
+  "imagen": "img/18084947426724300.jpg"
  }
 }
