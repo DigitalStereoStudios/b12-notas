@@ -33064,5 +33064,92 @@
   "relacionadas": [],
   "sensible": true,
   "imagen": "img/17954373639068278.jpg"
+ },
+ "18038002520884142": {
+  "ig_id": "18038002520884142",
+  "ig_url": "https://www.instagram.com/p/DhlI3r3Rs34/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T17:00:08+00:00",
+  "pie": "#Nación | Ataque con drones en Amalfi deja un soldado muerto y dos uniformados heridos\n\nEl soldado profesional Jonatan Pascal Patiño murió y otros dos militares resultaron heridos durante un ataque contra tropas en zona rural de Amalfi, Antioquia. El Ejército confirmó que los uniformados reciben atención médica y anunció acompañamiento a sus familias.\n\nLa institución atribuyó preliminarmente el ataque a integrantes del ELN y ordenó reforzar la seguridad en el nordeste antioqueño. Las tropas realizaban operaciones para proteger a las comunidades durante la temporada de fin de año.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Antioquia #Amalfi #Ejército #ELN",
+  "huella": "d9206932580f",
+  "creada": "2026-12-30T17:47:51.239258+00:00",
+  "estado": "publicada",
+  "slug": "ataque-con-drones-en-amalfi-deja-un-soldado-muerto-y-dos-uniformados-0c171",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Ataque con drones en Amalfi deja un soldado muerto y dos uniformados heridos",
+  "lead": "Un ataque con drones contra tropas del Ejército en zona rural de Amalfi, Antioquia, dejó un soldado profesional muerto y dos uniformados heridos.",
+  "cuerpo": [
+   "El soldado profesional Jonatan Pascal Patiño murió y otros dos militares resultaron heridos durante un ataque contra tropas en zona rural de Amalfi, Antioquia. El Ejército confirmó que los uniformados reciben atención médica y anunció acompañamiento a sus familias.",
+   "La institución atribuyó preliminarmente el ataque a integrantes del ELN y ordenó reforzar la seguridad en el nordeste antioqueño. Las tropas realizaban operaciones para proteger a las comunidades durante la temporada de fin de año."
+  ],
+  "etiquetas": [
+   "ejército",
+   "amalfi",
+   "eln",
+   "orden público",
+   "antioquia"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18038002520884142.jpg"
+ },
+ "17985279321131214": {
+  "ig_id": "17985279321131214",
+  "ig_url": "https://www.instagram.com/reel/DhlMOBbgUWC/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2026-12-30T17:30:23+00:00",
+  "pie": "#ECONOMÍA | Grandes inversionistas ven a Colombia como una de las principales oportunidades de inversión para 2027. Durante un encuentro financiero en Nueva York, el país fue señalado como el trade del 2027, con interés en TES, bonos soberanos y títulos de Ecopetrol.\n\nSegún el análisis expuesto, el mercado considera que la reforma fiscal alcanzaría un nivel de ajuste suficiente para reducir el déficit, aunque no represente el escenario ideal. La expectativa es que el ahorro fiscal se ubique entre el 2,6 % y el 2,7 %, un resultado que podría mejorar la percepción de los inversionistas sobre la economía colombiana.\n\n#Colombia #Economía #WallStreet #Inversión #MercadosFinancieros",
+  "huella": "13e3222a1148",
+  "creada": "2026-12-30T17:48:02.086560+00:00",
+  "estado": "publicada",
+  "slug": "grandes-inversionistas-ven-a-colombia-como-oportunidad-de-inversion-77910",
+  "tipo": "analisis",
+  "seccion": "economia",
+  "titular": "Grandes inversionistas ven a Colombia como oportunidad de inversión para 2027",
+  "lead": "Durante un encuentro financiero en Nueva York, grandes inversionistas señalaron a Colombia como una de las principales oportunidades para 2027 con interés en TES, bonos soberanos y títulos de Ecopetrol.",
+  "cuerpo": [
+   "Grandes inversionistas ven a Colombia como una de las principales oportunidades de inversión para 2027. Durante un encuentro financiero en Nueva York, el país fue señalado como el trade del año, destacando el interés en TES, bonos soberanos y títulos de Ecopetrol.",
+   "Según el análisis expuesto en Vélez por la Mañana, el mercado considera que la reforma fiscal alcanzaría un nivel de ajuste suficiente para reducir el déficit, a pesar de no representar el escenario ideal. La expectativa apunta a que el ahorro fiscal se ubique entre el 2,6 % y el 2,7 %, un resultado que podría mejorar la percepción de los inversionistas sobre la economía colombiana."
+  ],
+  "etiquetas": [
+   "inversión",
+   "economía",
+   "reforma fiscal",
+   "mercados financieros"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "el-reto-economico-esta-en-recuperar-la-confianza-sin-perder-margen-79368",
+   "reforma-tributaria-y-situacion-fiscal-plantean-desafios-para-el-pais-2624f",
+   "mercados-ven-oportunidades-en-colombia-ante-posible-baja-de-tasas-23ced"
+  ],
+  "sensible": false,
+  "imagen": "img/17985279321131214.jpg"
  }
 }
