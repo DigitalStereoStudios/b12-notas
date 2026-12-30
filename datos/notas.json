@@ -33247,5 +33247,50 @@
   ],
   "sensible": true,
   "imagen": "img/18642037942071091.jpg"
+ },
+ "18445571632177284": {
+  "ig_id": "18445571632177284",
+  "ig_url": "https://www.instagram.com/p/DhldeKSh51Q/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T20:00:09+00:00",
+  "pie": "#Mundo | Trump y líderes latinoamericanos piden a Cuba no escalar la violencia contra su población\n\nDonald Trump y varios líderes que asistieron a la reunión del Escudo de las Américas en Mar-a-Lago firmaron una declaración conjunta sobre Cuba. El texto expresa apoyo a las aspiraciones de libertad del pueblo cubano y pide al Gobierno de la isla evitar más violencia.\n\nLa declaración se difundió después del ataque estadounidense contra instalaciones militares en La Habana. Organizaciones de derechos humanos reportaron que siete opositores fueron detenidos tras el bombardeo; la información fue atribuida a esos grupos.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DonaldTrump #Cuba #EscudoDeLasAméricas #DerechosHumanos",
+  "huella": "5c98577c6c6f",
+  "creada": "2026-12-30T20:47:35.295788+00:00",
+  "estado": "publicada",
+  "slug": "lideres-de-americas-piden-a-cuba-evitar-violencia-tras-ataque-f56e2",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Líderes de Américas piden a Cuba evitar violencia tras ataque",
+  "lead": "Donald Trump y mandatarios del Escudo de las Américas firmaron una declaración conjunta de apoyo al pueblo cubano y pidieron evitar más violencia tras el ataque estadounidense en La Habana.",
+  "cuerpo": [
+   "Donald Trump y varios líderes que asistieron a la reunión del Escudo de las Américas en Mar-a-Lago firmaron una declaración conjunta sobre Cuba. El texto expresa apoyo a las aspiraciones de libertad del pueblo cubano y pide al Gobierno de la isla evitar más violencia.",
+   "La declaración se difundió después del ataque estadounidense contra instalaciones militares en La Habana. Organizaciones de derechos humanos reportaron que siete opositores fueron detenidos tras el bombardeo; la información fue atribuida a esos grupos."
+  ],
+  "etiquetas": [
+   "cuba",
+   "donald trump",
+   "escudo de las américas",
+   "derechos humanos"
+  ],
+  "video_id": "niRKgcXNOhQ",
+  "video_seg": 736,
+  "video_cap": "Escudo de las Américas, Doctrina Donroe y el papel de Rusia y China",
+  "video_titulo": "¿Caerá el régimen en Cuba? Esto es lo que viene | Vélez por la Mañana",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "rubio-defiende-intervencion-en-cuba-y-dice-que-buscan-elecciones-bd559",
+   "trump-afirma-que-ee-uu-tendra-una-cuba-libre-y-que-marco-rubio-habla-57657",
+   "los-tres-escenarios-sobre-la-mesa-para-el-regimen-cubano-tras-la-dfd69"
+  ],
+  "sensible": true,
+  "imagen": "img/18445571632177284.jpg"
  }
 }
