@@ -32769,5 +32769,48 @@
   ],
   "sensible": false,
   "imagen": "img/18126176758996342.jpg"
+ },
+ "18124042715120581": {
+  "ig_id": "18124042715120581",
+  "ig_url": "https://www.instagram.com/p/DhkmizOJleM/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T12:00:11+00:00",
+  "pie": "#Mundo | Trump afirma que Rubio mantiene conversaciones “extremadamente buenas” con Cuba\n\nDurante la reunión del Escudo de las Américas, Donald Trump dijo que el secretario de Estado, Marco Rubio, conversa con representantes cubanos y les transmite las condiciones de Washington. Afirmó que esos contactos ocurren a diario, aunque no detalló quiénes participan ni el alcance de las conversaciones.\n\nLa versión de Trump contrasta con la del canciller cubano, Bruno Rodríguez, quien negó que hubiera comunicación entre los dos gobiernos. Las declaraciones se producen tras el ataque militar estadounidense contra instalaciones en La Habana.\n\n#VélezPorLaMañana – Los hechos primero\n\n#DonaldTrump #MarcoRubio #Cuba #EstadosUnidos",
+  "huella": "0bdf296fbb69",
+  "creada": "2026-12-30T12:18:01.211933+00:00",
+  "estado": "publicada",
+  "slug": "trump-afirma-que-marco-rubio-mantiene-conversaciones-con-cuba-7542e",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Trump afirma que Marco Rubio mantiene conversaciones con Cuba",
+  "lead": "Durante la reunión del Escudo de las Américas, Donald Trump aseguró que el secretario de Estado, Marco Rubio, sostiene contactos diarios con representantes cubanos. La versión contrasta con la del canciller de Cuba, quien negó cualquier comunicación.",
+  "cuerpo": [
+   "Durante la reunión del Escudo de las Américas, el presidente estadounidense Donald Trump afirmó que el secretario de Estado, Marco Rubio, mantiene conversaciones \"extremadamente buenas\" con representantes cubanos y les transmite las condiciones de Washington.",
+   "Trump aseguró que dichos contactos ocurren a diario, aunque no detalló quiénes participan ni el alcance de las conversaciones. La versión del mandatario estadounidense contrasta con la del canciller cubano, Bruno Rodríguez, quien negó que existiera comunicación entre ambos gobiernos tras el ataque militar estadounidense contra instalaciones en La Habana."
+  ],
+  "etiquetas": [
+   "donald trump",
+   "marco rubio",
+   "cuba",
+   "estados unidos"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "trump-afirma-que-ee-uu-tendra-una-cuba-libre-y-que-marco-rubio-habla-57657"
+  ],
+  "sensible": false,
+  "imagen": "img/18124042715120581.jpg"
  }
 }
