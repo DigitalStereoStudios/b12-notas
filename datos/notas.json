@@ -32683,5 +32683,48 @@
   ],
   "sensible": false,
   "imagen": "img/18157136914585441.jpg"
+ },
+ "18071394350516120": {
+  "ig_id": "18071394350516120",
+  "ig_url": "https://www.instagram.com/p/DhkY1XBPoV5/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T10:00:23+00:00",
+  "pie": "#Mundo | Rubio defendió la intervención en Cuba y dijo que Washington busca elecciones democráticas en la isla\n\nDurante la reunión del Escudo de las Américas, el secretario de Estado, Marco Rubio, afirmó que Estados Unidos quiere que los cubanos puedan elegir a sus líderes. Presentó ese objetivo como la razón de su Gobierno para intervenir en Cuba.\n\nRubio aseguró que Washington no busca imponer un sistema ni ejercer dominio sobre la isla. Sus declaraciones se producen después del ataque militar estadounidense del lunes; constituyen la justificación expuesta por el Gobierno de Trump.\n\n#VélezPorLaMañana – Los hechos primero\n\n#MarcoRubio #Cuba #EstadosUnidos #Democracia",
+  "huella": "dc25efc0ebc0",
+  "creada": "2026-12-30T10:24:53.270849+00:00",
+  "estado": "publicada",
+  "slug": "rubio-defiende-intervencion-en-cuba-y-dice-que-buscan-elecciones-bd559",
+  "tipo": "noticia",
+  "seccion": "mundo",
+  "titular": "Rubio defiende intervención en Cuba y dice que buscan elecciones democráticas",
+  "lead": "Durante la reunión del Escudo de las Américas, el secretario de Estado estadounidense, Marco Rubio, defendió la intervención en Cuba y afirmó que Washington busca que los ciudadanos de la isla puedan elegir a sus líderes.",
+  "cuerpo": [
+   "En el marco de la reunión del Escudo de las Américas, el secretario de Estado, Marco Rubio, aseguró que Estados Unidos no busca imponer un sistema ni ejercer dominio sobre la isla, y sostuvo que Washington quiere que los cubanos puedan elegir a sus líderes.",
+   "Estas declaraciones se producen tras el ataque militar estadounidense registrado el lunes y constituyen la justificación expuesta por el Gobierno de Trump sobre las acciones en el territorio insular."
+  ],
+  "etiquetas": [
+   "marco rubio",
+   "cuba",
+   "estados unidos",
+   "democracia"
+  ],
+  "video_id": "HtRzURl_KAw",
+  "video_seg": 688,
+  "video_cap": "Marco Rubio: amenaza a 90 millas y \"Estado fallido\" en Cuba",
+  "video_titulo": "Trump habla tras ataque de EE. UU. a Cuba | Vélez por la mañana - DIC 28",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "trump-afirma-que-ee-uu-tendra-una-cuba-libre-y-que-marco-rubio-habla-57657"
+  ],
+  "sensible": false,
+  "imagen": "img/18071394350516120.jpg"
  }
 }
