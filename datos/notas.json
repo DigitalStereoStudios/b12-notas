@@ -33171,7 +33171,7 @@
   "pie": "#Nación | Alcalde de Manizales sobre el Gobierno De La Espriella: “No tengo sino agradecimiento”\n\nEl alcalde de Manizales, Jorge Eduardo Rojas, destacó el respaldo del Gobierno del presidente Abelardo De La Espriella para la reconstrucción de la ciudad tras el terremoto del pasado 10 de agosto. “No solo nos acompañó, sino que ya consiguió la plata, ya hizo los convenios”, afirmó el 15 de diciembre en El Debate, de Semana. El mandatario local explicó que hubo que tener paciencia, pero aseguró que los recursos “llegaron y llegaron con todo”.\n\nSegún Rojas, los apoyos del Fondo Milagro se sumarán a los subsidios municipales y rondarán los 100 millones de pesos por unidad de vivienda. También indicó que, para los comerciantes con daños o pérdidas superiores a 25 millones de pesos, habrá aportes de hasta 50 millones. El alcalde resaltó además que el presidente y el vicepresidente visitaron la ciudad en los primeros dos días de la emergencia y que ha mantenido comunicación con ambos.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Manizales #DeLaEspriella #FondoMilagro #ReconstrucciónManizales",
   "huella": "15028ccfddff",
   "creada": "2026-12-30T18:54:30.708911+00:00",
-  "estado": "publicada",
+  "estado": "retirada",
   "slug": "alcalde-de-manizales-destaca-respaldo-del-gobierno-tras-terremoto-65f24",
   "tipo": "noticia",
   "seccion": "colombia",
@@ -33203,5 +33203,49 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/18119683922197436.jpg"
+ },
+ "18642037942071091": {
+  "ig_id": "18642037942071091",
+  "ig_url": "https://www.instagram.com/p/DhlcP6BB9ny/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T19:49:28+00:00",
+  "pie": "#ConflictoArmado I Cuba, bajo la lupa: Centro de Memoria recuerda su apoyo a las guerrillas colombianas.\n\nEl Centro Nacional de Memoria Histórica (CNMH) recordó que el régimen cubano se negó a entregar a Colombia a integrantes de la dirección del ELN tras el atentado del 17 de enero de 2019 contra la Escuela de Cadetes General Santander, que dejó 22 cadetes muertos. El ELN asumió la autoría y el Gobierno de Iván Duque rompió los diálogos de paz. La Habana rechazó la entrega al invocar el protocolo pactado para el retorno de los negociadores. “La memoria también registra a quienes dieron refugio a los violentos”, afirmó el director de la entidad, D’Mar Córdoba Salamanca.\n\nEl CNMH señaló además que la Comisión de la Verdad recogió testimonios de integrantes de las Farc, el ELN, el EPL y el M-19 que admitieron haber recibido entrenamiento militar en Cuba, además de apoyo logístico y protección. El pronunciamiento se conoce en medio de la tensión provocada por el ataque de Estados Unidos contra objetivos militares en La Habana, el 28 de diciembre, respaldado por el presidente Abelardo De La Espriella.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Cuba #ELN #MemoriaHistórica #EscuelaGeneralSantander",
+  "huella": "8234a2f5e109",
+  "creada": "2026-12-30T19:54:02.266339+00:00",
+  "estado": "publicada",
+  "slug": "centro-de-memoria-recuerda-apoyo-de-cuba-a-guerrillas-colombianas-a3be6",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Centro de Memoria recuerda apoyo de Cuba a guerrillas colombianas",
+  "lead": "El Centro Nacional de Memoria Histórica recordó que el régimen cubano se negó a entregar a integrantes del ELN tras el atentado contra la Escuela General Santander y señaló que diversos grupos recibieron entrenamiento en la isla.",
+  "cuerpo": [
+   "El Centro Nacional de Memoria Histórica (CNMH) recordó que el régimen cubano rechazó entregar a Colombia a integrantes de la dirección del ELN tras el atentado del 17 de enero de 2019 contra la Escuela de Cadetes General Santander, que dejó 22 cadetes muertos. La entidad indicó que La Habana invocó el protocolo pactado para el retorno de los negociadores tras la asunción de autoría del ELN y la ruptura de los diálogos por parte del Gobierno de Iván Duque.",
+   "“La memoria también registra a quienes dieron refugio a los violentos”, afirmó el director de la entidad, D’Mar Córdoba Salamanca. Adicionalmente, el CNMH señaló que la Comisión de la Verdad recogió testimonios de integrantes de las Farc, el ELN, el EPL y el M-19 que admitieron haber recibido entrenamiento militar en Cuba, además de apoyo logístico y protección, en un pronunciamiento emitido en medio de la tensión generada por el ataque de Estados Unidos contra objetivos militares en La Habana el 28 de diciembre."
+  ],
+  "etiquetas": [
+   "centro nacional de memoria histórica",
+   "cuba",
+   "eln",
+   "conflicto armado"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "cnmh-advierte-que-reconstruccion-del-conflicto-debe-incluir-respaldo-d4244",
+   "de-la-espriella-senala-que-cuatro-cabecillas-del-eln-estan-en-cuba-y-079dd"
+  ],
+  "sensible": true,
+  "imagen": "img/18642037942071091.jpg"
  }
 }
