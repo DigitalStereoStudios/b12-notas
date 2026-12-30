@@ -30074,6 +30074,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "1bfwJ9ye1CU",
    "81sIqnilJmE",
    "DJ-qi7M9lrQ",
    "HtRzURl_KAw",
@@ -30116,6 +30117,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "1bfwJ9ye1CU",
    "81sIqnilJmE",
    "DJ-qi7M9lrQ",
    "HtRzURl_KAw",
@@ -30202,6 +30204,7 @@
   "video_titulo": "",
   "video_regla": 5,
   "videos_vistos": [
+   "1bfwJ9ye1CU",
    "81sIqnilJmE",
    "DJ-qi7M9lrQ",
    "HtRzURl_KAw",
@@ -32637,5 +32640,48 @@
   ],
   "sensible": false,
   "imagen": "img/18393815986226357.jpg"
+ },
+ "18157136914585441": {
+  "ig_id": "18157136914585441",
+  "ig_url": "https://www.instagram.com/p/DhkR9b-IP71/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2026-12-30T09:00:20+00:00",
+  "pie": "#Política | Petro confirmó al NYT su relación con Deicy Jiménez y negó que hubiera contratos a cambio de sexo\n\nEn un reportaje de The New York Times, Gustavo Petro confirmó que sostuvo una relación con Deicy Jiménez y que la conoció en una plataforma para adultos. El expresidente negó haber intercambiado sexo por trabajo remunerado o haber intervenido para conseguirle contratos estatales.\n\nJiménez afirmó en una declaración jurada que Petro le daba contratos para mantenerla disponible para encuentros sexuales, aunque negó que hubieran pactado un acuerdo explícito. Sus señalamientos son objeto de actuaciones ante distintas autoridades y no constituyen hechos probados.\n\n#VélezPorLaMañana – Los hechos primero\n\n#GustavoPetro #DeicyJiménez #ContratosPúblicos #Investigación",
+  "huella": "6f6c3f684a38",
+  "creada": "2026-12-30T09:25:55.359786+00:00",
+  "estado": "publicada",
+  "slug": "petro-niega-intercambio-de-sexo-por-contratos-tras-publicaciones-1dc90",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Petro niega intercambio de sexo por contratos tras publicaciones sobre Deicy Jiménez",
+  "lead": "El expresidente Gustavo Petro confirmó que sostuvo una relación con Deicy Jiménez tras conocerla en una plataforma para adultos, pero negó haber intercambiado favores sexuales por contratos estatales.",
+  "cuerpo": [
+   "En un reportaje publicado por The New York Times, el expresidente Gustavo Petro confirmó que mantuvo una relación con Deicy Jiménez, a quien conoció a través de una plataforma para adultos. Sin embargo, rechazó de manera tajante haber realizado un intercambio de sexo por trabajo remunerado o haber intervenido para otorgarle contratos estatales.",
+   "Por su parte, Jiménez señaló en una declaración jurada que Petro le proporcionaba contratos para mantenerla disponible para encuentros sexuales, aunque aclaró que no pactaron un acuerdo explícito. Las afirmaciones son objeto de actuaciones ante distintas autoridades y no constituyen hechos probados."
+  ],
+  "etiquetas": [
+   "gustavo petro",
+   "deicy jiménez",
+   "contratos públicos",
+   "investigación"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "DJ-qi7M9lrQ",
+   "HtRzURl_KAw",
+   "hz8ztKvy1KE",
+   "niRKgcXNOhQ"
+  ],
+  "relacionadas": [
+   "the-new-york-times-publica-denuncias-de-deicy-jimenez-sobre-gustavo-e532f"
+  ],
+  "sensible": false,
+  "imagen": "img/18157136914585441.jpg"
  }
 }
