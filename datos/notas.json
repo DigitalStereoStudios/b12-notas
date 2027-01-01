@@ -34416,5 +34416,84 @@
   "relacionadas": [],
   "sensible": false,
   "imagen": "img/17982605274188242.jpg"
+ },
+ "18668888194048825": {
+  "ig_id": "18668888194048825",
+  "ig_url": "https://www.instagram.com/reel/DhqLF9WzJJP/",
+  "ig_tipo": "VIDEO",
+  "fecha": "2027-01-01T15:56:40+00:00",
+  "pie": "Un atentado terrorista se presentó en la mañana de este 1 de enero en el municipio de Pamplona, Norte de Santander. Se reportaron varias explosiones contra un batallón militar.",
+  "huella": "bc68598444be",
+  "creada": "2027-01-01T16:49:37.568357+00:00",
+  "estado": "publicada",
+  "slug": "reportan-atentado-terrorista-contra-batallon-militar-en-pamplona-7e64c",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Reportan atentado terrorista contra batallón militar en Pamplona",
+  "lead": "Un atentado terrorista se registró en la mañana de este 1 de enero en el municipio de Pamplona, en el departamento de Norte de Santander, tras el reporte de varias explosiones dirigidas contra un batallón militar.",
+  "cuerpo": [
+   "En la mañana de este 1 de enero se presentó un atentado terrorista en el municipio de Pamplona, ubicado en el departamento de Norte de Santander.",
+   "De acuerdo con la información reportada, se registraron varias explosiones dirigidas contra un batallón militar en la zona."
+  ],
+  "etiquetas": [
+   "pamplona",
+   "norte de santander",
+   "seguridad",
+   "orden público"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "hz8ztKvy1KE"
+  ],
+  "relacionadas": [],
+  "sensible": true,
+  "imagen": "img/18668888194048825.jpg"
+ },
+ "18125662342960309": {
+  "ig_id": "18125662342960309",
+  "ig_url": "https://www.instagram.com/p/DhqMH0qE7No/",
+  "ig_tipo": "CAROUSEL_ALBUM",
+  "fecha": "2027-01-01T16:04:44+00:00",
+  "pie": "#Nación | De La Espriella ordena bombardeo aéreo en La Guajira en la madrugada de Año Nuevo contra “blancos narcoterroristas”; aún no hay balance\n\nLa Fuerza Aérea ejecutó un bombardeo en La Guajira a la 1:30 a. m. de este viernes 1 de enero, por orden directa del presidente Abelardo De La Espriella. El mandatario lo dio a conocer en sus redes horas después y dijo que el objetivo eran “blancos narcoterroristas de relevancia estratégica”. Precisó que las tropas hacen labores de verificación y que informará los resultados cuando consolide la información en terreno.\n\nLa Casa de Nariño no ha entregado un reporte definitivo, por lo que no se sabe si hubo muertos, capturados o material incautado. Tampoco se conoce el municipio exacto ni la organización afectada. Según el material de referencia, desde su posesión el 7 de agosto de 2026 el Gobierno ha ejecutado 15 bombardeos en nueve departamentos, y con este suman 16. Los alcances de la operación son los que ha informado el presidente.\n\n#VélezPorLaMañana – Los hechos primero\n\n#BombardeoLaGuajira AbelardoDeLaEspriella FuerzaAérea",
+  "huella": "4494e4380200",
+  "creada": "2027-01-01T16:50:11.430614+00:00",
+  "estado": "publicada",
+  "slug": "fuerza-aerea-ejecuta-bombardeo-en-la-guajira-por-orden-de-abelardo-de-be5f0",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Fuerza Aérea ejecuta bombardeo en La Guajira por orden de Abelardo De La Espriella",
+  "lead": "La Fuerza Aérea realizó un bombardeo en La Guajira en la madrugada de este viernes, por orden del presidente Abelardo De La Espriella, contra blancos narcoterroristas.",
+  "cuerpo": [
+   "La Fuerza Aérea ejecutó un bombardeo en La Guajira a la 1:30 a. m. de este viernes 1 de enero, por orden directa del presidente Abelardo De La Espriella. El mandatario informó sobre la operación en sus redes sociales y precisó que el objetivo eran \"blancos narcoterroristas de relevancia estratégica\", añadiendo que las tropas realizan labores de verificación en terreno.",
+   "La Casa de Nariño no ha entregado un reporte definitivo sobre la operación, por lo que hasta el momento se desconoce si hubo muertos, capturados o material incautado, así como el municipio exacto y la organización afectada. Con este operativo, el Gobierno acumula 16 bombardeos en nueve departamentos desde su posesión el 7 de agosto de 2026."
+  ],
+  "etiquetas": [
+   "abelardo de la espriella",
+   "fuerza aérea",
+   "la guajira",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "hz8ztKvy1KE"
+  ],
+  "relacionadas": [
+   "abelardo-de-la-espriella-difunde-mensaje-de-fin-de-ano-y-promete-f5da1",
+   "ministros-del-gabinete-de-abelardo-de-la-espriella-presentan-balances-79267"
+  ],
+  "sensible": true,
+  "imagen": "img/18125662342960309.jpg"
  }
 }
