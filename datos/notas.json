@@ -34777,5 +34777,47 @@
   ],
   "sensible": false,
   "imagen": "img/18133457419911090.jpg"
+ },
+ "17918916519583812": {
+  "ig_id": "17918916519583812",
+  "ig_url": "https://www.instagram.com/p/Dhq7t9XH7ET/",
+  "ig_tipo": "CAROUSEL_ALBUM",
+  "fecha": "2027-01-01T23:00:38+00:00",
+  "pie": "#Economía | Arranca 2027 con gasolina $1.770 más cara: Gobierno defiende el alza y apunta a la herencia de Petro.\n\nDesde este 1 de enero, el galón de gasolina sube $1.770 y el de ACPM, $329, equivalentes al 10,8 % y 2,8 %. Los ministerios de Hacienda y de Minas atribuyen el alza a los impuestos aprobados por el Congreso en la ley de rescate económico y a la actualización anual de otros componentes del precio. De esos incrementos, $1.639 en la gasolina y $277 en el ACPM corresponden a mayores impuestos. Los municipios de frontera seguirán excluidos del IVA dentro de los volúmenes autorizados.\n\nEl Gobierno reconoció que la medida golpea el presupuesto de los hogares, pero sostiene que no aplicarla costaría $4,1 billones adicionales en 2027. También cuestionó que la administración de Gustavo Petro redujera el precio en $1.000 en plena campaña electoral. “En el pasado hicieron la fiesta, nos dejaron el guayabo y nos tocó pagar la cuenta”, afirmó el ministro de Hacienda, Miguel Gómez.\n\n#VélezPorLaMañana – Los hechos primero\n\n#Gasolina #ACPM #LeyDeRescate #EconomíaColombiana",
+  "huella": "17b656024534",
+  "creada": "2027-01-01T23:39:09.230616+00:00",
+  "estado": "publicada",
+  "slug": "gobierno-defiende-alza-en-combustibles-y-apunta-a-la-administracion-d1884",
+  "tipo": "noticia",
+  "seccion": "economia",
+  "titular": "Gobierno defiende alza en combustibles y apunta a la administración de Gustavo Petro",
+  "lead": "Desde este 1 de enero, el galón de gasolina sube 1.770 pesos y el de ACPM 329 pesos. El Gobierno atribuye el incremento a impuestos aprobados en el Congreso.",
+  "cuerpo": [
+   "A partir de este 1 de enero, el galón de gasolina registra un incremento de 1.770 pesos y el de ACPM sube 329 pesos, lo que equivale a variaciones del 10,8 % y 2,8 %, respectivamente. Los ministerios de Hacienda y de Minas señalaron que el alza responde a los impuestos aprobados por el Congreso en la ley de rescate económico y a la actualización anual de otros componentes del precio.",
+   "Del total de los incrementos, 1.639 pesos en la gasolina y 277 pesos en el ACPM corresponden a mayores impuestos. Asimismo, se indicó que los municipios de frontera continuarán excluidos del IVA dentro de los volúmenes autorizados por la normativa vigente.",
+   "El Gobierno reconoció que la medida afecta el presupuesto de los hogares, pero advirtió que no aplicarla implicaría un costo adicional de 4,1 billones de pesos durante el año 2027. Además, cuestionó que la administración del expresidente Gustavo Petro redujera el precio en 1.000 pesos durante la campaña electoral.",
+   "\"En el pasado hicieron la fiesta, nos dejaron el guayabo y nos tocó pagar la cuenta\", afirmó el ministro de Hacienda, Miguel Gómez."
+  ],
+  "etiquetas": [
+   "gasolina",
+   "acpm",
+   "economia colombiana",
+   "reforma tributaria"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "hz8ztKvy1KE"
+  ],
+  "relacionadas": [
+   "gobierno-anuncia-alza-en-el-precio-de-la-gasolina-y-el-acpm-para-2027-8d467"
+  ],
+  "sensible": false,
+  "imagen": "img/17918916519583812.jpg"
  }
 }
