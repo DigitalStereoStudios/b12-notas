@@ -34653,5 +34653,46 @@
   ],
   "sensible": false,
   "imagen": "img/18125708741280626.jpg"
+ },
+ "18113477465678820": {
+  "ig_id": "18113477465678820",
+  "ig_url": "https://www.instagram.com/p/Dhqt_89z-5Q/",
+  "ig_tipo": "IMAGE",
+  "fecha": "2027-01-01T21:00:47+00:00",
+  "pie": "#Nación | De La Espriella golpea a los Conquistadores de la Sierra: bombardeo deja cerca de 29 bajas.\n\nEl presidente Abelardo De La Espriella informó que un bombardeo de la Fuerza Aérea en La Guajira, ejecutado a la 1:30 de la madrugada de este 1 de enero, dejó aproximadamente 29 bajas en la estructura Conquistadores de la Sierra Nevada, según el balance preliminar. El mandatario, quien autorizó la operación, anunció además el refuerzo de la seguridad en Magdalena y La Guajira, especialmente en la Troncal del Caribe y los corredores turísticos.\n\nEl jefe de Estado también condenó el atentado de esta madrugada contra el Batallón García Rovira, en Pamplona, Norte de Santander, donde murieron una mujer de 80 años y una niña de 10 y hubo varios heridos. El ataque, que el Ejército atribuye presuntamente al ELN, fue calificado por el presidente como un “infame atentado terrorista”. “Quienes pretenden doblegar al Estado colombiano mediante bombas, atentados y amenazas están profundamente equivocados”, advirtió.\n\n#VélezPorLaMañana – Los hechos primero\n\n#LaGuajira #Pamplona #FuerzaAérea #ELN",
+  "huella": "53eaa7771d9d",
+  "creada": "2027-01-01T21:40:06.984580+00:00",
+  "estado": "publicada",
+  "slug": "bombardeo-de-la-fuerza-aerea-en-la-guajira-deja-cerca-de-29-bajas-665cd",
+  "tipo": "noticia",
+  "seccion": "colombia",
+  "titular": "Bombardeo de la Fuerza Aérea en La Guajira deja cerca de 29 bajas",
+  "lead": "Un bombardeo ejecutado por la Fuerza Aérea en La Guajira dejó aproximadamente 29 bajas en la estructura Conquistadores de la Sierra Nevada, según informó el presidente Abelardo De La Espriella.",
+  "cuerpo": [
+   "El presidente Abelardo De La Espriella informó que la operación militar fue ejecutada a la 1:30 de la madrugada de este 1 de enero y dejó un balance preliminar de cerca de 29 bajas en la estructura Conquistadores de la Sierra Nevada. El mandatario, quien autorizó el bombardeo, anunció el refuerzo de la seguridad en los departamentos de Magdalena y La Guajira, con especial atención en la Troncal del Caribe y los corredores turísticos.",
+   "El jefe de Estado también se refirió al atentado registrado en la madrugada contra el Batallón García Rovira en Pamplona, Norte de Santander, donde murieron una mujer de 80 años y una niña de 10, y varias personas resultaron heridas. El ataque, atribuido de manera presunta por el Ejército al ELN, fue calificado por el presidente como un infame atentado terrorista."
+  ],
+  "etiquetas": [
+   "abelardo de la espriella",
+   "fuerza aérea",
+   "la guajira",
+   "seguridad"
+  ],
+  "video_id": "",
+  "video_seg": 0,
+  "video_cap": "",
+  "video_titulo": "",
+  "video_regla": 5,
+  "videos_vistos": [
+   "1bfwJ9ye1CU",
+   "81sIqnilJmE",
+   "hz8ztKvy1KE"
+  ],
+  "relacionadas": [
+   "fuerza-aerea-ejecuta-bombardeo-en-la-guajira-por-orden-de-abelardo-de-be5f0",
+   "reportan-atentado-terrorista-contra-batallon-militar-en-pamplona-7e64c"
+  ],
+  "sensible": true,
+  "imagen": "img/18113477465678820.jpg"
  }
 }
